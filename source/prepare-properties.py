@@ -35,6 +35,11 @@ for i,x in enumerate(db):
  row=[float(p['Tmin']),float(p['Tmax']),round(float(p['A'])-5,8),float(p['B']),float(p['C'])]
  tc=critical.get(x,{})
  pure.append([x.replace('-',''),names[i],p['Chemical'].strip().replace('\u0408','′'),float(c[x]['Cpl']),row,*meta.get(x,['',None]),*[float(r[k]) if r.get(k) else None for r,k in [(bp.get(x,{}),'Tb'),(tc,'Tc'),(tc,'Pc'),(tc,'omega')]]])
+# CRC enthalpy at the tabulated normal boiling point, J/mol.
+crc=table('Phase Change/CRC Handbook Heat of Vaporization.tsv')
+for row,cas in zip(pure,db):
+ r=crc.get(cas,{})
+ row.append([float(r['Tb']),float(r['HvapTb'])] if r.get('Tb') and r.get('HvapTb') else None)
 ip={}
 for pair,r in n['data'].items():
  x,y=pair.split()

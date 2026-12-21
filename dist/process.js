@@ -3,11 +3,11 @@ globalThis.ProcessPhysics=(()=>{
   const {pure,ip}=PROCESS_DATA;
   const round=(x,d=4)=>Number(x.toFixed(d));
   function extend(db){
-    for(const [id,name,en,cp,row,formula,mw,tb,tc,pc,omega] of pure){
+    for(const [id,name,en,cp,row,formula,mw,tb,tc,pc,omega,vap] of pure){
       let d=db.find(x=>x.id===id);
       if(!d){d={id,name,cp,rows:[]};db.push(d);}
       d.nist=d.rows.length;
-      Object.assign(d,{en,formula,mw,tb,tc,pc,omega});
+      Object.assign(d,{en,formula,mw,tb,tc,pc,omega,vap});
       d.rows.push(row);
       // Quarantine correlations that miss normal pressure by more than 5% at Tb.
       const at=d.rows.find(([l,h])=>tb>=l&&tb<=h);
@@ -174,7 +174,7 @@ globalThis.ProcessPhysics=(()=>{
     if(u.type==='split')return done([p.r/100,1-p.r/100].map(r=>make(r*s.Q,s.T,s.m.map(x=>x*r))),p.r+' / '+(100-p.r),'等组成分流。');
     if(u.type==='heat'){
       const duty=s.Q*4.18*(p.T-s.T)/60;
-      return done([make(s.Q,p.T,s.m)],round(duty,3)+' kW','按水的密度 1 kg/L、比热 4.18 kJ/(kg·K) 估算显热，不计反应热。',{duty});
+      return done([make(s.Q,p.T,s.m)],round(duty,3)+' kW','按水的密度 1 kg/L、比热 4.18 kJ/(kg·K) 估算显热。反应热在反应器内另计。',{duty});
     }
     if(u.type==='sink')return done([],round(s.Q)+' L/min','乙醇浓度 '+round(s.b/(.06*s.Q),5)+' mol/L。',{sink:s});
     if(u.type!=='reactor')issue('该设备缺少电解质及多组分模型，不能处理皂化液。');
@@ -219,7 +219,7 @@ globalThis.ProcessPanel=(()=>{
     <p>蒸气压按 log₁₀ P (bar) = A − B / (T + C) 计算，T 用 K。点击物质名称查看各段参数。液相比热取 298.15 K 附近常数。空值与超温区均不外推。</p>
     <div class="pp-choose"><label>非理想组合 <select id="pp-system"></select></label><label><input type="checkbox" id="pp-tested"> 仅看常压精馏预检通过的组合</label><button class="soft" id="pp-use">用于当前二元流程 ↑</button></div><p id="pp-constants"></p>
     <p>预检在 1.013 bar 下计算 201 个气液平衡点，并用 8 块理论板、30% B 进料、25% 馏出比、回流比 2.5 试算。通过仅表示该算例收敛，仍需用实验数据核验。反-1,4-二甲基环己烷和四氧化二氮在正常沸点处的蒸气压偏差超过 5%，暂不参与相平衡计算。</p>
-    <p>计算范围为稳态二元气液平衡。NRTL 采用 ChemSep 常压参数、理想气相及单一液相假设。精馏采用恒摩尔流、泡点进料、全凝器和平衡再沸器。吸收与萃取仍用给定平衡关系。未计算严格焓平衡、设备压降与反应热。</p>
+    <p>多组分流程可从含汽化热数据的物质中选 3–8 种，NRTL 多组分模式限甲醇、乙醇、水、丙酮的三元或四元组合。NRTL 采用 ChemSep 常压参数、理想气相及单一液相假设。精馏采用恒摩尔流、泡点进料、全凝器和平衡再沸器。吸收与萃取仍用给定平衡关系。能量估算忽略设备压降、混合热和热损失。</p>
     <p>纯物性取自 <a href="https://webbook.nist.gov/chemistry/" target="_blank" rel="noopener">NIST WebBook</a>（原 10 种优先）与 chemicals 的 <a href="https://chemicals.readthedocs.io/chemicals.vapor_pressure.html" target="_blank" rel="noopener">Poling 蒸气压</a>、<a href="https://chemicals.readthedocs.io/chemicals.heat_capacity.html" target="_blank" rel="noopener">比热表</a>。混合物采用 thermo 的 <a href="https://thermo.readthedocs.io/thermo.interaction_parameters.html" target="_blank" rel="noopener">ChemSep 参数</a>与 <a href="https://thermo.readthedocs.io/thermo.nrtl.html" target="_blank" rel="noopener">NRTL 公式</a>。动力学来源为 ${article}。</p>
     <details><summary>数据许可</summary><pre>${esc(PROCESS_DATA.licenses)}</pre></details></details>`;
   }
@@ -314,7 +314,7 @@ globalThis.ProcessPanel=(()=>{
       more=`<details><summary>实测速率常数与回归值 · 17–32 ℃</summary>
       <p>−r = k c(乙酸乙酯) c(NaOH)。默认在 1/T 与 ln k 上分段线性插值。论文拟合为 k = 1.001 × 10⁷ exp(−5457.8 / T)，T 用 K。速率常数单位为 L/(mol·s)。</p>
       ${table(['温度 ℃','实测均值','论文拟合','相对偏差'],rates.map(([t,k])=>[t,k.toFixed(4),rate(t,1).toFixed(5),pct(rate(t,1)/k-1)]))}
-      <p>${article}。仅速率常数来自实验。反应器按理想混合或理想平推流、等温、恒体积稀水溶液求解，不计传质和副反应。</p></details>`;
+      <p>${article}。表中速率常数来自实验。反应器按理想混合或理想平推流、等温、恒体积稀水溶液求解，不计传质和副反应。</p></details>`;
     }else{
       const [a,b]=g.pair.map(id=>esc(prop(id).name)),[fid,f]=pick('vle'),[id,c]=pick('column');
       title=`${a} / ${b} · NRTL 相平衡`;

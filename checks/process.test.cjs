@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict');
-for(const f of ['lab','towers','thermodata','process','flowsheet'])require('../dist/'+f+'.js');
+for(const f of ['lab','towers','thermodata','process','mixture','flowsheet'])require('../dist/'+f+'.js');
 const M=FlowModel,H=ProcessPhysics;
 const close=(x,y,tol=1e-8)=>assert.ok(Math.abs(x-y)<tol,x+' vs '+y);
 const demo=name=>M.validate(JSON.parse(JSON.stringify(M.sample(name))));

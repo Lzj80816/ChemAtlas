@@ -17,6 +17,10 @@
 - 纯物质蒸气压采用 [NIST Chemistry WebBook](https://webbook.nist.gov/chemistry/) 和 Poling 数据。交互参数参考 [thermo 的 ChemSep 数据说明](https://thermo.readthedocs.io/thermo.interaction_parameters.html)。相关系数与原始记录的单位转换见 [prepare-properties.py](source/prepare-properties.py)。
 - 乙酸乙酯皂化采用 [Borovinskaya 等，Applied Sciences 9, 532 (2019)](https://doi.org/10.3390/app9030532) 的表 3 均值与式 8–9，另提供分段插值。乙醇和水的常压平衡对照点取自 [Stagewise Processes 表 A2](https://www.fkkt.um.si/egradiva/fajli/english/StagewiseProcesses.pdf#page=69)。
 
+- 酸水解参考 [Padhi 等，Indian Journal of Chemistry 43A, 258–264 (2004)，表 5](https://nopr.niscpr.res.in/bitstream/123456789/18099/1/IJCA%2043A%282%29%20258-264.pdf#page=4)。只采用无表面活性剂、盐酸 0.45 mol/L 的三种酯数据。按原文的温度与底物浓度使用，表中数字乘 10⁻⁵ 得 s⁻¹。反应焓须单独指定。
+- 皂化焓估值来自 [量热实验，第 6 章图 6-3](https://fileserver-az.core.ac.uk/download/147900339.pdf#page=113)。40 ℃ 测得的 −53.8 kJ/mol 用作模型常数，未修正温度和浓度差异。汽化焓采用 chemicals 中的 CRC 正常沸点数据与 [Watson 关联式](https://chemicals.readthedocs.io/chemicals.phase_change.html#chemicals.phase_change.Watson)。
+- 三元平衡检查取自 [Kurihara、Nakamichi 与 Kojima，J. Chem. Eng. Data 38, 446–449 (1993)，表 V](https://doi.org/10.1021/je00011a031) 中 101.3 kPa 的六组甲醇、乙醇、水实验点。测试按液相组成预测泡点和气相组成。闪蒸求解器另用 [Rachford–Rice 算例](https://chemicals.readthedocs.io/chemicals.rachford_rice.html) 核对。
+
 ## 结构与图像
 
 物质、元素、教材和结构生成工具的来源见 [README](README.md)。首页装饰图由 ImageGen 生成，详见[插画记录](source/illustration.md)。

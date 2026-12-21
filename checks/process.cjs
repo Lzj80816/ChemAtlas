@@ -27,11 +27,11 @@ let browser,server;
 
  await p.goto(url+'#lab/flowsheet/nrtl',{waitUntil:'domcontentloaded',timeout:70000});
  await p.waitForSelector('.fs-ok');
- assert.match(await p.innerText('.pp-report'),/75.92%/);
+ assert.match(await p.innerText('#pp-results .pp-report'),/75.92%/);
  await shot('process');
- await click('.pp-report details:nth-of-type(2) summary');
- assert.match(await p.innerText('.pp-report'),/0.352/);
- await p.locator('.pp-report').scrollIntoViewIfNeeded();await shot('process-chart');
+ await click('#pp-results .pp-report details:nth-of-type(2) summary');
+ assert.match(await p.innerText('#pp-results .pp-report'),/0.352/);
+ await p.locator('#pp-results .pp-report').scrollIntoViewIfNeeded();await shot('process-chart');
  await click('#pp-ideal');await p.waitForSelector('#pp-results:empty',{state:'attached'});
  await click('#pp-nrtl');await p.waitForSelector('.fs-ok');
  await click('#pp-open');await p.fill('#fs-temp','25');await p.fill('#pp-search','7732-18-5');
@@ -40,13 +40,13 @@ let browser,server;
  await p.selectOption('#pp-system','64175 7732185');
  await click('#pp-use');await p.waitForSelector('.fs-ok');
  await click('[data-demo=sap]');await p.waitForSelector('.fs-ok');
- assert.match(await p.innerText('.pp-report'),/32.93%/);
+ assert.match(await p.innerText('#pp-results .pp-report'),/32.93%/);
  await p.selectOption('[data-param=mode]','1');
- assert.match(await p.innerText('.pp-report'),/42.26%/);
+ assert.match(await p.innerText('#pp-results .pp-report'),/42.26%/);
  await click('[data-id="4"]');await p.fill('[data-param=T]','34');await p.press('[data-param=T]','Enter');await p.waitForSelector('.fs-bad');
  assert.match(await p.innerText('#fs-issues'),/17–32/);
  await click('#fs-undo');await p.waitForSelector('.fs-ok');
- await p.locator('.pp-report').scrollIntoViewIfNeeded();await shot('process-sap');
+ await p.locator('#pp-results .pp-report').scrollIntoViewIfNeeded();await shot('process-sap');
  for(const width of [1024,390,320]){
   await p.setViewportSize({width,height:860});
   for(const demo of ['sap','nrtl']){
@@ -56,7 +56,7 @@ let browser,server;
    if(width===390){await p.locator('.fs-pair').scrollIntoViewIfNeeded();await shot('process-'+demo+'-mobile')}
   }
  }
- await p.goto(url+'#lab/flowsheet/sap');await p.waitForSelector('.fs-ok');assert.match(await p.innerText('.pp-report'),/32.93%/);
+ await p.goto(url+'#lab/flowsheet/sap');await p.waitForSelector('.fs-ok');assert.match(await p.innerText('#pp-results .pp-report'),/32.93%/);
  assert.deepEqual(errors,[]);console.log('OK',target);
 })().catch(e=>{console.error(e.stack.slice(0,700));process.exitCode=1;}).finally(async()=>{if(browser)await browser.close();if(server)server.close()});
 

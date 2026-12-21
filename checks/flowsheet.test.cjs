@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict');
-for(const f of ['lab','towers','thermodata','process','flowsheet'])require('../dist/'+f+'.js');
+for(const f of ['lab','towers','thermodata','process','mixture','flowsheet'])require('../dist/'+f+'.js');
 const M=FlowModel;
 const close=(a,b,tol=1e-7)=>assert.ok(Math.abs(a-b)<tol,a+' vs '+b);
 close(M.psat('7732185',25),.0317,.00015);
