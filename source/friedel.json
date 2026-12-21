@@ -1,0 +1,18 @@
+{
+  "id": "friedel", "title": "傅克酰基化", "roleA": "芳香底物", "roleB": "酰化剂", "reversible": false,
+  "aliases": ["傅克酰化","傅克酰基化","付克酰基化","付克酰化","傅氏酰基化","Friedel-Crafts acylation","Friedel Crafts酰基化","FC酰基化","芳环酰基化","芳香酰基化","傅里德尔克拉夫茨酰基化","傅里德尔克拉夫茨酰化","傅克乙酰化"],
+  "conditions": ["无水 AlCl3","反应阶段隔绝水分","反应后水解释放芳香酮"],
+  "note": "芳环上的一个氢被酰基取代。引入的羰基使芳环活性降低，通常以单酰化为主。",
+  "source": {"title":"OpenStax · 傅克反应","url":"https://openstax.org/books/organic-chemistry/pages/16-3-alkylation-and-acylation-of-aromatic-rings-the-friedel-crafts-reaction"},
+  "extraSources": [
+    {"title":"OpenStax · 芳环定位效应","url":"https://openstax.org/books/organic-chemistry/pages/16-4-substituent-effects-in-electrophilic-substitutions"},
+    {"title":"帝国理工学院 · 羰基配位","url":"https://www.imperial.ac.uk/media/imperial-college/research-centres-and-groups/spivey-group/teaching/postgradaromatic/lecture10708.pdf#page=23"}
+  ],
+  "aromatics": {
+    "苯": ["乙酰氯","丙酰氯","苯甲酰氯","丁酰氯","乙酸酐"],
+    "甲苯": ["乙酰氯","丙酰氯","苯甲酰氯","丁酰氯","乙酸酐"],
+    "苯甲醚": ["乙酰氯","苯甲酰氯","乙酸酐"],
+    "乙苯": ["乙酰氯","乙酸酐"],
+    "氯苯": ["乙酰氯"]
+  }
+}

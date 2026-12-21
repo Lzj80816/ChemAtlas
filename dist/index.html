@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>分子图鉴 · ChemAtlas</title>
+  <meta name="description" content="用中英文名、化学式与 CAS 号查询结构式。生成常见有机反应方程式，查看产物、条件和分步机理，探索三维模型、元素周期表和化学工具。">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preload" as="image" href="assets/hero.webp">
+  <link rel="stylesheet" href="style.css">
+  <script>try{if(localStorage.getItem('atlas.theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+  <script defer src="data.js"></script>
+  <script defer src="chem.js"></script>
+  <script defer src="ball.js"></script>
+  <script defer src="ui.js"></script>
+  <script defer src="viewer.js"></script>
+  <script defer src="lessons.js"></script>
+  <script defer src="reactions.js"></script>
+  <script defer src="mechanism.js"></script>
+  <script defer src="reaction-page.js"></script>
+  <script defer src="reader-map.js"></script>
+  <script defer src="read.js"></script>
+  <script defer src="desk.js"></script>
+  <script defer src="lab.js"></script>
+  <script defer src="towers.js"></script>
+  <script defer src="plant.js"></script>
+  <script defer src="thermodata.js"></script>
+  <script defer src="process.js"></script>
+  <script defer src="flowsheet.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="分子图鉴首页"><img src="assets/logo.svg" width="38" height="38" alt=""><b>分子图鉴</b></a>
+      <nav aria-label="主导航">
+        <a href="#home">结构查询</a><a href="#study">拍照搜题</a><a href="#lab">可视化</a><a href="#synth">合成路线</a><a href="#reaction">反应生成</a><a href="#library">物质库</a><a href="#periodic">元素周期表</a><a href="#tools">化学工具</a>
+      </nav>
+      <div class="utilities">
+        <a class="favorites" href="#favorites"><span data-icon="star"></span>我的收藏</a>
+        <span class="divider"></span><button aria-label="切换深色模式" id="theme" class="iconbtn"></button>
+      </div>
+    </div>
+  </header>
+  <main id="main"><noscript>请开启浏览器的 JavaScript 功能，以便查询化学结构。</noscript></main>
+  <footer class="wrap"><span>分子图鉴 <span class="en">ChemAtlas</span></span><button id="about">数据来源与使用说明</button></footer>
+  <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body></html>

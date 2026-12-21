@@ -1,0 +1,22 @@
+# 第三方组件与数据
+
+[MIT 许可证](LICENSE)适用于 ChemAtlas 的原创代码和文档。第三方软件、训练数据、反应记录、物性参数和外部资料保留各自的许可与署名。再分发时请一并保留相关声明。
+
+## 浏览器组件和反应数据
+
+[浏览器组件许可及修改记录](dist/readers/licenses.txt)随站点分发。压缩文件位于 `dist/readers/`，文件清单与摘要见 [reader-map.js](dist/reader-map.js)。
+
+- OCR 使用 Tesseract.js 6.0.1、tesseract.js-core 6.0.0 和简体中文识别数据。修改过的 worker 支持从内存初始化语言数据。
+- 结构处理和文档读取使用 OpenChemLib JS 8.21.0、PDF.js 4.10.38 和 fflate 0.8.2。
+- 学术反应记录改编自 Rik van der Lingen 的 [Reaction SMILES 13K organic chemistry academic literature 2006–2026 v2](https://doi.org/10.5281/zenodo.23097616)，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。项目对结构做了标准化、筛选和去重，省略试剂字段并补充结构指纹。
+- 专利反应记录来自 [Lowe 的 USPTO 数据](https://doi.org/10.6084/m9.figshare.5104873.v1)与 DeepChem USPTO-50K。处理方式见 [import-patents.cjs](source/import-patents.cjs)。
+
+## 热力学与动力学
+
+- [物性许可原文](docs/property-licenses.txt)取自 [thermodata.js](dist/thermodata.js) 的 `PROCESS_DATA.licenses`。生成脚本使用 chemicals 1.5.2 和 thermo 0.6.1。ChemSep 数据由 Harry Kooijman 和 Ross Taylor 提供，采用 Artistic License 2.0，项目筛选了部分参数、规范化 CAS 编号并重建索引。
+- 纯物质蒸气压采用 [NIST Chemistry WebBook](https://webbook.nist.gov/chemistry/) 和 Poling 数据。交互参数参考 [thermo 的 ChemSep 数据说明](https://thermo.readthedocs.io/thermo.interaction_parameters.html)。相关系数与原始记录的单位转换见 [prepare-properties.py](source/prepare-properties.py)。
+- 乙酸乙酯皂化采用 [Borovinskaya 等，Applied Sciences 9, 532 (2019)](https://doi.org/10.3390/app9030532) 的表 3 均值与式 8–9，另提供分段插值。乙醇和水的常压平衡对照点取自 [Stagewise Processes 表 A2](https://www.fkkt.um.si/egradiva/fajli/english/StagewiseProcesses.pdf#page=69)。
+
+## 结构与图像
+
+物质、元素、教材和结构生成工具的来源见 [README](README.md)。首页装饰图由 ImageGen 生成，详见[插画记录](source/illustration.md)。

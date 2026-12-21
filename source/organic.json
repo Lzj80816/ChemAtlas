@@ -1,0 +1,2519 @@
+[
+  {
+    "id": "ethanol",
+    "zh": "乙醇",
+    "en": "Ethanol",
+    "formula": "C2H6O",
+    "cas": "64-17-5",
+    "smiles": "CCO",
+    "aliases": [
+      "酒精",
+      "C2H5OH",
+      "CH3CH2OH",
+      "Ethyl alcohol"
+    ],
+    "category": "醇类",
+    "description": "乙基与羟基相连，既能和水互溶，也能溶解许多有机物，是常用的溶剂。"
+  },
+  {
+    "id": "benzene",
+    "zh": "苯",
+    "en": "Benzene",
+    "formula": "C6H6",
+    "cas": "71-43-2",
+    "smiles": "C1=CC=CC=C1",
+    "aliases": [],
+    "category": "芳香烃",
+    "description": "六个碳原子组成平面正六边形，环上的电子离域，使六条碳碳键等长。"
+  },
+  {
+    "id": "caffeine",
+    "zh": "咖啡因",
+    "en": "Caffeine",
+    "formula": "C8H10N4O2",
+    "cas": "58-08-2",
+    "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+    "aliases": [
+      "咖啡碱",
+      "1,3,7-三甲基黄嘌呤"
+    ],
+    "category": "生物碱",
+    "description": "咖啡豆和茶叶中常见的天然生物碱。分子由两个含氮杂环稠合而成，带有三个甲基。"
+  },
+  {
+    "id": "urea",
+    "zh": "尿素",
+    "en": "Urea",
+    "formula": "CH4N2O",
+    "cas": "57-13-6",
+    "smiles": "C(=O)(N)N",
+    "aliases": [
+      "脲",
+      "碳酰二胺",
+      "CO(NH2)2"
+    ],
+    "category": "酰胺",
+    "description": "一个羰基直接连接两个氨基，是哺乳动物代谢含氮物质的主要终产物之一。"
+  },
+  {
+    "id": "methanol",
+    "zh": "甲醇",
+    "en": "Methanol",
+    "formula": "CH4O",
+    "cas": "67-56-1",
+    "smiles": "CO",
+    "aliases": [
+      "木醇",
+      "木精",
+      "CH3OH"
+    ],
+    "category": "醇类",
+    "description": "结构最简单的一元醇，一个甲基与一个羟基相连，是生产甲醛的重要原料。"
+  },
+  {
+    "id": "dimethyl-ether",
+    "zh": "二甲醚",
+    "en": "Dimethyl ether",
+    "formula": "C2H6O",
+    "cas": "115-10-6",
+    "smiles": "COC",
+    "aliases": [
+      "甲醚",
+      "CH3OCH3"
+    ],
+    "category": "醚类",
+    "description": "氧原子连接两个甲基，与乙醇互为同分异构体，常温常压下为气体。"
+  },
+  {
+    "id": "aspirin",
+    "zh": "阿司匹林",
+    "en": "Aspirin",
+    "formula": "C9H8O4",
+    "cas": "50-78-2",
+    "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+    "aliases": [
+      "乙酰水杨酸",
+      "ASA",
+      "邻乙酰氧基苯甲酸",
+      "Acetylsalicylic acid"
+    ],
+    "category": "芳香酸",
+    "description": "苯环上相邻的两个位置分别连有羧基和乙酰氧基，分子兼具羧酸和酯的结构特征。"
+  },
+  {
+    "id": "glucose",
+    "zh": "葡萄糖",
+    "en": "Glucose",
+    "formula": "C6H12O6",
+    "cas": "50-99-7",
+    "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+    "aliases": [
+      "D-葡萄糖",
+      "D-glucose"
+    ],
+    "category": "糖类",
+    "description": "图中为D-葡萄糖的开链式。在水溶液中主要以环状结构存在。"
+  },
+  {
+    "id": "neopentane",
+    "zh": "新戊烷",
+    "en": "Neopentane",
+    "formula": "C5H12",
+    "cas": "463-82-1",
+    "smiles": "CC(C)(C)C",
+    "aliases": [
+      "2,2-二甲基丙烷"
+    ],
+    "category": "烷烃",
+    "description": "中心碳原子与四个甲基相连，结构高度对称，十二个氢原子的化学环境相同。"
+  },
+  {
+    "id": "isooctane",
+    "zh": "异辛烷",
+    "en": "Isooctane",
+    "formula": "C8H18",
+    "cas": "540-84-1",
+    "smiles": "CC(C)CC(C)(C)C",
+    "aliases": [
+      "2,2,4-三甲基戊烷"
+    ],
+    "category": "烷烃",
+    "description": "高度支化的八碳烷烃，在汽油辛烷值的参照体系中，其辛烷值定为一百。"
+  },
+  {
+    "id": "cyclopropane",
+    "zh": "环丙烷",
+    "en": "Cyclopropane",
+    "formula": "C3H6",
+    "cas": "75-19-4",
+    "smiles": "C1CC1",
+    "aliases": [
+      "三亚甲基"
+    ],
+    "category": "环烷烃",
+    "description": "三个碳原子构成三角形，环内键角只有六十度，使分子具有较大的环张力。"
+  },
+  {
+    "id": "cyclopentane",
+    "zh": "环戊烷",
+    "en": "Cyclopentane",
+    "formula": "C5H10",
+    "cas": "287-92-3",
+    "smiles": "C1CCCC1",
+    "aliases": [],
+    "category": "环烷烃",
+    "description": "五个碳原子首尾相连，通常呈非平面的折叠构象，可用作保温材料发泡剂。"
+  },
+  {
+    "id": "cyclohexane",
+    "zh": "环己烷",
+    "en": "Cyclohexane",
+    "formula": "C6H12",
+    "cas": "110-82-7",
+    "smiles": "C1CCCCC1",
+    "aliases": [
+      "六氢苯"
+    ],
+    "category": "环烷烃",
+    "description": "六元碳环可以采取多种构象，其中椅式构象的键角接近四面体键角，较为稳定。"
+  },
+  {
+    "id": "ethylene",
+    "zh": "乙烯",
+    "en": "Ethylene",
+    "formula": "C2H4",
+    "cas": "74-85-1",
+    "smiles": "C=C",
+    "aliases": [
+      "Ethene",
+      "CH2=CH2"
+    ],
+    "category": "烯烃",
+    "description": "最简单的烯烃，六个原子处在同一平面。乙烯也是调节果实成熟的植物激素。"
+  },
+  {
+    "id": "propylene",
+    "zh": "丙烯",
+    "en": "Propylene",
+    "formula": "C3H6",
+    "cas": "115-07-1",
+    "smiles": "CC=C",
+    "aliases": [
+      "Propene",
+      "CH3CH=CH2"
+    ],
+    "category": "烯烃",
+    "description": "一个甲基取代乙烯上的一个氢原子得到的烯烃，是制造聚丙烯的单体。"
+  },
+  {
+    "id": "1-butene",
+    "zh": "1-丁烯",
+    "en": "1-Butene",
+    "formula": "C4H8",
+    "cas": "106-98-9",
+    "smiles": "CCC=C",
+    "aliases": [
+      "丁烯",
+      "丁烯-1"
+    ],
+    "category": "烯烃",
+    "description": "碳碳双键位于四碳链的末端，与双键在中间的2-丁烯互为位置异构体。"
+  },
+  {
+    "id": "cis-2-butene",
+    "zh": "顺-2-丁烯",
+    "en": "cis-2-Butene",
+    "formula": "C4H8",
+    "cas": "590-18-1",
+    "smiles": "C/C=C\\C",
+    "aliases": [
+      "顺丁烯",
+      "Z-2-丁烯",
+      "2-丁烯",
+      "丁烯"
+    ],
+    "category": "烯烃",
+    "description": "两个甲基位于碳碳双键同侧，由于双键不能自由旋转，存在顺反异构现象。"
+  },
+  {
+    "id": "trans-2-butene",
+    "zh": "反-2-丁烯",
+    "en": "trans-2-Butene",
+    "formula": "C4H8",
+    "cas": "624-64-6",
+    "smiles": "C/C=C/C",
+    "aliases": [
+      "反丁烯",
+      "E-2-丁烯",
+      "2-丁烯",
+      "丁烯"
+    ],
+    "category": "烯烃",
+    "description": "两个甲基位于碳碳双键的两侧，空间排斥较小，通常比顺式异构体稳定。"
+  },
+  {
+    "id": "isobutene",
+    "zh": "异丁烯",
+    "en": "Isobutene",
+    "formula": "C4H8",
+    "cas": "115-11-7",
+    "smiles": "CC(=C)C",
+    "aliases": [
+      "2-甲基丙烯",
+      "Isobutylene"
+    ],
+    "category": "烯烃",
+    "description": "双键的一端连有两个相同的甲基，因此这个四碳烯烃没有顺反异构体。"
+  },
+  {
+    "id": "1-3-butadiene",
+    "zh": "1,3-丁二烯",
+    "en": "1,3-Butadiene",
+    "formula": "C4H6",
+    "cas": "106-99-0",
+    "smiles": "C=CC=C",
+    "aliases": [
+      "丁二烯",
+      "CH2=CHCH=CH2"
+    ],
+    "category": "烯烃",
+    "description": "两个双键之间隔着一个单键，构成共轭体系，是生产合成橡胶的重要单体。"
+  },
+  {
+    "id": "isoprene",
+    "zh": "异戊二烯",
+    "en": "Isoprene",
+    "formula": "C5H8",
+    "cas": "78-79-5",
+    "smiles": "CC(=C)C=C",
+    "aliases": [
+      "2-甲基-1,3-丁二烯"
+    ],
+    "category": "烯烃",
+    "description": "带有甲基支链的共轭二烯，天然橡胶的分子链由许多异戊二烯单元构成。"
+  },
+  {
+    "id": "propyne",
+    "zh": "丙炔",
+    "en": "Propyne",
+    "formula": "C3H4",
+    "cas": "74-99-7",
+    "smiles": "CC#C",
+    "aliases": [
+      "甲基乙炔",
+      "CH3CCH"
+    ],
+    "category": "炔烃",
+    "description": "三碳链的末端含有一个碳碳三键，与含有两个相邻双键的丙二烯互为异构体。"
+  },
+  {
+    "id": "methane",
+    "zh": "甲烷",
+    "en": "Methane",
+    "formula": "CH4",
+    "cas": "74-82-8",
+    "smiles": "C",
+    "aliases": [],
+    "category": "烷烃",
+    "description": "天然气的主要成分。四条碳氢键等长，四个氢原子位于正四面体的顶点。"
+  },
+  {
+    "id": "ethane",
+    "zh": "乙烷",
+    "en": "Ethane",
+    "formula": "C2H6",
+    "cas": "74-84-0",
+    "smiles": "CC",
+    "aliases": [
+      "CH3CH3"
+    ],
+    "category": "烷烃",
+    "description": "两个甲基通过碳碳单键相连，绕单键旋转可以得到交叉式和重叠式等构象。"
+  },
+  {
+    "id": "propane",
+    "zh": "丙烷",
+    "en": "Propane",
+    "formula": "C3H8",
+    "cas": "74-98-6",
+    "smiles": "CCC",
+    "aliases": [
+      "CH3CH2CH3"
+    ],
+    "category": "烷烃",
+    "description": "三个碳原子依次相连，碳链呈折线形，是液化石油气的主要成分之一。"
+  },
+  {
+    "id": "butane",
+    "zh": "正丁烷",
+    "en": "Butane",
+    "formula": "C4H10",
+    "cas": "106-97-8",
+    "smiles": "CCCC",
+    "aliases": [
+      "丁烷",
+      "n-Butane"
+    ],
+    "category": "烷烃",
+    "description": "四个碳原子组成无支链的碳骨架，与异丁烷互为碳链异构体。"
+  },
+  {
+    "id": "isobutane",
+    "zh": "异丁烷",
+    "en": "Isobutane",
+    "formula": "C4H10",
+    "cas": "75-28-5",
+    "smiles": "CC(C)C",
+    "aliases": [
+      "2-甲基丙烷",
+      "R600a"
+    ],
+    "category": "烷烃",
+    "description": "一个中心碳原子与三个甲基及一个氢原子相连，常用作冰箱制冷剂。"
+  },
+  {
+    "id": "pentane",
+    "zh": "正戊烷",
+    "en": "Pentane",
+    "formula": "C5H12",
+    "cas": "109-66-0",
+    "smiles": "CCCCC",
+    "aliases": [
+      "戊烷"
+    ],
+    "category": "烷烃",
+    "description": "戊烷的三种碳链异构体中只有它没有支链，常压沸点也是三者中最高的。"
+  },
+  {
+    "id": "isopentane",
+    "zh": "异戊烷",
+    "en": "Isopentane",
+    "formula": "C5H12",
+    "cas": "78-78-4",
+    "smiles": "CCC(C)C",
+    "aliases": [
+      "2-甲基丁烷"
+    ],
+    "category": "烷烃",
+    "description": "主链有四个碳原子，第二个碳原子上连有一个甲基，可用作发泡剂。"
+  },
+  {
+    "id": "hexane",
+    "zh": "正己烷",
+    "en": "Hexane",
+    "formula": "C6H14",
+    "cas": "110-54-3",
+    "smiles": "CCCCCC",
+    "aliases": [
+      "己烷"
+    ],
+    "category": "烷烃",
+    "description": "六个碳原子相连形成无支链的碳骨架，分子极性很小，常用作色谱溶剂。"
+  },
+  {
+    "id": "heptane",
+    "zh": "正庚烷",
+    "en": "Heptane",
+    "formula": "C7H16",
+    "cas": "142-82-5",
+    "smiles": "CCCCCCC",
+    "aliases": [
+      "庚烷"
+    ],
+    "category": "烷烃",
+    "description": "直链七碳烷烃，在汽油辛烷值的参照体系中，正庚烷的辛烷值定为零。"
+  },
+  {
+    "id": "octane",
+    "zh": "正辛烷",
+    "en": "Octane",
+    "formula": "C8H18",
+    "cas": "111-65-9",
+    "smiles": "CCCCCCCC",
+    "aliases": [
+      "辛烷"
+    ],
+    "category": "烷烃",
+    "description": "八个碳原子依次连接形成长链，是汽油中可以找到的一种饱和烃。"
+  },
+  {
+    "id": "acetylene",
+    "zh": "乙炔",
+    "en": "Acetylene",
+    "formula": "C2H2",
+    "cas": "74-86-2",
+    "smiles": "C#C",
+    "aliases": [
+      "Ethyne",
+      "HC≡CH"
+    ],
+    "category": "炔烃",
+    "description": "最简单的炔烃，两个碳原子之间存在一个三键，四个原子排列在同一直线上。"
+  },
+  {
+    "id": "toluene",
+    "zh": "甲苯",
+    "en": "Toluene",
+    "formula": "C7H8",
+    "cas": "108-88-3",
+    "smiles": "CC1=CC=CC=C1",
+    "aliases": [
+      "甲基苯",
+      "C6H5CH3"
+    ],
+    "category": "芳香烃",
+    "description": "苯环的一个氢原子被甲基取代，常用作有机溶剂，也是多种化工产品的原料。"
+  },
+  {
+    "id": "ethylbenzene",
+    "zh": "乙苯",
+    "en": "Ethylbenzene",
+    "formula": "C8H10",
+    "cas": "100-41-4",
+    "smiles": "CCC1=CC=CC=C1",
+    "aliases": [
+      "C6H5CH2CH3"
+    ],
+    "category": "芳香烃",
+    "description": "苯环连接一个乙基，与三种二甲苯的分子式相同，是生产苯乙烯的主要原料。"
+  },
+  {
+    "id": "o-xylene",
+    "zh": "邻二甲苯",
+    "en": "o-Xylene",
+    "formula": "C8H10",
+    "cas": "95-47-6",
+    "smiles": "CC1=CC=CC=C1C",
+    "aliases": [
+      "1,2-二甲苯",
+      "二甲苯"
+    ],
+    "category": "芳香烃",
+    "description": "两个甲基位于苯环相邻的位置，是生产邻苯二甲酸酐的重要原料。"
+  },
+  {
+    "id": "m-xylene",
+    "zh": "间二甲苯",
+    "en": "m-Xylene",
+    "formula": "C8H10",
+    "cas": "108-38-3",
+    "smiles": "CC1=CC(=CC=C1)C",
+    "aliases": [
+      "1,3-二甲苯",
+      "二甲苯"
+    ],
+    "category": "芳香烃",
+    "description": "苯环上的两个甲基之间隔着一个环碳，环上有三种不同化学环境的氢原子。"
+  },
+  {
+    "id": "p-xylene",
+    "zh": "对二甲苯",
+    "en": "p-Xylene",
+    "formula": "C8H10",
+    "cas": "106-42-3",
+    "smiles": "CC1=CC=C(C=C1)C",
+    "aliases": [
+      "1,4-二甲苯",
+      "二甲苯",
+      "PX"
+    ],
+    "category": "芳香烃",
+    "description": "两个甲基位于苯环相对的位置，分子对称性较高，是聚酯产业的重要原料。"
+  },
+  {
+    "id": "styrene",
+    "zh": "苯乙烯",
+    "en": "Styrene",
+    "formula": "C8H8",
+    "cas": "100-42-5",
+    "smiles": "C=CC1=CC=CC=C1",
+    "aliases": [
+      "乙烯基苯",
+      "C6H5CH=CH2"
+    ],
+    "category": "芳香烃",
+    "description": "与苯环相连的乙烯基含有碳碳双键，可发生加聚反应形成聚苯乙烯。"
+  },
+  {
+    "id": "naphthalene",
+    "zh": "萘",
+    "en": "Naphthalene",
+    "formula": "C10H8",
+    "cas": "91-20-3",
+    "smiles": "C1=CC=C2C=CC=CC2=C1",
+    "aliases": [],
+    "category": "芳香烃",
+    "description": "两个苯环共用一条碳碳键，组成平面稠环骨架，常温下的固体容易升华。"
+  },
+  {
+    "id": "anthracene",
+    "zh": "蒽",
+    "en": "Anthracene",
+    "formula": "C14H10",
+    "cas": "120-12-7",
+    "smiles": "C1=CC=C2C=C3C=CC=CC3=CC2=C1",
+    "aliases": [],
+    "category": "芳香烃",
+    "description": "三个苯环沿直线排列并共享相邻边，是研究稠环芳香性和荧光的常见分子。"
+  },
+  {
+    "id": "phenanthrene",
+    "zh": "菲",
+    "en": "Phenanthrene",
+    "formula": "C14H10",
+    "cas": "85-01-8",
+    "smiles": "C1=CC=C2C(=C1)C=CC3=CC=CC=C32",
+    "aliases": [],
+    "category": "芳香烃",
+    "description": "三个六元芳环呈折角状稠合，与直线排列的蒽互为同分异构体。"
+  },
+  {
+    "id": "phenol",
+    "zh": "苯酚",
+    "en": "Phenol",
+    "formula": "C6H6O",
+    "cas": "108-95-2",
+    "smiles": "C1=CC=C(C=C1)O",
+    "aliases": [
+      "石炭酸",
+      "C6H5OH"
+    ],
+    "category": "酚类",
+    "description": "羟基直接与苯环相连，失去质子后形成的苯氧负离子能通过共振稳定。"
+  },
+  {
+    "id": "catechol",
+    "zh": "邻苯二酚",
+    "en": "Catechol",
+    "formula": "C6H6O2",
+    "cas": "120-80-9",
+    "smiles": "C1=CC=C(C(=C1)O)O",
+    "aliases": [
+      "儿茶酚",
+      "1,2-苯二酚"
+    ],
+    "category": "酚类",
+    "description": "相邻的两个羟基可以共同参与金属配位，这一结构也出现在多巴胺分子中。"
+  },
+  {
+    "id": "resorcinol",
+    "zh": "间苯二酚",
+    "en": "Resorcinol",
+    "formula": "C6H6O2",
+    "cas": "108-46-3",
+    "smiles": "C1=CC(=CC(=C1)O)O",
+    "aliases": [
+      "雷琐辛",
+      "1,3-苯二酚"
+    ],
+    "category": "酚类",
+    "description": "两个羟基位于苯环的间位，是合成染料以及某些树脂的原料。"
+  },
+  {
+    "id": "hydroquinone",
+    "zh": "对苯二酚",
+    "en": "Hydroquinone",
+    "formula": "C6H6O2",
+    "cas": "123-31-9",
+    "smiles": "C1=CC(=CC=C1O)O",
+    "aliases": [
+      "氢醌",
+      "1,4-苯二酚"
+    ],
+    "category": "酚类",
+    "description": "苯环的对位各有一个羟基，与对苯醌构成一对常见的氧化还原物质。"
+  },
+  {
+    "id": "benzyl-alcohol",
+    "zh": "苯甲醇",
+    "en": "Benzyl alcohol",
+    "formula": "C7H8O",
+    "cas": "100-51-6",
+    "smiles": "C1=CC=C(C=C1)CO",
+    "aliases": [
+      "苄醇",
+      "C6H5CH2OH"
+    ],
+    "category": "醇类",
+    "description": "羟基与苯环之间隔着一个亚甲基，因此归入醇类，可用作芳香族溶剂。"
+  },
+  {
+    "id": "1-propanol",
+    "zh": "正丙醇",
+    "en": "1-Propanol",
+    "formula": "C3H8O",
+    "cas": "71-23-8",
+    "smiles": "CCCO",
+    "aliases": [
+      "丙醇",
+      "1-丙醇",
+      "CH3CH2CH2OH"
+    ],
+    "category": "醇类",
+    "description": "羟基位于三个碳原子组成的直链末端，属于伯醇，与异丙醇互为位置异构体。"
+  },
+  {
+    "id": "isopropanol",
+    "zh": "异丙醇",
+    "en": "Isopropanol",
+    "formula": "C3H8O",
+    "cas": "67-63-0",
+    "smiles": "CC(C)O",
+    "aliases": [
+      "2-丙醇",
+      "IPA"
+    ],
+    "category": "醇类",
+    "description": "羟基连接在中间的碳原子上，属于仲醇，常见于电子产品清洁剂。"
+  },
+  {
+    "id": "1-butanol",
+    "zh": "正丁醇",
+    "en": "1-Butanol",
+    "formula": "C4H10O",
+    "cas": "71-36-3",
+    "smiles": "CCCCO",
+    "aliases": [
+      "丁醇",
+      "1-丁醇"
+    ],
+    "category": "醇类",
+    "description": "碳链没有支链，羟基位于末端。与乙醇相比，它在水中的溶解度较低。"
+  },
+  {
+    "id": "2-butanol",
+    "zh": "仲丁醇",
+    "en": "2-Butanol",
+    "formula": "C4H10O",
+    "cas": "78-92-2",
+    "smiles": "CCC(C)O",
+    "aliases": [
+      "2-丁醇"
+    ],
+    "category": "醇类",
+    "description": "连接羟基的碳原子还分别连接氢、甲基和乙基，因此分子具有手性。"
+  },
+  {
+    "id": "isobutanol",
+    "zh": "异丁醇",
+    "en": "Isobutanol",
+    "formula": "C4H10O",
+    "cas": "78-83-1",
+    "smiles": "CC(C)CO",
+    "aliases": [
+      "2-甲基-1-丙醇"
+    ],
+    "category": "醇类",
+    "description": "虽然碳链带有支链，羟基仍连接在末端碳上，属于伯醇，可用作涂料溶剂。"
+  },
+  {
+    "id": "tert-butanol",
+    "zh": "叔丁醇",
+    "en": "tert-Butanol",
+    "formula": "C4H10O",
+    "cas": "75-65-0",
+    "smiles": "CC(C)(C)O",
+    "aliases": [
+      "2-甲基-2-丙醇"
+    ],
+    "category": "醇类",
+    "description": "与羟基直接相连的碳原子还连有三个甲基，是结构最简单的叔醇。"
+  },
+  {
+    "id": "ethylene-glycol",
+    "zh": "乙二醇",
+    "en": "Ethylene glycol",
+    "formula": "C2H6O2",
+    "cas": "107-21-1",
+    "smiles": "C(CO)O",
+    "aliases": [
+      "甘醇",
+      "HOCH2CH2OH",
+      "EG"
+    ],
+    "category": "醇类",
+    "description": "两个相邻碳原子各带一个羟基，可与水形成氢键，常用于防冻液和聚酯生产。"
+  },
+  {
+    "id": "propylene-glycol",
+    "zh": "1,2-丙二醇",
+    "en": "Propylene glycol",
+    "formula": "C3H8O2",
+    "cas": "57-55-6",
+    "smiles": "CC(CO)O",
+    "aliases": [
+      "丙二醇",
+      "PG"
+    ],
+    "category": "醇类",
+    "description": "分子中同时含有伯醇和仲醇结构，容易与水混合，在日化产品中常作保湿剂。"
+  },
+  {
+    "id": "glycerol",
+    "zh": "甘油",
+    "en": "Glycerol",
+    "formula": "C3H8O3",
+    "cas": "56-81-5",
+    "smiles": "C(C(CO)O)O",
+    "aliases": [
+      "丙三醇",
+      "Glycerin"
+    ],
+    "category": "醇类",
+    "description": "三个碳原子各连接一个羟基，具有吸湿性，也是油脂分子的骨架之一。"
+  },
+  {
+    "id": "diethyl-ether",
+    "zh": "乙醚",
+    "en": "Diethyl ether",
+    "formula": "C4H10O",
+    "cas": "60-29-7",
+    "smiles": "CCOCC",
+    "aliases": [
+      "二乙醚",
+      "C2H5OC2H5"
+    ],
+    "category": "醚类",
+    "description": "两个乙基通过一个氧原子相连，分子之间不能形成常规的羟基氢键，容易挥发。"
+  },
+  {
+    "id": "tetrahydrofuran",
+    "zh": "四氢呋喃",
+    "en": "Tetrahydrofuran",
+    "formula": "C4H8O",
+    "cas": "109-99-9",
+    "smiles": "C1CCOC1",
+    "aliases": [
+      "THF"
+    ],
+    "category": "醚类",
+    "description": "四个碳原子和一个氧原子构成饱和五元环，是能与水混溶的有机溶剂。"
+  },
+  {
+    "id": "anisole",
+    "zh": "苯甲醚",
+    "en": "Anisole",
+    "formula": "C7H8O",
+    "cas": "100-66-3",
+    "smiles": "COC1=CC=CC=C1",
+    "aliases": [
+      "甲氧基苯",
+      "C6H5OCH3"
+    ],
+    "category": "醚类",
+    "description": "苯环与甲基通过氧原子连接，分子式与苯甲醇相同，官能团却不同。"
+  },
+  {
+    "id": "formaldehyde",
+    "zh": "甲醛",
+    "en": "Formaldehyde",
+    "formula": "CH2O",
+    "cas": "50-00-0",
+    "smiles": "C=O",
+    "aliases": [
+      "蚁醛",
+      "HCHO"
+    ],
+    "category": "醛类",
+    "description": "羰基碳连接两个氢原子，是结构最简单的醛。甲醛的水溶液俗称福尔马林。"
+  },
+  {
+    "id": "acetaldehyde",
+    "zh": "乙醛",
+    "en": "Acetaldehyde",
+    "formula": "C2H4O",
+    "cas": "75-07-0",
+    "smiles": "CC=O",
+    "aliases": [
+      "CH3CHO",
+      "Ethanal"
+    ],
+    "category": "醛类",
+    "description": "一个甲基与醛基相连，是乙醇转化为乙酸过程中可以出现的中间产物。"
+  },
+  {
+    "id": "propanal",
+    "zh": "丙醛",
+    "en": "Propanal",
+    "formula": "C3H6O",
+    "cas": "123-38-6",
+    "smiles": "CCC=O",
+    "aliases": [
+      "CH3CH2CHO"
+    ],
+    "category": "醛类",
+    "description": "三碳链末端含有醛基，和羰基位于中间的丙酮构成官能团异构体。"
+  },
+  {
+    "id": "butanal",
+    "zh": "丁醛",
+    "en": "Butanal",
+    "formula": "C4H8O",
+    "cas": "123-72-8",
+    "smiles": "CCCC=O",
+    "aliases": [
+      "正丁醛"
+    ],
+    "category": "醛类",
+    "description": "醛基与一个正丙基相连，碳骨架没有支链，是制造丁醇及有机酸的原料。"
+  },
+  {
+    "id": "benzaldehyde",
+    "zh": "苯甲醛",
+    "en": "Benzaldehyde",
+    "formula": "C7H6O",
+    "cas": "100-52-7",
+    "smiles": "C1=CC=C(C=C1)C=O",
+    "aliases": [
+      "C6H5CHO"
+    ],
+    "category": "醛类",
+    "description": "醛基直接连接苯环，具有典型的苦杏仁气味，常用于香料工业。"
+  },
+  {
+    "id": "vanillin",
+    "zh": "香兰素",
+    "en": "Vanillin",
+    "formula": "C8H8O3",
+    "cas": "121-33-5",
+    "smiles": "COC1=C(C=CC(=C1)C=O)O",
+    "aliases": [
+      "香草醛",
+      "香草素"
+    ],
+    "category": "醛类",
+    "description": "苯环上同时连接醛基、甲氧基和羟基，是香草荚中重要的香气成分。"
+  },
+  {
+    "id": "acetone",
+    "zh": "丙酮",
+    "en": "Acetone",
+    "formula": "C3H6O",
+    "cas": "67-64-1",
+    "smiles": "CC(=O)C",
+    "aliases": [
+      "二甲基酮",
+      "CH3COCH3",
+      "Propanone"
+    ],
+    "category": "酮类",
+    "description": "羰基的两侧各连一个甲基，是最简单的酮，常用作清洁剂和涂料溶剂。"
+  },
+  {
+    "id": "butanone",
+    "zh": "丁酮",
+    "en": "Butanone",
+    "formula": "C4H8O",
+    "cas": "78-93-3",
+    "smiles": "CCC(=O)C",
+    "aliases": [
+      "甲乙酮",
+      "2-丁酮",
+      "MEK"
+    ],
+    "category": "酮类",
+    "description": "羰基两侧分别连接一个甲基和一个乙基，是涂料和胶黏剂中常用的溶剂。"
+  },
+  {
+    "id": "cyclohexanone",
+    "zh": "环己酮",
+    "en": "Cyclohexanone",
+    "formula": "C6H10O",
+    "cas": "108-94-1",
+    "smiles": "C1CCC(=O)CC1",
+    "aliases": [],
+    "category": "酮类",
+    "description": "羰基碳是六元碳环的一部分，工业上用于生产尼龙所需的原料。"
+  },
+  {
+    "id": "acetophenone",
+    "zh": "苯乙酮",
+    "en": "Acetophenone",
+    "formula": "C8H8O",
+    "cas": "98-86-2",
+    "smiles": "CC(=O)C1=CC=CC=C1",
+    "aliases": [
+      "甲基苯基酮",
+      "C6H5COCH3"
+    ],
+    "category": "酮类",
+    "description": "羰基的一侧连接苯环，另一侧连接甲基，属于芳香酮，常用于香料合成。"
+  },
+  {
+    "id": "formic-acid",
+    "zh": "甲酸",
+    "en": "Formic acid",
+    "formula": "CH2O2",
+    "cas": "64-18-6",
+    "smiles": "C(=O)O",
+    "aliases": [
+      "蚁酸",
+      "HCOOH"
+    ],
+    "category": "羧酸",
+    "description": "羧基直接连接一个氢原子，既具有酸性，也表现出还原性，存在于一些蚂蚁体内。"
+  },
+  {
+    "id": "acetic-acid",
+    "zh": "乙酸",
+    "en": "Acetic acid",
+    "formula": "C2H4O2",
+    "cas": "64-19-7",
+    "smiles": "CC(=O)O",
+    "aliases": [
+      "醋酸",
+      "冰醋酸",
+      "CH3COOH"
+    ],
+    "category": "羧酸",
+    "description": "食醋酸味的主要来源。一个甲基与一个羧基相连，在水中只有一部分电离。"
+  },
+  {
+    "id": "propionic-acid",
+    "zh": "丙酸",
+    "en": "Propionic acid",
+    "formula": "C3H6O2",
+    "cas": "79-09-4",
+    "smiles": "CCC(=O)O",
+    "aliases": [
+      "初油酸",
+      "CH3CH2COOH"
+    ],
+    "category": "羧酸",
+    "description": "三碳饱和一元羧酸，分子中乙基与羧基相连，其盐类常见于烘焙食品中。"
+  },
+  {
+    "id": "butyric-acid",
+    "zh": "丁酸",
+    "en": "Butyric acid",
+    "formula": "C4H8O2",
+    "cas": "107-92-6",
+    "smiles": "CCCC(=O)O",
+    "aliases": [
+      "正丁酸"
+    ],
+    "category": "羧酸",
+    "description": "含四个碳原子的直链羧酸，游离丁酸有明显气味，某些丁酸酯则带有果香。"
+  },
+  {
+    "id": "acrylic-acid",
+    "zh": "丙烯酸",
+    "en": "Acrylic acid",
+    "formula": "C3H4O2",
+    "cas": "79-10-7",
+    "smiles": "C=CC(=O)O",
+    "aliases": [
+      "CH2=CHCOOH"
+    ],
+    "category": "羧酸",
+    "description": "分子中的碳碳双键与羧基共轭，可参与聚合反应，形成吸水材料的分子骨架。"
+  },
+  {
+    "id": "oxalic-acid",
+    "zh": "草酸",
+    "en": "Oxalic acid",
+    "formula": "C2H2O4",
+    "cas": "144-62-7",
+    "smiles": "C(=O)(C(=O)O)O",
+    "aliases": [
+      "乙二酸",
+      "H2C2O4",
+      "HOOC-COOH"
+    ],
+    "category": "羧酸",
+    "description": "两个羧基直接相连，是最简单的二元羧酸，在菠菜等植物中以盐等形式存在。"
+  },
+  {
+    "id": "malonic-acid",
+    "zh": "丙二酸",
+    "en": "Malonic acid",
+    "formula": "C3H4O4",
+    "cas": "141-82-2",
+    "smiles": "C(C(=O)O)C(=O)O",
+    "aliases": [
+      "胡萝卜酸"
+    ],
+    "category": "羧酸",
+    "description": "两个羧基之间只隔一个亚甲基，中间碳上的氢受到两侧羧基的影响。"
+  },
+  {
+    "id": "succinic-acid",
+    "zh": "琥珀酸",
+    "en": "Succinic acid",
+    "formula": "C4H6O4",
+    "cas": "110-15-6",
+    "smiles": "C(CC(=O)O)C(=O)O",
+    "aliases": [
+      "丁二酸"
+    ],
+    "category": "羧酸",
+    "description": "四碳二元羧酸，两个羧基之间隔着两个亚甲基。琥珀酸根参与三羧酸循环。"
+  },
+  {
+    "id": "adipic-acid",
+    "zh": "己二酸",
+    "en": "Adipic acid",
+    "formula": "C6H10O4",
+    "cas": "124-04-9",
+    "smiles": "C(CCC(=O)O)CC(=O)O",
+    "aliases": [
+      "肥酸"
+    ],
+    "category": "羧酸",
+    "description": "直链的两端各有一个羧基，可与己二胺缩聚形成尼龙六六。"
+  },
+  {
+    "id": "benzoic-acid",
+    "zh": "苯甲酸",
+    "en": "Benzoic acid",
+    "formula": "C7H6O2",
+    "cas": "65-85-0",
+    "smiles": "C1=CC=C(C=C1)C(=O)O",
+    "aliases": [
+      "安息香酸",
+      "C6H5COOH"
+    ],
+    "category": "羧酸",
+    "description": "羧基直接连在苯环上，是结构最简单的芳香族一元羧酸，苯甲酸钠是它的盐。"
+  },
+  {
+    "id": "salicylic-acid",
+    "zh": "水杨酸",
+    "en": "Salicylic acid",
+    "formula": "C7H6O3",
+    "cas": "69-72-7",
+    "smiles": "C1=CC=C(C(=C1)C(=O)O)O",
+    "aliases": [
+      "邻羟基苯甲酸",
+      "2-羟基苯甲酸"
+    ],
+    "category": "羧酸",
+    "description": "苯环上的羟基和羧基处于邻位，可形成分子内氢键，结构上与阿司匹林相关。"
+  },
+  {
+    "id": "terephthalic-acid",
+    "zh": "对苯二甲酸",
+    "en": "Terephthalic acid",
+    "formula": "C8H6O4",
+    "cas": "100-21-0",
+    "smiles": "C1=CC(=CC=C1C(=O)O)C(=O)O",
+    "aliases": [
+      "PTA",
+      "1,4-苯二甲酸"
+    ],
+    "category": "羧酸",
+    "description": "两个羧基位于苯环的对位，可与乙二醇缩聚，形成饮料瓶常用的聚酯材料。"
+  },
+  {
+    "id": "lactic-acid",
+    "zh": "乳酸",
+    "en": "Lactic acid",
+    "formula": "C3H6O3",
+    "cas": "50-21-5",
+    "smiles": "CC(C(=O)O)O",
+    "aliases": [
+      "2-羟基丙酸"
+    ],
+    "category": "羧酸",
+    "description": "与羧基相邻的碳原子上连有一个羟基，具有手性，常见于发酵食品。"
+  },
+  {
+    "id": "citric-acid",
+    "zh": "柠檬酸",
+    "en": "Citric acid",
+    "formula": "C6H8O7",
+    "cas": "77-92-9",
+    "smiles": "C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+    "aliases": [
+      "枸橼酸"
+    ],
+    "category": "羧酸",
+    "description": "分子中含有三个羧基和一个羟基，是柑橘类水果中重要的酸味物质。"
+  },
+  {
+    "id": "stearic-acid",
+    "zh": "硬脂酸",
+    "en": "Stearic acid",
+    "formula": "C18H36O2",
+    "cas": "57-11-4",
+    "smiles": "CCCCCCCCCCCCCCCCCC(=O)O",
+    "aliases": [
+      "十八烷酸",
+      "C17H35COOH"
+    ],
+    "category": "脂肪酸",
+    "description": "碳链中不含碳碳双键，是常见的十八碳饱和脂肪酸，存在于多种动植物油脂中。"
+  },
+  {
+    "id": "palmitic-acid",
+    "zh": "棕榈酸",
+    "en": "Palmitic acid",
+    "formula": "C16H32O2",
+    "cas": "57-10-3",
+    "smiles": "CCCCCCCCCCCCCCCC(=O)O",
+    "aliases": [
+      "软脂酸",
+      "十六烷酸"
+    ],
+    "category": "脂肪酸",
+    "description": "十六碳饱和脂肪酸，长碳链的一端带有羧基，是许多天然油脂的组成成分。"
+  },
+  {
+    "id": "oleic-acid",
+    "zh": "油酸",
+    "en": "Oleic acid",
+    "formula": "C18H34O2",
+    "cas": "112-80-1",
+    "smiles": "CCCCCCCC/C=C\\CCCCCCCC(=O)O",
+    "aliases": [
+      "顺式-9-十八碳烯酸"
+    ],
+    "category": "脂肪酸",
+    "description": "十八碳链中含有一个顺式双键，使碳链产生弯折，是橄榄油中的主要脂肪酸。"
+  },
+  {
+    "id": "methyl-formate",
+    "zh": "甲酸甲酯",
+    "en": "Methyl formate",
+    "formula": "C2H4O2",
+    "cas": "107-31-3",
+    "smiles": "COC=O",
+    "aliases": [
+      "HCOOCH3"
+    ],
+    "category": "酯类",
+    "description": "最简单的羧酸酯，甲酸的羟基被甲氧基取代，与乙酸互为同分异构体。"
+  },
+  {
+    "id": "ethyl-formate",
+    "zh": "甲酸乙酯",
+    "en": "Ethyl formate",
+    "formula": "C3H6O2",
+    "cas": "109-94-4",
+    "smiles": "CCOC=O",
+    "aliases": [
+      "HCOOCH2CH3"
+    ],
+    "category": "酯类",
+    "description": "甲酸与乙醇对应的酯，具有果香，与乙酸甲酯互为同分异构体。"
+  },
+  {
+    "id": "methyl-acetate",
+    "zh": "乙酸甲酯",
+    "en": "Methyl acetate",
+    "formula": "C3H6O2",
+    "cas": "79-20-9",
+    "smiles": "CC(=O)OC",
+    "aliases": [
+      "醋酸甲酯",
+      "CH3COOCH3"
+    ],
+    "category": "酯类",
+    "description": "酯基两侧各连有一个甲基，两个甲基的化学环境不同，常用作挥发性溶剂。"
+  },
+  {
+    "id": "ethyl-acetate",
+    "zh": "乙酸乙酯",
+    "en": "Ethyl acetate",
+    "formula": "C4H8O2",
+    "cas": "141-78-6",
+    "smiles": "CCOC(=O)C",
+    "aliases": [
+      "醋酸乙酯",
+      "CH3COOC2H5",
+      "EtOAc"
+    ],
+    "category": "酯类",
+    "description": "乙酸与乙醇对应的酯，有明显的果香，是涂料和胶黏剂中常用的溶剂。"
+  },
+  {
+    "id": "butyl-acetate",
+    "zh": "乙酸丁酯",
+    "en": "Butyl acetate",
+    "formula": "C6H12O2",
+    "cas": "123-86-4",
+    "smiles": "CCCCOC(=O)C",
+    "aliases": [
+      "醋酸丁酯",
+      "乙酸正丁酯"
+    ],
+    "category": "酯类",
+    "description": "乙酸与正丁醇对应的酯，带有果香，常用作涂料及油墨中的溶剂。"
+  },
+  {
+    "id": "isoamyl-acetate",
+    "zh": "乙酸异戊酯",
+    "en": "Isoamyl acetate",
+    "formula": "C7H14O2",
+    "cas": "123-92-2",
+    "smiles": "CC(C)CCOC(=O)C",
+    "aliases": [
+      "醋酸异戊酯"
+    ],
+    "category": "酯类",
+    "description": "分子中含有带支链的五碳烷基，是成熟香蕉中具有代表性的香气成分。"
+  },
+  {
+    "id": "ethyl-butyrate",
+    "zh": "丁酸乙酯",
+    "en": "Ethyl butyrate",
+    "formula": "C6H12O2",
+    "cas": "105-54-4",
+    "smiles": "CCCC(=O)OCC",
+    "aliases": [
+      "正丁酸乙酯"
+    ],
+    "category": "酯类",
+    "description": "正丁酸与乙醇对应的酯，具有类似菠萝的水果香气，常用于调配香精。"
+  },
+  {
+    "id": "acetic-anhydride",
+    "zh": "乙酸酐",
+    "en": "Acetic anhydride",
+    "formula": "C4H6O3",
+    "cas": "108-24-7",
+    "smiles": "CC(=O)OC(=O)C",
+    "aliases": [
+      "醋酸酐",
+      "乙酐",
+      "(CH3CO)2O"
+    ],
+    "category": "酸酐",
+    "description": "两个乙酰基通过一个氧原子相连，结构上相当于两个乙酸分子脱去一分子水。"
+  },
+  {
+    "id": "chloromethane",
+    "zh": "一氯甲烷",
+    "en": "Chloromethane",
+    "formula": "CH3Cl",
+    "cas": "74-87-3",
+    "smiles": "CCl",
+    "aliases": [
+      "氯甲烷",
+      "CH3Cl"
+    ],
+    "category": "卤代烃",
+    "description": "甲烷中一个氢原子被氯原子取代，碳氯键具有极性，分子整体也有极性。"
+  },
+  {
+    "id": "dichloromethane",
+    "zh": "二氯甲烷",
+    "en": "Dichloromethane",
+    "formula": "CH2Cl2",
+    "cas": "75-09-2",
+    "smiles": "C(Cl)Cl",
+    "aliases": [
+      "DCM",
+      "CH2Cl2"
+    ],
+    "category": "卤代烃",
+    "description": "两个氢原子和两个氯原子围绕四面体中心的碳原子排列，常用作有机溶剂。"
+  },
+  {
+    "id": "chloroform",
+    "zh": "三氯甲烷",
+    "en": "Chloroform",
+    "formula": "CHCl3",
+    "cas": "67-66-3",
+    "smiles": "C(Cl)(Cl)Cl",
+    "aliases": [
+      "氯仿",
+      "CHCl3"
+    ],
+    "category": "卤代烃",
+    "description": "甲烷的三个氢原子被氯原子取代，四面体中的键偶极不能完全抵消。"
+  },
+  {
+    "id": "carbon-tetrachloride",
+    "zh": "四氯化碳",
+    "en": "Carbon tetrachloride",
+    "formula": "CCl4",
+    "cas": "56-23-5",
+    "smiles": "C(Cl)(Cl)(Cl)Cl",
+    "aliases": [
+      "四氯甲烷",
+      "CCl4"
+    ],
+    "category": "卤代烃",
+    "description": "四个氯原子在正四面体的顶点上对称分布，碳氯键有极性，分子整体无极性。"
+  },
+  {
+    "id": "vinyl-chloride",
+    "zh": "氯乙烯",
+    "en": "Vinyl chloride",
+    "formula": "C2H3Cl",
+    "cas": "75-01-4",
+    "smiles": "C=CCl",
+    "aliases": [
+      "氯乙烯单体",
+      "CH2=CHCl"
+    ],
+    "category": "卤代烃",
+    "description": "氯原子直接连接在双键碳上，是制造聚氯乙烯塑料的单体。"
+  },
+  {
+    "id": "1-2-dibromoethane",
+    "zh": "1,2-二溴乙烷",
+    "en": "1,2-Dibromoethane",
+    "formula": "C2H4Br2",
+    "cas": "106-93-4",
+    "smiles": "C(CBr)Br",
+    "aliases": [
+      "二溴乙烷"
+    ],
+    "category": "卤代烃",
+    "description": "两个相邻的碳原子各带一个溴原子，是乙烯与溴发生加成反应的产物。"
+  },
+  {
+    "id": "bromoethane",
+    "zh": "溴乙烷",
+    "en": "Bromoethane",
+    "formula": "C2H5Br",
+    "cas": "74-96-4",
+    "smiles": "CCBr",
+    "aliases": [
+      "乙基溴",
+      "C2H5Br"
+    ],
+    "category": "卤代烃",
+    "description": "一个乙基与溴原子相连，分子中的碳溴键是学习取代和消去反应的常见例子。"
+  },
+  {
+    "id": "chlorobenzene",
+    "zh": "氯苯",
+    "en": "Chlorobenzene",
+    "formula": "C6H5Cl",
+    "cas": "108-90-7",
+    "smiles": "C1=CC=C(C=C1)Cl",
+    "aliases": [
+      "一氯苯",
+      "C6H5Cl"
+    ],
+    "category": "卤代烃",
+    "description": "氯原子直接与苯环相连，碳氯键具有部分双键性质，是典型的芳香卤代烃。"
+  },
+  {
+    "id": "nitrobenzene",
+    "zh": "硝基苯",
+    "en": "Nitrobenzene",
+    "formula": "C6H5NO2",
+    "cas": "98-95-3",
+    "smiles": "C1=CC=C(C=C1)[N+](=O)[O-]",
+    "aliases": [
+      "C6H5NO2"
+    ],
+    "category": "硝基化合物",
+    "description": "苯环连接一个硝基，硝基有较强的吸电子作用，能改变苯环上电子的分布。"
+  },
+  {
+    "id": "aniline",
+    "zh": "苯胺",
+    "en": "Aniline",
+    "formula": "C6H7N",
+    "cas": "62-53-3",
+    "smiles": "C1=CC=C(C=C1)N",
+    "aliases": [
+      "氨基苯",
+      "C6H5NH2"
+    ],
+    "category": "胺类",
+    "description": "氨基直接连在苯环上，氮原子的孤电子对可以参与共轭，碱性弱于甲胺。"
+  },
+  {
+    "id": "methylamine",
+    "zh": "甲胺",
+    "en": "Methylamine",
+    "formula": "CH5N",
+    "cas": "74-89-5",
+    "smiles": "CN",
+    "aliases": [
+      "一甲胺",
+      "CH3NH2"
+    ],
+    "category": "胺类",
+    "description": "氨分子中的一个氢原子被甲基取代，属于伯胺，氮原子可以接受质子。"
+  },
+  {
+    "id": "dimethyl-sulfide",
+    "zh": "二甲硫醚",
+    "en": "Dimethyl sulfide",
+    "formula": "C2H6S",
+    "cas": "75-18-3",
+    "smiles": "CSC",
+    "aliases": [
+      "甲硫醚",
+      "DMS"
+    ],
+    "category": "硫醚",
+    "description": "两个甲基由一个硫原子连接，是海洋环境中具有特殊气味的挥发性含硫物质。"
+  },
+  {
+    "id": "dimethyl-sulfoxide",
+    "zh": "二甲基亚砜",
+    "en": "Dimethyl sulfoxide",
+    "formula": "C2H6OS",
+    "cas": "67-68-5",
+    "smiles": "CS(=O)C",
+    "aliases": [
+      "DMSO"
+    ],
+    "category": "亚砜",
+    "description": "两个甲基与亚砜基中的硫原子相连，分子极性较大，是常见的极性非质子溶剂。"
+  },
+  {
+    "id": "acetonitrile",
+    "zh": "乙腈",
+    "en": "Acetonitrile",
+    "formula": "C2H3N",
+    "cas": "75-05-8",
+    "smiles": "CC#N",
+    "aliases": [
+      "甲基氰",
+      "CH3CN",
+      "MeCN"
+    ],
+    "category": "腈类",
+    "description": "甲基与氰基相连，碳氮三键使分子具有明显极性，常用于液相色谱分析。"
+  },
+  {
+    "id": "acrylonitrile",
+    "zh": "丙烯腈",
+    "en": "Acrylonitrile",
+    "formula": "C3H3N",
+    "cas": "107-13-1",
+    "smiles": "C=CC#N",
+    "aliases": [
+      "乙烯基氰",
+      "CH2=CHCN"
+    ],
+    "category": "腈类",
+    "description": "碳碳双键与氰基相连，聚合形成的聚丙烯腈是腈纶的重要原料。"
+  },
+  {
+    "id": "dimethylformamide",
+    "zh": "N,N-二甲基甲酰胺",
+    "en": "Dimethylformamide",
+    "formula": "C3H7NO",
+    "cas": "68-12-2",
+    "smiles": "CN(C)C=O",
+    "aliases": [
+      "DMF",
+      "二甲基甲酰胺"
+    ],
+    "category": "酰胺",
+    "description": "甲酰胺氮原子上的两个氢原子被甲基取代，属于常见的极性非质子溶剂。"
+  },
+  {
+    "id": "acetamide",
+    "zh": "乙酰胺",
+    "en": "Acetamide",
+    "formula": "C2H5NO",
+    "cas": "60-35-5",
+    "smiles": "CC(=O)N",
+    "aliases": [
+      "CH3CONH2"
+    ],
+    "category": "酰胺",
+    "description": "乙酰基和氨基直接相连，氮原子上的孤电子对与羰基共轭，使碳氮键具有部分双键性质。"
+  },
+  {
+    "id": "pyridine",
+    "zh": "吡啶",
+    "en": "Pyridine",
+    "formula": "C5H5N",
+    "cas": "110-86-1",
+    "smiles": "C1=CC=NC=C1",
+    "aliases": [
+      "氮杂苯",
+      "C5H5N"
+    ],
+    "category": "杂环化合物",
+    "description": "苯环中的一个碳氢单元被氮原子替代，氮原子上的孤电子对可以接受质子。"
+  },
+  {
+    "id": "furan",
+    "zh": "呋喃",
+    "en": "Furan",
+    "formula": "C4H4O",
+    "cas": "110-00-9",
+    "smiles": "C1=COC=C1",
+    "aliases": [
+      "氧杂茂"
+    ],
+    "category": "杂环化合物",
+    "description": "四个碳原子与一个氧原子构成五元芳香环，氧的一对孤电子参与环状共轭。"
+  },
+  {
+    "id": "pyrrole",
+    "zh": "吡咯",
+    "en": "Pyrrole",
+    "formula": "C4H5N",
+    "cas": "109-97-7",
+    "smiles": "C1=CNC=C1",
+    "aliases": [
+      "氮杂茂"
+    ],
+    "category": "杂环化合物",
+    "description": "氮原子连接一个氢原子，氮的孤电子对参与五元环的芳香共轭体系。"
+  },
+  {
+    "id": "thiophene",
+    "zh": "噻吩",
+    "en": "Thiophene",
+    "formula": "C4H4S",
+    "cas": "110-02-1",
+    "smiles": "C1=CSC=C1",
+    "aliases": [
+      "硫杂茂"
+    ],
+    "category": "杂环化合物",
+    "description": "四个碳原子和一个硫原子构成五元芳香环，常见于有机电子材料的分子骨架中。"
+  },
+  {
+    "id": "glycine",
+    "zh": "甘氨酸",
+    "en": "Glycine",
+    "formula": "C2H5NO2",
+    "cas": "56-40-6",
+    "smiles": "NCC(=O)O",
+    "aliases": [
+      "Gly"
+    ],
+    "category": "氨基酸",
+    "description": "侧链只有一个氢原子，是常见蛋白质氨基酸中唯一没有手性中心的一种。"
+  },
+  {
+    "id": "alanine",
+    "zh": "丙氨酸",
+    "en": "Alanine",
+    "formula": "C3H7NO2",
+    "cas": "56-41-7",
+    "smiles": "N[C@@H](C)C(=O)O",
+    "aliases": [
+      "Ala",
+      "L-丙氨酸",
+      "L-Alanine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链是一个甲基，属于非极性氨基酸。与甘氨酸相比，多了一个手性中心。"
+  },
+  {
+    "id": "valine",
+    "zh": "缬氨酸",
+    "en": "Valine",
+    "formula": "C5H11NO2",
+    "cas": "72-18-4",
+    "smiles": "N[C@@H](C(C)C)C(=O)O",
+    "aliases": [
+      "Val",
+      "L-缬氨酸",
+      "L-Valine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链是一个异丙基，与亮氨酸、异亮氨酸同属支链氨基酸。"
+  },
+  {
+    "id": "leucine",
+    "zh": "亮氨酸",
+    "en": "Leucine",
+    "formula": "C6H13NO2",
+    "cas": "61-90-5",
+    "smiles": "N[C@@H](CC(C)C)C(=O)O",
+    "aliases": [
+      "Leu",
+      "L-亮氨酸",
+      "L-Leucine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链为异丁基，具有疏水性，与异亮氨酸的区别在于碳链分支的位置。"
+  },
+  {
+    "id": "isoleucine",
+    "zh": "异亮氨酸",
+    "en": "Isoleucine",
+    "formula": "C6H13NO2",
+    "cas": "73-32-5",
+    "smiles": "N[C@@H]([C@@H](C)CC)C(=O)O",
+    "aliases": [
+      "Ile",
+      "L-异亮氨酸",
+      "L-Isoleucine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链在紧邻α碳的位置分支，整个分子含有两个手性碳原子。"
+  },
+  {
+    "id": "serine",
+    "zh": "丝氨酸",
+    "en": "Serine",
+    "formula": "C3H7NO3",
+    "cas": "56-45-1",
+    "smiles": "N[C@@H](CO)C(=O)O",
+    "aliases": [
+      "Ser",
+      "L-丝氨酸",
+      "L-Serine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链带有一个羟基，能形成氢键，也是蛋白质中常见的磷酸化位点。"
+  },
+  {
+    "id": "threonine",
+    "zh": "苏氨酸",
+    "en": "Threonine",
+    "formula": "C4H9NO3",
+    "cas": "72-19-5",
+    "smiles": "N[C@@H]([C@H](O)C)C(=O)O",
+    "aliases": [
+      "Thr",
+      "L-苏氨酸",
+      "L-Threonine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链上同时连有羟基和甲基，是常见的含两个手性中心的氨基酸。"
+  },
+  {
+    "id": "cysteine",
+    "zh": "半胱氨酸",
+    "en": "Cysteine",
+    "formula": "C3H7NO2S",
+    "cas": "52-90-4",
+    "smiles": "N[C@@H](CS)C(=O)O",
+    "aliases": [
+      "Cys",
+      "L-半胱氨酸",
+      "L-Cysteine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链带有巯基，两个半胱氨酸残基之间可以形成稳定蛋白质结构的二硫键。"
+  },
+  {
+    "id": "methionine",
+    "zh": "甲硫氨酸",
+    "en": "Methionine",
+    "formula": "C5H11NO2S",
+    "cas": "63-68-3",
+    "smiles": "N[C@@H](CCSC)C(=O)O",
+    "aliases": [
+      "Met",
+      "蛋氨酸",
+      "L-甲硫氨酸",
+      "L-Methionine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链含硫醚结构，常见的起始密码子在标准遗传密码表中对应甲硫氨酸。"
+  },
+  {
+    "id": "phenylalanine",
+    "zh": "苯丙氨酸",
+    "en": "Phenylalanine",
+    "formula": "C9H11NO2",
+    "cas": "63-91-2",
+    "smiles": "N[C@@H](Cc1ccccc1)C(=O)O",
+    "aliases": [
+      "Phe",
+      "L-苯丙氨酸",
+      "L-Phenylalanine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链含有一个苯环，具有疏水性，是典型的芳香族氨基酸。"
+  },
+  {
+    "id": "tyrosine",
+    "zh": "酪氨酸",
+    "en": "Tyrosine",
+    "formula": "C9H11NO3",
+    "cas": "60-18-4",
+    "smiles": "N[C@@H](Cc1ccc(O)cc1)C(=O)O",
+    "aliases": [
+      "Tyr",
+      "L-酪氨酸",
+      "L-Tyrosine"
+    ],
+    "category": "氨基酸",
+    "description": "与苯丙氨酸相比，侧链苯环的对位多了一个羟基，具有酚类的结构特征。"
+  },
+  {
+    "id": "tryptophan",
+    "zh": "色氨酸",
+    "en": "Tryptophan",
+    "formula": "C11H12N2O2",
+    "cas": "73-22-3",
+    "smiles": "N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O",
+    "aliases": [
+      "Trp",
+      "L-色氨酸",
+      "L-Tryptophan"
+    ],
+    "category": "氨基酸",
+    "description": "侧链具有吲哚环，可吸收紫外光，对蛋白质的天然荧光贡献显著。"
+  },
+  {
+    "id": "aspartic-acid",
+    "zh": "天冬氨酸",
+    "en": "Aspartic acid",
+    "formula": "C4H7NO4",
+    "cas": "56-84-8",
+    "smiles": "N[C@@H](CC(=O)O)C(=O)O",
+    "aliases": [
+      "Asp",
+      "天门冬氨酸",
+      "L-天冬氨酸",
+      "L-Aspartic acid"
+    ],
+    "category": "氨基酸",
+    "description": "侧链中有一个额外的羧基，在接近中性的水溶液中通常带负电荷。"
+  },
+  {
+    "id": "glutamic-acid",
+    "zh": "谷氨酸",
+    "en": "Glutamic acid",
+    "formula": "C5H9NO4",
+    "cas": "56-86-0",
+    "smiles": "N[C@@H](CCC(=O)O)C(=O)O",
+    "aliases": [
+      "Glu",
+      "L-谷氨酸",
+      "L-Glutamic acid"
+    ],
+    "category": "氨基酸",
+    "description": "侧链比天冬氨酸多一个亚甲基，其单钠盐是味精的主要成分。"
+  },
+  {
+    "id": "asparagine",
+    "zh": "天冬酰胺",
+    "en": "Asparagine",
+    "formula": "C4H8N2O3",
+    "cas": "70-47-3",
+    "smiles": "N[C@@H](CC(=O)N)C(=O)O",
+    "aliases": [
+      "Asn",
+      "L-天冬酰胺",
+      "L-Asparagine"
+    ],
+    "category": "氨基酸",
+    "description": "可看作天冬氨酸的侧链羧基转化为酰胺基的产物，侧链能形成氢键。"
+  },
+  {
+    "id": "glutamine",
+    "zh": "谷氨酰胺",
+    "en": "Glutamine",
+    "formula": "C5H10N2O3",
+    "cas": "56-85-9",
+    "smiles": "N[C@@H](CCC(=O)N)C(=O)O",
+    "aliases": [
+      "Gln",
+      "L-谷氨酰胺",
+      "L-Glutamine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链末端含酰胺基，分子中有两个氮原子，参与体内的氮转运。"
+  },
+  {
+    "id": "lysine",
+    "zh": "赖氨酸",
+    "en": "Lysine",
+    "formula": "C6H14N2O2",
+    "cas": "56-87-1",
+    "smiles": "N[C@@H](CCCCN)C(=O)O",
+    "aliases": [
+      "Lys",
+      "L-赖氨酸",
+      "L-Lysine"
+    ],
+    "category": "氨基酸",
+    "description": "较长的碳链末端有一个氨基，容易接受质子，属于碱性氨基酸。"
+  },
+  {
+    "id": "arginine",
+    "zh": "精氨酸",
+    "en": "Arginine",
+    "formula": "C6H14N4O2",
+    "cas": "74-79-3",
+    "smiles": "N[C@@H](CCCNC(=N)N)C(=O)O",
+    "aliases": [
+      "Arg",
+      "L-精氨酸",
+      "L-Arginine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链含有胍基，质子化后的正电荷可以在多个氮原子之间离域。"
+  },
+  {
+    "id": "histidine",
+    "zh": "组氨酸",
+    "en": "Histidine",
+    "formula": "C6H9N3O2",
+    "cas": "71-00-1",
+    "smiles": "N[C@@H](Cc1cnc[nH]1)C(=O)O",
+    "aliases": [
+      "His",
+      "L-组氨酸",
+      "L-Histidine"
+    ],
+    "category": "氨基酸",
+    "description": "侧链含有咪唑环，能接受或给出质子，常参与酶的酸碱催化。"
+  },
+  {
+    "id": "proline",
+    "zh": "脯氨酸",
+    "en": "Proline",
+    "formula": "C5H9NO2",
+    "cas": "147-85-3",
+    "smiles": "O=C(O)[C@@H]1CCCN1",
+    "aliases": [
+      "Pro",
+      "L-脯氨酸",
+      "L-Proline"
+    ],
+    "category": "氨基酸",
+    "description": "侧链与氨基氮相连形成五元环，限制了蛋白质主链在该位置的旋转。"
+  },
+  {
+    "id": "sucrose",
+    "zh": "蔗糖",
+    "en": "Sucrose",
+    "formula": "C12H22O11",
+    "cas": "57-50-1",
+    "smiles": "OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+    "aliases": [
+      "白砂糖",
+      "食糖"
+    ],
+    "category": "糖类",
+    "description": "葡萄糖和果糖的异头碳通过氧原子相连，形成非还原性二糖，也是白砂糖的主要成分。"
+  },
+  {
+    "id": "fructose",
+    "zh": "果糖",
+    "en": "Fructose",
+    "formula": "C6H12O6",
+    "cas": "57-48-7",
+    "smiles": "OCC(=O)[C@@H](O)[C@H](O)[C@H](O)CO",
+    "aliases": [
+      "D-果糖"
+    ],
+    "category": "糖类",
+    "description": "开链式中的羰基位于第二个碳原子上，属于酮糖，常见于水果和蜂蜜中。"
+  },
+  {
+    "id": "galactose",
+    "zh": "半乳糖",
+    "en": "Galactose",
+    "formula": "C6H12O6",
+    "cas": "59-23-4",
+    "smiles": "O=C[C@H](O)[C@@H](O)[C@@H](O)[C@H](O)CO",
+    "aliases": [
+      "D-半乳糖"
+    ],
+    "category": "糖类",
+    "description": "与葡萄糖相比，只有第四个碳原子的构型不同。图中为开链式，半乳糖也是乳糖的组成单元。"
+  },
+  {
+    "id": "mannose",
+    "zh": "甘露糖",
+    "en": "Mannose",
+    "formula": "C6H12O6",
+    "cas": "3458-28-4",
+    "smiles": "O=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+    "aliases": [
+      "D-甘露糖"
+    ],
+    "category": "糖类",
+    "description": "图中为开链式。它与葡萄糖仅在第二个碳原子上的构型不同，属于差向异构体。"
+  },
+  {
+    "id": "ribose",
+    "zh": "核糖",
+    "en": "Ribose",
+    "formula": "C5H10O5",
+    "cas": "50-69-1",
+    "smiles": "O=C[C@H](O)[C@H](O)[C@H](O)CO",
+    "aliases": [
+      "D-核糖"
+    ],
+    "category": "糖类",
+    "description": "图中为五碳醛糖的开链形式。在核糖核酸中，核糖以五元环形式连接碱基和磷酸基团。"
+  },
+  {
+    "id": "ascorbic-acid",
+    "zh": "维生素C",
+    "en": "Ascorbic acid",
+    "formula": "C6H8O6",
+    "cas": "50-81-7",
+    "smiles": "C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O",
+    "aliases": [
+      "维C",
+      "抗坏血酸",
+      "VitaminC",
+      "VC",
+      "Vitamin C"
+    ],
+    "category": "维生素",
+    "description": "分子含有五元内酯环和烯二醇结构，容易失去电子，常用于说明还原性。"
+  },
+  {
+    "id": "paracetamol",
+    "zh": "对乙酰氨基酚",
+    "en": "Paracetamol",
+    "formula": "C8H9NO2",
+    "cas": "103-90-2",
+    "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+    "aliases": [
+      "扑热息痛",
+      "Acetaminophen",
+      "APAP"
+    ],
+    "category": "酰胺",
+    "description": "苯环的对位分别连接羟基和乙酰氨基，这个分子兼有酚和酰胺的结构特征。"
+  },
+  {
+    "id": "ibuprofen",
+    "zh": "布洛芬",
+    "en": "Ibuprofen",
+    "formula": "C13H18O2",
+    "cas": "15687-27-1",
+    "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+    "aliases": [
+      "异丁苯丙酸"
+    ],
+    "category": "羧酸",
+    "description": "分子含有苯环、异丁基和羧基，邻近羧基的碳原子是手性中心，图中未区分两种对映体。"
+  },
+  {
+    "id": "maltose",
+    "zh": "麦芽糖",
+    "en": "Maltose",
+    "formula": "C12H22O11",
+    "cas": "69-79-4",
+    "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)[C@H](O)CO",
+    "aliases": [
+      "麦芽二糖"
+    ],
+    "category": "糖类",
+    "description": "两个葡萄糖单元通过α-1,4-糖苷键相连，可由淀粉水解得到。图中还原端采用开链式。"
+  },
+  {
+    "id": "lactose",
+    "zh": "乳糖",
+    "en": "Lactose",
+    "formula": "C12H22O11",
+    "cas": "63-42-3",
+    "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)CO",
+    "aliases": [
+      "无水乳糖"
+    ],
+    "category": "糖类",
+    "description": "乳汁中的常见二糖，由半乳糖与葡萄糖通过β-1,4-糖苷键相连。图中还原端采用开链式。"
+  },
+  {
+    "id": "deoxyribose",
+    "zh": "脱氧核糖",
+    "en": "Deoxyribose",
+    "formula": "C5H10O4",
+    "cas": "533-67-5",
+    "smiles": "O=CC[C@H](O)[C@H](O)CO",
+    "aliases": [
+      "2-脱氧-D-核糖",
+      "2-Deoxy-D-ribose",
+      "去氧核糖"
+    ],
+    "category": "糖类",
+    "description": "与核糖相比，第二个碳原子上的羟基被氢取代。图中为开链式，在DNA中则以五元环形式存在。"
+  },
+  {
+    "id": "adenine",
+    "zh": "腺嘌呤",
+    "en": "Adenine",
+    "formula": "C5H5N5",
+    "cas": "73-24-5",
+    "smiles": "Nc1ncnc2[nH]cnc12",
+    "aliases": [
+      "6-氨基嘌呤"
+    ],
+    "category": "核碱基",
+    "description": "嘌呤环上带有一个氨基，在DNA双螺旋的标准碱基配对中与胸腺嘧啶形成两个氢键。"
+  },
+  {
+    "id": "guanine",
+    "zh": "鸟嘌呤",
+    "en": "Guanine",
+    "formula": "C5H5N5O",
+    "cas": "73-40-5",
+    "smiles": "Nc1nc2[nH]cnc2c(=O)[nH]1",
+    "aliases": [
+      "鸟粪碱"
+    ],
+    "category": "核碱基",
+    "description": "含有氨基和羰基的嘌呤类碱基，在标准碱基配对中与胞嘧啶形成三个氢键。"
+  },
+  {
+    "id": "cytosine",
+    "zh": "胞嘧啶",
+    "en": "Cytosine",
+    "formula": "C4H5N3O",
+    "cas": "71-30-7",
+    "smiles": "NC1=NC(=O)NC=C1",
+    "aliases": [
+      "细胞嘧啶"
+    ],
+    "category": "核碱基",
+    "description": "六元嘧啶环上带有氨基和羰基，是DNA和RNA共有的碱基，与鸟嘌呤互补配对。"
+  },
+  {
+    "id": "thymine",
+    "zh": "胸腺嘧啶",
+    "en": "Thymine",
+    "formula": "C5H6N2O2",
+    "cas": "65-71-4",
+    "smiles": "CC1=CNC(=O)NC1=O",
+    "aliases": [
+      "5-甲基尿嘧啶"
+    ],
+    "category": "核碱基",
+    "description": "与尿嘧啶相比，环上第五位多了一个甲基。在DNA的标准碱基配对中与腺嘌呤互补。"
+  },
+  {
+    "id": "uracil",
+    "zh": "尿嘧啶",
+    "en": "Uracil",
+    "formula": "C4H4N2O2",
+    "cas": "66-22-8",
+    "smiles": "O=C1NC=CC(=O)N1",
+    "aliases": [
+      "2,4-嘧啶二酮"
+    ],
+    "category": "核碱基",
+    "description": "嘧啶环的第二位和第四位各有一个羰基，是RNA中的常见碱基，通常与腺嘌呤配对。"
+  },
+  {
+    "id": "ethylamine",
+    "zh": "乙胺",
+    "en": "Ethylamine",
+    "formula": "C2H7N",
+    "cas": "75-04-7",
+    "smiles": "CCN",
+    "aliases": [
+      "一乙胺",
+      "C2H5NH2"
+    ],
+    "category": "胺类",
+    "description": "乙基与氨基相连，属于伯胺。与二甲胺具有相同的分子式，但连接方式不同。"
+  },
+  {
+    "id": "ethylenediamine",
+    "zh": "乙二胺",
+    "en": "Ethylenediamine",
+    "formula": "C2H8N2",
+    "cas": "107-15-3",
+    "smiles": "NCCN",
+    "aliases": [
+      "1,2-乙二胺",
+      "H2NCH2CH2NH2"
+    ],
+    "category": "胺类",
+    "description": "两个氨基分别位于碳链两端，两个氮原子可同时与同一个金属离子配位，形成五元螯合环。"
+  },
+  {
+    "id": "dimethylamine",
+    "zh": "二甲胺",
+    "en": "Dimethylamine",
+    "formula": "C2H7N",
+    "cas": "124-40-3",
+    "smiles": "CNC",
+    "aliases": [
+      "二甲基胺",
+      "(CH3)2NH"
+    ],
+    "category": "胺类",
+    "description": "氮原子连接两个甲基和一个氢原子，是结构最简单的仲胺，和乙胺互为同分异构体。"
+  },
+  {
+    "id": "trimethylamine",
+    "zh": "三甲胺",
+    "en": "Trimethylamine",
+    "formula": "C3H9N",
+    "cas": "75-50-3",
+    "smiles": "CN(C)C",
+    "aliases": [
+      "三甲基胺",
+      "(CH3)3N"
+    ],
+    "category": "胺类",
+    "description": "氮原子上连接三个甲基，属于叔胺。它是一些海鱼存放后产生腥味的物质之一。"
+  },
+  {
+    "id": "phenylacetylene",
+    "zh": "苯乙炔",
+    "en": "Phenylacetylene",
+    "formula": "C8H6",
+    "cas": "536-74-3",
+    "smiles": "C#Cc1ccccc1",
+    "aliases": [
+      "乙炔基苯",
+      "C6H5CCH"
+    ],
+    "category": "炔烃",
+    "description": "苯环直接连接乙炔基，碳碳三键与苯环形成共轭体系，三键末端保留一个氢原子。"
+  },
+  {
+    "id": "acetyl-chloride",
+    "zh": "乙酰氯",
+    "en": "Acetyl chloride",
+    "formula": "C2H3ClO",
+    "cas": "75-36-5",
+    "smiles": "CC(=O)Cl",
+    "aliases": [
+      "CH3COCl",
+      "Ethanoyl chloride"
+    ],
+    "category": "酰氯",
+    "description": "乙酰基的羰基碳直接连接一个氯原子。它是乙酸对应的酰氯，分子中只有两个碳原子。"
+  },
+  {
+    "id": "propionyl-chloride",
+    "zh": "丙酰氯",
+    "en": "Propionyl chloride",
+    "formula": "C3H5ClO",
+    "cas": "79-03-8",
+    "smiles": "CCC(=O)Cl",
+    "aliases": [
+      "CH3CH2COCl",
+      "Propanoyl chloride"
+    ],
+    "category": "酰氯",
+    "description": "丙酰基的羰基碳直接连接一个氯原子。与乙酰氯相比，羰基一侧的碳链多一个亚甲基。"
+  },
+  {
+    "id": "benzoyl-chloride",
+    "zh": "苯甲酰氯",
+    "en": "Benzoyl chloride",
+    "formula": "C7H5ClO",
+    "cas": "98-88-4",
+    "smiles": "c1ccccc1C(=O)Cl",
+    "aliases": [
+      "C6H5COCl"
+    ],
+    "category": "酰氯",
+    "description": "苯甲酰基的羰基碳直接连接一个氯原子。氯原子位于侧链上，并不直接连接苯环。"
+  },
+  {
+    "id": "butyryl-chloride",
+    "zh": "丁酰氯",
+    "en": "Butyryl chloride",
+    "formula": "C4H7ClO",
+    "cas": "141-75-3",
+    "smiles": "CCCC(=O)Cl",
+    "aliases": [
+      "CH3CH2CH2COCl",
+      "正丁酰氯",
+      "Butanoyl chloride"
+    ],
+    "category": "酰氯",
+    "description": "正丁酰基的羰基碳直接连接一个氯原子。羰基另一侧为无支链的丙基，与异丁酰氯互为异构体。"
+  },
+  {
+    "id": "propiophenone",
+    "zh": "苯丙酮",
+    "en": "Propiophenone",
+    "formula": "C9H10O",
+    "cas": "93-55-0",
+    "smiles": "CCC(=O)c1ccccc1",
+    "aliases": [
+      "1-苯基-1-丙酮",
+      "苯基乙基酮",
+      "1-Phenylpropan-1-one",
+      "C6H5COCH2CH3"
+    ],
+    "category": "酮类",
+    "description": "羰基碳直接连接苯基和乙基。它与苯环和羰基之间隔着亚甲基的苯基丙酮是不同的物质。"
+  },
+  {
+    "id": "butyrophenone",
+    "zh": "苯丁酮",
+    "en": "Butyrophenone",
+    "formula": "C10H12O",
+    "cas": "495-40-9",
+    "smiles": "CCCC(=O)c1ccccc1",
+    "aliases": [
+      "1-苯基-1-丁酮",
+      "苯基正丙基酮",
+      "1-Phenylbutan-1-one",
+      "C6H5COCH2CH2CH3"
+    ],
+    "category": "酮类",
+    "description": "羰基碳一侧连接苯基，另一侧连接正丙基。与苯丙酮相比，侧链多一个亚甲基。"
+  },
+  {
+    "id": "benzophenone",
+    "zh": "二苯甲酮",
+    "en": "Benzophenone",
+    "formula": "C13H10O",
+    "cas": "119-61-9",
+    "smiles": "O=C(c1ccccc1)c1ccccc1",
+    "aliases": [
+      "二苯酮",
+      "Diphenyl ketone",
+      "(C6H5)2CO",
+      "C6H5COC6H5"
+    ],
+    "category": "酮类",
+    "description": "羰基碳两侧各连一个苯基，两侧苯环的化学环境相同，空间上可以相对扭转。"
+  },
+  {
+    "id": "4-methylacetophenone",
+    "zh": "对甲基苯乙酮",
+    "en": "4'-Methylacetophenone",
+    "formula": "C9H10O",
+    "cas": "122-00-9",
+    "smiles": "Cc1ccc(C(=O)C)cc1",
+    "aliases": [
+      "4'-甲基苯乙酮",
+      "p-CH3C6H4COCH3",
+      "1-(4-甲基苯基)-1-乙酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲基与乙酰基处于相对位置，两个取代基之间沿环的两条路径等长。"
+  },
+  {
+    "id": "2-methylacetophenone",
+    "zh": "邻甲基苯乙酮",
+    "en": "2'-Methylacetophenone",
+    "formula": "C9H10O",
+    "cas": "577-16-2",
+    "smiles": "Cc1ccccc1C(=O)C",
+    "aliases": [
+      "2'-甲基苯乙酮",
+      "o-CH3C6H4COCH3",
+      "1-(2-甲基苯基)-1-乙酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲基与乙酰基位于相邻的两个碳原子上，两个取代基在空间上靠得更近。"
+  },
+  {
+    "id": "4-methylpropiophenone",
+    "zh": "对甲基苯丙酮",
+    "en": "4'-Methylpropiophenone",
+    "formula": "C10H12O",
+    "cas": "5337-93-9",
+    "smiles": "Cc1ccc(C(=O)CC)cc1",
+    "aliases": [
+      "4'-甲基苯丙酮",
+      "p-CH3C6H4COCH2CH3",
+      "1-(4-甲基苯基)-1-丙酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲基与丙酰基处于相对位置，两个取代基之间沿环的两条路径等长。"
+  },
+  {
+    "id": "2-methylpropiophenone",
+    "zh": "邻甲基苯丙酮",
+    "en": "2'-Methylpropiophenone",
+    "formula": "C10H12O",
+    "cas": "2040-14-4",
+    "smiles": "Cc1ccccc1C(=O)CC",
+    "aliases": [
+      "2'-甲基苯丙酮",
+      "o-CH3C6H4COCH2CH3",
+      "1-(2-甲基苯基)-1-丙酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲基与丙酰基位于相邻的两个碳原子上，两个取代基在空间上靠得更近。"
+  },
+  {
+    "id": "4-methylbenzophenone",
+    "zh": "对甲基二苯甲酮",
+    "en": "4-Methylbenzophenone",
+    "formula": "C14H12O",
+    "cas": "134-84-9",
+    "smiles": "Cc1ccc(C(=O)c2ccccc2)cc1",
+    "aliases": [
+      "4-甲基二苯甲酮",
+      "p-CH3C6H4COC6H5"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲基与苯甲酰基处于相对位置，两个取代基之间沿环的两条路径等长。"
+  },
+  {
+    "id": "2-methylbenzophenone",
+    "zh": "邻甲基二苯甲酮",
+    "en": "2-Methylbenzophenone",
+    "formula": "C14H12O",
+    "cas": "131-58-8",
+    "smiles": "Cc1ccccc1C(=O)c2ccccc2",
+    "aliases": [
+      "2-甲基二苯甲酮",
+      "o-CH3C6H4COC6H5"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲基与苯甲酰基位于相邻的两个碳原子上，两个取代基在空间上靠得更近。"
+  },
+  {
+    "id": "4-methylbutyrophenone",
+    "zh": "对甲基苯丁酮",
+    "en": "4'-Methylbutyrophenone",
+    "formula": "C11H14O",
+    "cas": "4160-52-5",
+    "smiles": "Cc1ccc(C(=O)CCC)cc1",
+    "aliases": [
+      "4'-甲基苯丁酮",
+      "p-CH3C6H4COCH2CH2CH3",
+      "1-(4-甲基苯基)-1-丁酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲基与正丁酰基处于相对位置，两个取代基之间沿环的两条路径等长。"
+  },
+  {
+    "id": "2-methylbutyrophenone",
+    "zh": "邻甲基苯丁酮",
+    "en": "2'-Methylbutyrophenone",
+    "formula": "C11H14O",
+    "cas": "35028-06-9",
+    "smiles": "Cc1ccccc1C(=O)CCC",
+    "aliases": [
+      "2'-甲基苯丁酮",
+      "o-CH3C6H4COCH2CH2CH3",
+      "1-(2-甲基苯基)-1-丁酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲基与正丁酰基位于相邻的两个碳原子上，两个取代基在空间上靠得更近。"
+  },
+  {
+    "id": "4-methoxyacetophenone",
+    "zh": "对甲氧基苯乙酮",
+    "en": "4'-Methoxyacetophenone",
+    "formula": "C9H10O2",
+    "cas": "100-06-1",
+    "smiles": "COc1ccc(C(=O)C)cc1",
+    "aliases": [
+      "4'-甲氧基苯乙酮",
+      "p-CH3OC6H4COCH3",
+      "1-(4-甲氧基苯基)-1-乙酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲氧基与乙酰基处于相对位置，两个取代基之间沿环的两条路径等长。"
+  },
+  {
+    "id": "2-methoxyacetophenone",
+    "zh": "邻甲氧基苯乙酮",
+    "en": "2'-Methoxyacetophenone",
+    "formula": "C9H10O2",
+    "cas": "579-74-8",
+    "smiles": "COc1ccccc1C(=O)C",
+    "aliases": [
+      "2'-甲氧基苯乙酮",
+      "o-CH3OC6H4COCH3",
+      "1-(2-甲氧基苯基)-1-乙酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲氧基与乙酰基位于相邻的两个碳原子上，两个取代基在空间上靠得更近。"
+  },
+  {
+    "id": "4-methoxybenzophenone",
+    "zh": "对甲氧基二苯甲酮",
+    "en": "4-Methoxybenzophenone",
+    "formula": "C14H12O2",
+    "cas": "611-94-9",
+    "smiles": "COc1ccc(C(=O)c2ccccc2)cc1",
+    "aliases": [
+      "4-甲氧基二苯甲酮",
+      "p-CH3OC6H4COC6H5"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲氧基与苯甲酰基处于相对位置，两个取代基之间沿环的两条路径等长。"
+  },
+  {
+    "id": "2-methoxybenzophenone",
+    "zh": "邻甲氧基二苯甲酮",
+    "en": "2-Methoxybenzophenone",
+    "formula": "C14H12O2",
+    "cas": "2553-04-0",
+    "smiles": "COc1ccccc1C(=O)c2ccccc2",
+    "aliases": [
+      "2-甲氧基二苯甲酮",
+      "o-CH3OC6H4COC6H5"
+    ],
+    "category": "酮类",
+    "description": "苯环上的甲氧基与苯甲酰基位于相邻的两个碳原子上，两个取代基在空间上靠得更近。"
+  },
+  {
+    "id": "4-ethylacetophenone",
+    "zh": "对乙基苯乙酮",
+    "en": "4'-Ethylacetophenone",
+    "formula": "C10H12O",
+    "cas": "937-30-4",
+    "smiles": "CCc1ccc(C(=O)C)cc1",
+    "aliases": [
+      "4'-乙基苯乙酮",
+      "p-C2H5C6H4COCH3",
+      "1-(4-乙基苯基)-1-乙酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的乙基与乙酰基处于相对位置，两个取代基之间沿环的两条路径等长。"
+  },
+  {
+    "id": "2-ethylacetophenone",
+    "zh": "邻乙基苯乙酮",
+    "en": "2'-Ethylacetophenone",
+    "formula": "C10H12O",
+    "cas": "2142-64-5",
+    "smiles": "CCc1ccccc1C(=O)C",
+    "aliases": [
+      "2'-乙基苯乙酮",
+      "o-C2H5C6H4COCH3",
+      "1-(2-乙基苯基)-1-乙酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的乙基与乙酰基位于相邻的两个碳原子上，两个取代基在空间上靠得更近。"
+  },
+  {
+    "id": "4-chloroacetophenone",
+    "zh": "对氯苯乙酮",
+    "en": "4'-Chloroacetophenone",
+    "formula": "C8H7ClO",
+    "cas": "99-91-2",
+    "smiles": "Clc1ccc(C(=O)C)cc1",
+    "aliases": [
+      "4'-氯苯乙酮",
+      "p-ClC6H4COCH3",
+      "1-(4-氯苯基)-1-乙酮",
+      "环上对氯苯乙酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的氯原子与乙酰基处于相对位置，两个取代基之间沿环的两条路径等长。"
+  },
+  {
+    "id": "2-chloroacetophenone",
+    "zh": "邻氯苯乙酮",
+    "en": "2'-Chloroacetophenone",
+    "formula": "C8H7ClO",
+    "cas": "2142-68-9",
+    "smiles": "Clc1ccccc1C(=O)C",
+    "aliases": [
+      "2'-氯苯乙酮",
+      "o-ClC6H4COCH3",
+      "1-(2-氯苯基)-1-乙酮",
+      "环上邻氯苯乙酮"
+    ],
+    "category": "酮类",
+    "description": "苯环上的氯原子与乙酰基位于相邻的两个碳原子上，两个取代基在空间上靠得更近。"
+  },
+  {
+    "id":"sodium-formate","zh":"甲酸钠","en":"Sodium formate",
+    "formula":"CHNaO2","cas":"141-53-7","smiles":"[Na+].[O-]C=O",
+    "aliases":["蚁酸钠","HCOONa"],"category":"羧酸盐",
+    "description":"由钠离子和甲酸根组成。甲酸根是最简单的羧酸根，羧基碳直接连接一个氢原子。"
+  },
+  {
+    "id":"sodium-acetate","zh":"乙酸钠","en":"Sodium acetate",
+    "formula":"C2H3NaO2","cas":"127-09-3","smiles":"[Na+].CC(=O)[O-]",
+    "aliases":["醋酸钠","无水乙酸钠","CH3COONa"],"category":"羧酸盐",
+    "description":"由钠离子和乙酸根组成。乙酸根的负电荷在两个氧原子之间离域，结构图展示一种共振式。"
+  },
+  {
+    "id":"sodium-butyrate","zh":"丁酸钠","en":"Sodium butyrate",
+    "formula":"C4H7NaO2","cas":"156-54-7","smiles":"[Na+].CCCC(=O)[O-]",
+    "aliases":["正丁酸钠","CH3CH2CH2COONa"],"category":"羧酸盐",
+    "description":"由钠离子和正丁酸根组成。正丁酸根含四个碳原子，其中一个是羧酸根的碳原子。"
+  }
+]

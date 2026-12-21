@@ -1,0 +1,89 @@
+# 分子图鉴 · ChemAtlas
+
+中文化学学习与化工流程模拟网站。输入物质名称查看结构，上传题目和结构图检索反应，或把设备拖到画布上连接管道、调节工况、查看物流与衡算结果。
+
+[在线使用](https://chematlas-cn.deed.page/) · [非理想精馏](https://chematlas-cn.deed.page/#lab/flowsheet/nrtl) · [皂化动力学](https://chematlas-cn.deed.page/#lab/flowsheet/sap) · [离线版下载](https://chematlas-cn.deed.page/chematlas-offline.zip)
+
+![乙醇和水的流程模拟画布，包含换热器、闪蒸罐和精馏塔](docs/flowsheet.png)
+
+## 本地运行
+
+静态站点位于 `dist/`，包含运行所需的脚本和数据。安装 Python 3 后，在终端执行以下命令。
+
+```sh
+git clone https://github.com/Lzj80816/ChemAtlas.git
+cd ChemAtlas
+python -m http.server 8000 --bind 127.0.0.1 --directory dist
+```
+
+用浏览器打开 [本机网站](http://127.0.0.1:8000/)。按 Ctrl+C 结束服务。若要生成可直接分享的单文件，运行 `python source/portable.py`，然后打开 `outputs/分子图鉴.html`。单文件版无需安装运行环境。收藏、最近查询和草稿保存在当前浏览器中。
+
+## 工程模拟
+
+在「可视化 → 自由搭建」中拖入设备，从右侧出口连接下一台设备的左侧入口。点击设备修改参数，点击管道查看物流。可以导出流程 JSON 和物流 CSV。直接打开上方两个在线示例不会覆盖已有草稿，改动后请手动保存或导出。
+
+| 模块 | 支持范围 |
+| --- | --- |
+| 物性查询 | 211 种纯物质，可按名称、CAS 或分子式检索。两条蒸气压关联式未通过沸点校验，已暂停用于相平衡计算。 |
+| 气液平衡 | 二元理想溶液、180 对 NRTL 参数、等温闪蒸、逐板精馏与共沸点估计。93 对通过内置常压算例。 |
+| 动力学 | 乙酸乙酯皂化实验速率常数，17–32 ℃，等温全混釜与平推流管。 |
+| 流程计算 | 物料衡算、混合、分流、回流迭代、显热估算，以及采用给定平衡关系的吸收和萃取。 |
+
+![气液平衡曲线与常压文献数据对照](docs/equilibrium.png)
+
+本项目适用于教学和稳态初算。预检通过仅表示指定算例收敛。模型未覆盖严格多组分焓平衡、电解质相平衡或工业安全校核。合成路线、机理和结构识别结果需对照原始文献复核，请勿直接用于实验操作、设备设计或生产控制。
+
+## 开发与许可
+
+- `dist/` 是可直接编辑的前端。使用 Node.js 运行 `node checks/run.cjs` 可执行 10 组离线核心测试。浏览器测试另需 Chrome 和 Playwright Core。
+- `source/` 包含数据生成、单文件打包和可选服务端代码。物性数据的依赖版本和下载命令见 [prepare-properties.py](source/prepare-properties.py)。仓库已提供处理后的数据，常规使用无需重新下载原始数据集。
+- 本地静态服务不提供在线识图代理。启用联网识别时请留意上传提示，勿上传保密文件。自建代理需要核对 [前端地址](dist/retro-ui.js)和 [Worker 允许的来源与外部服务](source/worker.mjs)。PubChem 补充检索也需要联网。
+- 原创代码和文档使用 [MIT 许可证](LICENSE)。第三方库、物性数据与反应记录的许可及引用见 [第三方说明](THIRD_PARTY.md)。
+
+欢迎通过 [Issues](https://github.com/Lzj80816/ChemAtlas/issues) 报告问题。反馈计算偏差时请附上组分、温压、单位、复现步骤和可查阅的对照数据。
+
+## 查询
+
+- 用中文名、常用别名、英文名、CAS 号或化学式检索。支持 Unicode 下标和常用结构简式。输入「酒精」或 C₂H₅OH 可以定位乙醇，输入 C₂H₆O 则会列出乙醇和二甲醚。元素符号区分大小写。
+- 点击「展开氢原子」查看显式氢结构。二维结构可保存为 SVG。三维模型可拖动旋转，或在展示区按方向键操作。加减键缩放，Esc 退出全屏。三维视图导出为 PNG。
+- 元素周期表可按符号、元素名称、原子序数及类别筛选。化学工具支持嵌套括号、结晶水和质量分数计算，方程式配平只处理具有唯一最简正整数解的无电荷方程式，不判断反应能否发生。
+- 本地库未命中或有多个候选时，可手动使用 [PubChem PUG REST](https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest) 获取最多 6 条结果和相应二维结构图片。联网时才会将查询词或整理后的分子式发送给该服务。优先使用英文名或 CAS 号。
+
+## 反应生成
+
+进入「反应生成」或直接在首页输入「甲苯发生傅克酰基化反应」。选择酰化剂后可切换邻位和对位路径，查看结构、简式、条件及分步机理。也可以直接输入「苯 + 乙酰氯」「乙酸与乙醇酯化」「乙酸乙酯水解」等。产物名称和结构可点击，进入物质详情。
+
+反应库有 8 类、54 组教学示例，其中 16 组是傅克酰基化。程序在本地按关键词配对反应物。若信息不足会列出候选，未收录的组合不能据此判定不反应。结果不包含实验配方或收率预测。机理图示简化了溶剂、配合物和部分质子转移。
+
+傅克酰基化由 `source/friedel.json` 指定底物和试剂范围，构建脚本用 RDKit 进行芳环酰基取代，按芳环距离区分邻位和对位，再将结构匹配到物质库。定位推演依据 [OpenStax 16.3](https://openstax.org/books/organic-chemistry/pages/16-3-alkylation-and-acylation-of-aromatic-rings-the-friedel-crafts-reaction) 与 [16.4](https://openstax.org/books/organic-chemistry/pages/16-4-substituent-effects-in-electrophilic-substitutions)。其余七类来自 `source/lessons.json`，各条目附教材章节。所有反应均在构建时检查元素守恒。
+
+## 数据和图示的适用范围
+
+`source/organic.json` 和 `source/inorganic.json` 存放物质、别名、SMILES 和简要说明。资料参考 [Chemicals](https://chemicals.readthedocs.io/tutorial.html)、[PubChem](https://pubchem.ncbi.nlm.nih.gov/)、[ChEBI](https://www.ebi.ac.uk/chebi/) 和 [NIST Chemistry WebBook](https://webbook.nist.gov/chemistry/)。CAS 号检查校验位及唯一性，未逐项向登记机构确认归属。
+
+`source/elements.json` 采用 [CIAAW 简明原子量表](https://ciaaw.org/abridged-atomic-weights.htm) 和 [IUPAC 周期表](https://iupac.org/what-we-do/periodic-table-of-elements/)，中文名参考[岛根大学简体中文周期表](https://www.ipc.shimane-u.ac.jp/weda/period/smpchn8.html)。无标准原子量时以代表性同位素质量数估算。超重元素部分数据为理论预测。
+
+[RDKit](https://www.rdkit.org/docs/GettingStartedInPython.html) 将结构数据转换成二维图和示意构象。多种异构体可能共用同一分子式，库中只列出部分异构体。没有给定立体化学时，模型只体现一种可能的空间排布。单糖、部分双糖以开链形式表示。离子晶体及水合物显示各组分和比例，不提供假想的离散分子三维图。首页玻璃球插画仅用于装饰，生成提示见 [插画记录](source/illustration.md)。
+
+## 维护与验证
+
+直接编辑 dist 下的界面代码。修改 JSON 后使用 Python 3、NumPy、Pillow 和 RDKit 重建数据。本站构建时使用 RDKit 2026.9.3。以下命令在项目目录中运行。
+
+```powershell
+python source/prepare.py
+node checks/data.test.cjs
+node checks/chem.test.cjs
+node checks/reactions.test.cjs
+python source/portable.py
+```
+
+生成的 `build/counts.json` 用于核对每个结构的元素组成，未提供时跳过这一步。单文件版默认写至 `outputs/分子图鉴.html`。自动化界面测试使用本机 Chrome，默认读取 Windows 的标准安装路径，也可用 CHROME_PATH 指定路径。
+
+```powershell
+npm.cmd install --prefix ./build --ignore-scripts playwright-core
+node checks/browser.cjs
+node checks/reaction-ui.cjs
+node checks/online.cjs
+```
+
+最后一项会联网测试公开示例 nonane 和 C9H20，其他测试可离线运行。
