@@ -11,7 +11,7 @@ let recent=rows(readList('recent')).map(x=>x.id), releaseViewer;
 for(const r of COMPOUNDS){
   Object.assign(r,Chem.analyze(r.formula));
   r.signature=signature(r.counts);
-  r.terms=[r.zh,r.en,r.formula,r.cas,...r.aliases].filter(Boolean).map(norm);
+  r.terms=[r.zh,r.en,r.formula,r.cas,AtlasData.molecules[r.id]?.key,AtlasData.molecules[r.id]?.inchi,...r.aliases].filter(Boolean).map(norm);
 }
 const popular=rows(['ethanol','benzene','glucose','aspirin','caffeine']);
 function search(text){
@@ -158,6 +158,8 @@ function results(query){
     group(`${exact.length>1?'请选择具体物质':'相关物质'} <small>${items.length} 种</small>`,items)+
     `<p class="note">${exact.length>1?'多个结构可以对应同一化学式，以上仅列出本库收录的物质。':'未找到完全匹配的记录。'} ${online}</p>`:
     `<div class="empty panel">${icon('search',34)}<h2>本地库未收录“${esc(query)}”</h2><p>请检查名称和元素符号的大小写，或使用英文名、CAS 号、分子式联网查找。</p>${calc} ${online}</div>`}<section id="online" aria-live="polite"></section></div>`;
+  if(!items.length)$('.empty').append($('#online'));
+  if(exact.length>1)$('.candidates .note').insertAdjacentHTML('beforeend',Modes.compareLink(exact[0],exact[1]));
   $('#pubchem').onclick=()=>requestPubChem(query,analysis);
   bindSearch();
 }
@@ -170,18 +172,21 @@ function library(category='',fav=false){
   `<div class="filter-row"><label class="field">${icon('search')}<input type="search" aria-label="筛选物质" placeholder="按名称、化学式或 CAS 号筛选" maxlength="160"></label>
     <select aria-label="物质分类">${choices.map(c=>`<option value="${c}" ${c===category?'selected':''}>${c==='全部'?'全部分类':c}</option>`).join('')}</select>
   </div><div class="library-grid"></div><button class="load-more soft">加载更多</button>`}</div>`;
+  Modes.libraryBar(fav);
   if(fav&&!list.length)return;
   let limit=24;
-  const input=$('.field input'), select=$('select'), more=$('.load-more');
+  const input=$('.field input'), select=$('.filter-row select'), more=$('.load-more');
   function show(){
     const q=input.value.trim(), value=select.value;
-    const items=(q?search(q).matches:list).filter(r=>(!fav||stars.has(r.id))&&[r.category,r.kind,'全部'].includes(value));
+    const items=(q?search(q).matches:list).filter(r=>(!fav||stars.has(r.id)&&Modes.inside(r.id))&&[r.category,r.kind,'全部'].includes(value));
+    Modes.batch(items);
     $('.count').textContent=`共 ${items.length} 种物质`;
     $('.library-grid').innerHTML=items.slice(0,limit).map(r=>`<article class="panel library-card">${itemLink(r)}
-      <div class="card-foot"><span>${r.category}</span>${favorite(r.id)}</div></article>`).join('')||
+      <div class="card-foot"><span>${r.category}</span>${favorite(r.id)}</div>${fav?Modes.noteButton(r):''}</article>`).join('')||
       `<div class="empty">没有匹配的物质，请尝试其他分类或关键词。</div>`;
     more.hidden=limit>=items.length;
   }
+  Modes.refreshList(()=>{limit=24;show()});
   input.oninput=select.onchange=()=>{limit=24;show();};more.onclick=()=>{limit+=24;show();};show();
 }
 function periodic(selected){
@@ -206,6 +211,7 @@ function periodic(selected){
     $$('.element').forEach(tile=>tile.setAttribute('aria-pressed',String(tile.dataset.el===e?.symbol)));
     if(!e){$('.element-summary').textContent='没有匹配的元素，请调整筛选条件。';return;}
     $('.element-summary').innerHTML=`<div class="symbol k${kinds.indexOf(e.category)}">${e.symbol}</div><div><h2>${e.number} · ${e.zh} <span>${e.en}</span></h2><p>${e.category} · ${e.state==='未知'?'物态未知':e.state}</p></div><div><small>${e.unstable?'质量数':'相对原子质量'}</small><strong>${mass(e)}</strong></div><div><small>周期 / 族</small><strong>${e.period} / ${e.group||e.category}</strong></div><div><small>电子排布</small><strong>${e.configuration}</strong></div>`;
+    Modes.element(e);
   }
   function filter(){
     const v=input.value.trim().toLowerCase();
@@ -263,14 +269,22 @@ function route(){
   $('#toast')?.classList.remove('visible');
   if(releaseViewer){releaseViewer();releaseViewer=null;}
   const pieces=location.hash.slice(1).split('/');
-  const [page,arg,extra]=pieces.map(s=>{try{return decodeURIComponent(s).slice(0,1024);}catch{return '';}});
+  const [page,arg,extra]=pieces.map(s=>{try{return decodeURIComponent(s).slice(0,pieces[0]==='pack'||pieces[0]==='lab'&&pieces[1]==='flowsheet'?16000:1024);}catch{return '';}});
   const section=['study','lab','synth','reaction','library','favorites','periodic','tools'].includes(page)?page:'home';
   $$('nav a,.favorites').forEach(a=>{
     if(a.hash==='#'+section)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
   });
   document.title=({reaction:'反应生成',library:'物质库',favorites:'我的收藏',periodic:'元素周期表',tools:'化学工具',home:'结构查询'})[section]+' · 分子图鉴';
-  if(page==='study'||page==='synth')globalThis.disposeDesk=deskPage(page,arg,extra);
-  else if(page==='lab')globalThis.disposeLab=labPage(arg,extra);
+  if(Modes.route(page,arg,extra)){}
+  else if(page==='study'||page==='synth')globalThis.disposeDesk=deskPage(page,arg,extra);
+  else if(page==='lab'){
+    try{globalThis.disposeLab=labPage(arg,extra);}
+    catch(error){
+      if(arg!=='flowsheet'||!extra?.startsWith('v1.'))throw error;
+      main.innerHTML='<div class="wrap subpage">工况版本不符或链接无效，未修改本机草稿。 <a class="link" href="#lab/flowsheet">返回流程画布</a></div>';
+      return;
+    }
+  }
   else if(page==='reaction')reactionPage(arg,extra);
   else if(page==='library')library(arg);
   else if(page==='favorites')library('',true);
@@ -279,6 +293,7 @@ function route(){
   else if(page==='find'&&arg)results(arg);
   else if(page==='m'&&collection.has(arg))home(collection.get(arg),false);
   else home(collection.get('caffeine'),true);
+  Modes.after(page,arg,extra);
   window.scrollTo(0,0);
 }
 main.addEventListener('click',e=>{
@@ -304,6 +319,7 @@ $('#about').onclick=()=>modal('数据来源与使用说明',`<div class="explain
   <h3>参考资料</h3><p>名称和结构参考 <a href="https://pubchem.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubChem</a>、<a href="https://chemicals.readthedocs.io/tutorial.html" target="_blank" rel="noopener">Chemicals</a>、<a href="https://www.ebi.ac.uk/chebi/" target="_blank" rel="noopener">ChEBI</a> 与 <a href="https://webbook.nist.gov/chemistry/" target="_blank" rel="noopener">NIST</a>。原子量按 <a href="https://ciaaw.org/abridged-atomic-weights.htm" target="_blank" rel="noopener">CIAAW 简明原子量表</a>，周期表参考 <a href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener">IUPAC</a>。摩尔质量按所列原子量计算。</p>
   <h3>本地记录和联网查询</h3><p>收藏与最近查询保存在当前浏览器。点击空白搜索框可清空最近查询。仅在你点击联网查询时，才将检索词或对应的分子式发给 PubChem。建议使用英文名、分子式或 CAS 号。在线结果最多显示 6 条，提供二维图片。</p></div>`);
 window.addEventListener('hashchange',route);
+Modes.init();
 route();
 
 
@@ -346,9 +362,11 @@ async function requestPubChem(query,analysis){
     }
     $('.remote-tabs').onclick=e=>{const b=e.target.closest('button');if(b)select(Number(b.dataset.index));};
     select(0);button.hidden=true;
-    $('.candidates .empty')?.remove();
+    if($('.candidates .empty')){ $('.candidates').append(output);$('.candidates .empty').remove(); }
     output.scrollIntoView({block:'start'});
   }catch{
+    if(onlineRequest!==controller||!button.isConnected)return;
+    button.textContent='重试 PubChem 查询';
     output.innerHTML=`<p class="note">暂时无法连接 PubChem。可稍后重试或直接打开数据库。 ${more}</p>`;
   }finally{clearTimeout(timer);button.disabled=false;}
 }

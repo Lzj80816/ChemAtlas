@@ -24,3 +24,8 @@
 ## 结构与图像
 
 物质、元素、教材和结构生成工具的来源见 [README](README.md)。首页装饰图由 ImageGen 生成，详见[插画记录](source/illustration.md)。
+## 双模式数据
+
+- 元素趋势使用 [mendeleev 1.4.0](https://pypi.org/project/mendeleev/1.4.0/) 的 Pauling 电负性、第一电离能与 [Cordero 共价半径](https://doi.org/10.1039/B801115J)。详见[字段和上游来源](https://mendeleev.readthedocs.io/en/stable/data.html)。source/period-data.json 附完整 MIT 许可及估算标记，页面的数据说明中亦可查看。
+- [物性卡数据](source/lab-cards.json) 逐项记录 ILO / WHO 国际化学品安全卡或 Sigma-Aldrich 产品页，按产品和地区链接 Carl Roth 与 Air Liquide 的 SDS。仅摘录数值、代号和来源。供应商文档、商标及外部数据库遵循各自的使用条件。使用前请核对实际产品的最新版本。
+- 结构标识与氢键计数使用 RDKit 计算，三维构象为示意。物性来源未列出的条件不补猜，文献记录与类比推导分别标注。

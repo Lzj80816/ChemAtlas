@@ -1,6 +1,6 @@
 const fs=require('node:fs'),z=require('node:zlib');
 const files='index.html assets/hero.webp assets/logo.svg style.css data.js chem.js ui.js lessons.js ball.js viewer.js app.js reactions.js mechanism.js reaction-page.js read.js reader-map.js desk.js study.js synthesis.js vision.js vision-index.js retro.js retro-ui.js readers/licenses.txt'.split(' ');
-files.push('optical.js','lab.js','towers.js','plant.js','thermodata.js','process.js','mixture.js','flowsheet.js');
+files.push('optical.js','lab.js','towers.js','plant.js','thermodata.js','process.js','mixture.js','flowsheet.js','study-data.js','modes.js');
 require('../dist/reader-map.js');
 files.push(...Object.values(ATLAS_READERS).map(v=>v[0]));
 const assets={};

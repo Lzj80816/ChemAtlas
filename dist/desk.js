@@ -52,6 +52,7 @@ function deskPage(page,arg='',extra=''){
   const c=$('canvas',frame),box=$('i',frame);
   function message(s='',error=false){
     status.hidden=!s;status.classList.toggle('warn',error);status.textContent=s;
+    if(!error&&s&&/…|正在/.test(s))status.insertAdjacentHTML('beforeend','<progress aria-label="处理中"></progress>');
   }
   function report(e){
     if(!alive()||e.name==='AbortError')return;
@@ -78,9 +79,9 @@ function deskPage(page,arg='',extra=''){
   const listExamples=()=>`<div class="desk-samples">${samples.map(t=>`<button data-example="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
   const empty=()=>`<div class="panel desk-card"><div class="desk-line"><h2>${initial?'试试这些目标物':'试试这些题目'}</h2></div>${initial?`<div class="desk-grid">${samples.map(t=>tile(Reactions.byName.get(t),'data-target="'+Reactions.byName.get(t).id+'"')).join('')}</div>`:listExamples()}</div>
     <div class="panel desk-card"><div class="desk-line"><h2>${initial?'已收录目标物':'化学知识库'}</h2><span class="count" data-count></span></div>
-      <div data-catalog>正在加载…</div></div>`;
+      <div data-catalog>正在加载目录…<progress aria-label="载入目录"></progress></div></div>`;
   function showLibrary(){
-    out.innerHTML=(initial?'<section class="panel desk-card ai-entry"><div class="desk-line"><h2>AI 逆合成</h2><span class="ai-tag">61,927 条反应记录</span></div><p>图片在浏览器内解析，结果直接显示在这里。先查找同一产物的论文、预印本和专利，再按相似反应给候选路线排序。</p><div class="plan-tabs"><button data-ai="COc1ccc(Oc2ccc(OC)cc2)cc1">查看论文实例</button><button data-ai="N#CCC(=O)NCCO">查看专利实例</button><button data-ai="CCCCC(=O)OCc1ccc(F)cc1">试试库外推导</button></div></section>':'')+empty();const list=$('[data-catalog]',out),count=$('[data-count]',out);
+    out.innerHTML=(initial?'<section class="panel desk-card ai-entry"><div class="desk-line"><h2>AI 逆合成</h2><span class="ai-tag">61,927 条反应记录</span></div><p>首次检索按需读取约 4.4 MB 文献索引，离线版已内置。图片在浏览器内解析，结果直接显示在这里。先查找同一产物的论文、预印本和专利，再按相似反应给候选路线排序。</p><div class="plan-tabs"><button data-ai="COc1ccc(Oc2ccc(OC)cc2)cc1">查看论文实例</button><button data-ai="N#CCC(=O)NCCO">查看专利实例</button><button data-ai="CCCCC(=O)OCc1ccc(F)cc1">试试库外推导</button></div></section>':'')+empty();const list=$('[data-catalog]',out),count=$('[data-count]',out);
     deskLibrary(initial?'Synthesis':'Study').then(()=>{
       if(!list.isConnected)return;
       const items=initial?Synthesis.targets.map(id=>collection.get(id)):Study.cards;
@@ -365,7 +366,8 @@ function deskPage(page,arg='',extra=''){
     if('editSmiles'in d){text.focus();text.select();text.scrollIntoView({block:'center'});}
     if('draw'in d)visual(false);
     if(d.ai)run(async active=>{
-      message('载入本地文献索引和反应模型…');await modules();if(!active())return;
+      message('正在准备反应模型…');await modules();if(!active())return;
+      message('正在读取本地文献索引并匹配结构（约 4.4 MB）…');
       const result=await RetroUI.start(d.ai);
       if(active()){message();text.value=d.ai;out.replaceChildren(result);reveal();}
     });
@@ -376,6 +378,7 @@ function deskPage(page,arg='',extra=''){
     if('card'in d){out.innerHTML=`<section class="panel desk-card"><button class="link" data-lib>返回目录</button>${card(Study.cards[Number(d.card)])}</section>`;reveal();}
   };
   if(initial&&arg==='ai'&&['paper','patent','sample'].includes(extra)){showLibrary();$$('[data-ai]',out)[['paper','patent','sample'].indexOf(extra)].click();}
+  else if(!initial&&arg==='card'&&/^\d+$/.test(extra||'')){showLibrary();deskLibrary('Study').then(()=>{if(alive())out.querySelector('[data-card="'+Number(extra)+'"]')?.click();}).catch(()=>{});}
   else if(initial&&collection.has(arg))plan(arg);
   else if(['lookup','query'].includes(arg)&&extra){text.value=extra;analyze(initial);}
   else showLibrary();

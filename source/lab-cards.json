@@ -1,0 +1,380 @@
+{
+  "64-17-5": {
+    "name": "乙醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0044.htm",
+    "fields": [
+      [
+        "沸点",
+        "78 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "-114 ℃（来源未列压力）"
+      ],
+      [
+        "相对密度",
+        "0.79（水 = 1，温度未列）"
+      ],
+      [
+        "水溶性",
+        "混溶（温度未列）"
+      ],
+      [
+        "Log P",
+        "-0.32（正辛醇/水，温度未列）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-9065-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNjgwODN8YXBwbGljYXRpb24vcGRmfGFEWmlMMmd6TUM4NU1UYzROREl5TXpRMU56VTRMMU5FUWw4NU1EWTFYMEZWWDBWT0xuQmtaZ3wxYzkxMDE5N2ZhM2EyNDM3OGNiZGNjNDQ2Njg0ZTM4ZTk3NjQ1NGY1MDY1YThlMWU5ZDllMWNmYzdmMWYxMjlj",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "form": "Carl Roth 9065 AU ≥99.8%"
+  },
+  "67-56-1": {
+    "name": "甲醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0057.htm",
+    "fields": [
+      [
+        "沸点",
+        "65 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "-98 ℃（来源未列压力）"
+      ],
+      [
+        "相对密度",
+        "0.79（水 = 1，温度未列）"
+      ],
+      [
+        "水溶性",
+        "混溶（温度未列）"
+      ],
+      [
+        "Log P",
+        "-0.74（正辛醇/水，温度未列）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-0082-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzODA1NjF8YXBwbGljYXRpb24vcGRmfGFEaGhMMmd5T0M4NU1qQTVPREF3TURNeU1qZzJMMU5FUWw4d01EZ3lYME5JWDBWT0xuQmtaZ3wyZjQyNDM2OTE5OGEzNTY0YzZmY2U3MTNmMjc2NGIyMzhkNDE3N2Y5ZTM1NDcxOGViNmUwYWZhN2Q0NDI4OGI1",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS06",
+      "GHS08"
+    ],
+    "form": "Carl Roth 0082 CH ≥99.9%"
+  },
+  "67-64-1": {
+    "name": "丙酮",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0087.htm",
+    "fields": [
+      [
+        "沸点",
+        "56 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "-95 ℃（来源未列压力）"
+      ],
+      [
+        "相对密度",
+        "0.8（水 = 1，温度未列）"
+      ],
+      [
+        "水溶性",
+        "混溶（温度未列）"
+      ],
+      [
+        "Log P",
+        "-0.24（正辛醇/水，温度未列）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-5025-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTc4OTJ8YXBwbGljYXRpb24vcGRmfGFEUmtMMmhtTWk4NU1qQTVPVGN3TkRreE5ESXlMMU5FUWw4MU1ESTFYME5JWDBWT0xuQmtaZ3w1MWM1ZDNjZTA3NmQ5YzcwYTcwYjkyMThlMmQ2ZmU2ZjVmYzI1ZTEwMDdmM2ZjMzUyMTFkNzFhZmQwOGEwZDcx",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "form": "Carl Roth 5025 CH ≥99.5%"
+  },
+  "64-19-7": {
+    "name": "乙酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0363.htm",
+    "fields": [
+      [
+        "沸点",
+        "118 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "16.7 ℃（来源未列压力）"
+      ],
+      [
+        "相对密度",
+        "1.05（水 = 1，温度未列）"
+      ],
+      [
+        "水溶性",
+        "混溶（温度未列）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/downloads/sdb/en/7/SDB_7332_GB_EN.pdf",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS05"
+    ],
+    "form": "Carl Roth 7332 GB ≥99%"
+  },
+  "141-78-6": {
+    "name": "乙酸乙酯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0367.htm",
+    "fields": [
+      [
+        "沸点",
+        "77 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "-84 ℃（来源未列压力）"
+      ],
+      [
+        "相对密度",
+        "0.9（水 = 1，温度未列）"
+      ],
+      [
+        "水溶性",
+        "8.7 g/100 mL（20 ℃）"
+      ],
+      [
+        "Log P",
+        "0.73（正辛醇/水，温度未列）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-6784-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTQ0NTZ8YXBwbGljYXRpb24vcGRmfGFEVXhMMmc1T1M4NU1qRXdNREE1TURVNU16VTRMMU5FUWw4Mk56ZzBYME5JWDBWT0xuQmtaZ3w0ZDM0ZDExMzA2YjgyZjFmNmE4MDRhODg3MjllZjZmMmExODYyY2VhZGUyNTRkZjEzOTQyNmVjZjZjNjQ2ODc2",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "form": "Carl Roth 6784 CH ≥99.5%"
+  },
+  "71-43-2": {
+    "name": "苯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0015.htm",
+    "fields": [
+      [
+        "沸点",
+        "80 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "6 ℃（来源未列压力）"
+      ],
+      [
+        "相对密度",
+        "0.88（水 = 1，温度未列）"
+      ],
+      [
+        "水溶性",
+        "0.18 g/100 mL（25 ℃）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-7173-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMTc1NzZ8YXBwbGljYXRpb24vcGRmfGFEZzNMMmcxWWk4NU1qTXpNRGM1TWpNNE5qZzJMMU5FUWw4M01UY3pYME5JWDBWT0xuQmtaZ3xjMmVkYWFmN2M4NTkwN2UwZDhlMjVhNzNmODYxYmRiNTQwZGNkNjE4YmVlMzY4NGNhZTY3MjY5NTlkYzBjMzZl",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "form": "Carl Roth 7173 CH ≥99.5%"
+  },
+  "108-88-3": {
+    "name": "甲苯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0078.htm",
+    "fields": [
+      [
+        "沸点",
+        "111 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "-95 ℃（来源未列压力）"
+      ],
+      [
+        "相对密度",
+        "0.87（水 = 1，温度未列）"
+      ],
+      [
+        "水溶性",
+        "按 ICSC 定性为不溶（温度未列）"
+      ],
+      [
+        "Log P",
+        "2.69（正辛醇/水，温度未列）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-3H9K-DE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMTUxNTB8YXBwbGljYXRpb24vcGRmfGFHTTFMMmcwTUM4NU1qSTFNVFUzTkRRek5qRTBMMU5FUWw4elNEbExYMFJGWDBWT0xuQmtaZ3xmYzExNWVlY2RjNzgxMzU3MjZjYWNjYmI1NjdkMTJlYWM1ZTMxNWQ0N2VmODE3NzZmMmY0Zjc1NjlhYTcyYjMw",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "form": "Carl Roth 3H9K DE ≥99.8%"
+  },
+  "110-54-3": {
+    "name": "正己烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0279.htm",
+    "fields": [
+      [
+        "沸点",
+        "69 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "-95 ℃（来源未列压力）"
+      ],
+      [
+        "相对密度",
+        "0.7（水 = 1，温度未列）"
+      ],
+      [
+        "水溶性",
+        "0.0013 g/100 mL（20 ℃）"
+      ],
+      [
+        "Log P",
+        "3.9（正辛醇/水，温度未列）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-4723-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMjQyODR8YXBwbGljYXRpb24vcGRmfGFEWmlMMmhsTVM4NU1qQTVPVFkzTXpRMU5qazBMMU5FUWw4ME56SXpYME5JWDBWT0xuQmtaZ3xkMTkxMDJjNWFjYjAyY2NmNzdkNzgwZTM2MmY5ZmU0MzBkMmZmZmQyMjgwOWJjMjI1ZjA2ZmRhNDc4OTNjNzVj",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08",
+      "GHS09"
+    ],
+    "form": "Carl Roth 4723 CH ≥99%"
+  },
+  "115-10-6": {
+    "name": "二甲醚",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0454.htm",
+    "fields": [
+      [
+        "沸点",
+        "-23.6 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "-141.5 ℃（来源未列压力）"
+      ],
+      [
+        "水溶性",
+        "2.4 g/100 mL（温度未列）"
+      ],
+      [
+        "Log P",
+        "0.1（正辛醇/水，温度未列）"
+      ]
+    ],
+    "sds": "https://sg.airliquide.com/sites/al_sg/files/2025-06/dimethyl-ether-115-10-6-r1.pdf",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS04"
+    ],
+    "form": "Air Liquide SG MSSG-115-10-6 100% 液化气体"
+  },
+  "67-63-0": {
+    "name": "异丙醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0554.htm",
+    "fields": [
+      [
+        "沸点",
+        "83 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "-90 ℃（来源未列压力）"
+      ],
+      [
+        "相对密度",
+        "0.79（水 = 1，温度未列）"
+      ],
+      [
+        "水溶性",
+        "混溶（温度未列）"
+      ],
+      [
+        "Log P",
+        "0.05（正辛醇/水，温度未列）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-20T1-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNzc0NTR8YXBwbGljYXRpb24vcGRmfGFHRTRMMmhsTnk4NU1UZzJOakV5TnpjeU9EazBMMU5FUWw4eU1GUXhYMGRDWDBWT0xuQmtaZ3xiYzBjNjdjMTM0ZDVkNmMwY2ZhY2QxNmU2ZGRhYmNlZWExNGI2MDQ3ZTc1MzU4NmZlODc5YjQzODg5MGQyMGI2",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "form": "Carl Roth 20T1 GB ≥99.9%"
+  },
+  "60-29-7": {
+    "name": "乙醚",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0355.htm",
+    "fields": [
+      [
+        "沸点",
+        "35 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "-116 ℃（来源未列压力）"
+      ],
+      [
+        "密度",
+        "0.7 g/cm³（20 ℃）"
+      ],
+      [
+        "水溶性",
+        "6.9 g/100 mL（20 ℃）"
+      ],
+      [
+        "Log P",
+        "0.89，计算值（正辛醇/水，温度未列）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-5920-DE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMDI3NTZ8YXBwbGljYXRpb24vcGRmfGFESTRMMmhoT0M4NU1qQTJOek0zTkRZNU5EY3dMMU5FUWw4MU9USXdYMFJGWDBWT0xuQmtaZ3w4ZmE5ZjliYzgwOThmMWEwNTI4MmU2N2YwYTI5ZDA3ZDRkNjIxY2JjMzM5ODdiZjhlMThiM2MwZmU2OGU4NWRi",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "form": "Carl Roth 5920 DE ≥99.5% 稳定型"
+  },
+  "7732-18-5": {
+    "name": "水",
+    "source": "https://www.sigmaaldrich.com/US/en/product/sigald/270733",
+    "fields": [
+      [
+        "沸点",
+        "100 ℃（来源未列压力）"
+      ],
+      [
+        "熔点",
+        "0 ℃（来源未列压力）"
+      ],
+      [
+        "密度",
+        "1.000 g/mL（3.98 ℃）"
+      ]
+    ],
+    "sds": "",
+    "signal": "",
+    "ghs": [],
+    "form": "Sigma-Aldrich 270733 色谱用水"
+  }
+}

@@ -242,8 +242,9 @@ globalThis.FlowEditor=function(demo=''){
   const W=148,H=116,key='atlas.flow.v1',slot='atlas.savedFlow.v1',clone=x=>JSON.parse(JSON.stringify(x));
   let g=sample(),draft=false;
   try{const raw=localStorage.getItem(key);if(raw){g=validate(JSON.parse(raw));draft=true;}}catch{}
-  const isDemo=["sap","nrtl","multi","acid","octet"].includes(demo),sap=()=>g.method==="sap",special=()=>Mixture.isNew(g.method);
-  if(isDemo){g=validate(sample(demo));draft=false;}
+  const shared=globalThis.Modes?.flowLink(demo);
+  const isDemo=!!shared||["sap","nrtl","multi","acid","octet"].includes(demo),sap=()=>g.method==="sap",special=()=>Mixture.isNew(g.method);
+  if(isDemo){g=shared||validate(sample(demo));draft=false;}
   const undo=[],redo=[];
   let selected=g.nodes.find(u=>u.type==='flash')?.id||g.nodes[0]?.id||null,edge=-1,from=null,gesture=null,zoom=1,dx=0,dy=0,result,alive=true;
   const symbols={
@@ -425,6 +426,7 @@ globalThis.FlowEditor=function(demo=''){
   const headers=()=>special()?['来源','去向','相态','总流量 kmol/h',...Mixture.names(g),'温度 / ℃','焓流 kW']:sap()?['来源','去向','流量 L/min','乙酸乙酯 mol/h','NaOH mol/h','乙醇 mol/h','乙酸钠 mol/h','温度 / ℃']:['来源','去向','相态','总流量',...names(),'溶剂','B 摩尔分数','温度 / ℃'];
   function report(){
     const r=result;
+    globalThis.Modes?.flow(g,r,open,()=>report(),change);
     ProcessPanel.update(g,r,selected);Mixture.update(g,r,selected);
     $('.fs-stream>p').textContent=special()?'各组分流量为 kmol/h，焓流以 25 ℃ 液体为基准。未连接出口和产品罐均计入外送。':sap()?'四种溶质流量单位为 mol/h。水按恒体积载体计，计入估算皂化热，忽略混合热。':'流量单位为 kmol/h。未连接的出口和产品罐均计入外送。回流请接入有新鲜进料的混合器。';
     const options=(out)=>g.nodes.flatMap(u=>types[u.type][out?3:2].map((title,i)=>{
@@ -579,7 +581,7 @@ globalThis.FlowEditor=function(demo=''){
     try{if(file.size>150000)throw Error();open(JSON.parse(await file.text()));}catch{if(alive)fail('请选择有效的流程 JSON 文件。');}
   };
   $('#fs-csv').onclick=()=>download('分子图鉴-自定义物流.csv','\ufeff'+[headers(),...table().map(row=>row.map((x,i)=>!sap()&&!special()&&i===7&&x!=null?pct(x):typeof x==='number'?n(x,9):x))].map(r=>r.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8');
-  if(isDemo)selected=g.method==='sap'?5:3;draw();fit();setTip(isDemo?'独立示例 · 请手动保存或导出':draft?'已恢复本机草稿 · 右出左入':'');
+  if(isDemo&&!shared)selected=g.method==='sap'?5:3;draw();fit();setTip(isDemo?'独立示例 · 请手动保存或导出':draft?'已恢复本机草稿 · 右出左入':'');
   let previousWidth=area.clientWidth;
   const resize=new ResizeObserver(()=>{if(area.clientWidth!==previousWidth){previousWidth=area.clientWidth;fit();}});resize.observe(area);
   return ()=>{alive=false;resize.disconnect();gesture?.ghost?.remove();for(const [name,fn] of Object.entries(handlers))window.removeEventListener(name,fn);};

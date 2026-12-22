@@ -29,6 +29,8 @@
   <script defer src="process.js"></script>
   <script defer src="mixture.js"></script>
   <script defer src="flowsheet.js"></script>
+  <script defer src="study-data.js"></script>
+  <script defer src="modes.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -36,14 +38,17 @@
     <div class="wrap bar">
       <a class="brand" href="#home" aria-label="分子图鉴首页"><img src="assets/logo.svg" width="38" height="38" alt=""><b>分子图鉴</b></a>
       <nav aria-label="主导航">
-        <a href="#home">结构查询</a><a href="#study">拍照搜题</a><a href="#lab">可视化</a><a href="#synth">合成路线</a><a href="#reaction">反应生成</a><a href="#library">物质库</a><a href="#periodic">元素周期表</a><a href="#tools">化学工具</a>
+        <a href="#home">首页</a><a href="#library">分子与周期</a><a href="#study">解题与知识库</a><a href="#lab">机理与仿真</a><a href="#synth">合成路线</a>
       </nav>
       <div class="utilities">
-        <a class="favorites" href="#favorites"><span data-icon="star"></span>我的收藏</a>
-        <span class="divider"></span><button aria-label="切换深色模式" id="theme" class="iconbtn"></button>
+        <button id="jump" aria-label="全局搜索"><span data-icon="search"></span><kbd>Ctrl K</kbd></button>
+        <div class="switcher" role="group" aria-label="工作模式"><button data-view="teach">教学</button><button data-view="research">科研</button></div>
+        <a class="favorites" href="#favorites" aria-label="我的收藏"><span data-icon="star"></span></a>
+        <button aria-label="切换深色模式" id="theme" class="iconbtn"></button>
       </div>
     </div>
   </header>
+  <nav class="dock" aria-label="快捷操作"><a href="#home">首页</a><button id="jumpMobile">搜索</button><a href="#lab">工作台</a><a href="#favorites">我的</a><button id="menuMobile">全部</button></nav>
   <main id="main"><noscript>请开启浏览器的 JavaScript 功能，以便查询化学结构。</noscript></main>
   <footer class="wrap"><span>分子图鉴 <span class="en">ChemAtlas</span></span><button id="about">数据来源与使用说明</button></footer>
   <dialog id="modal" aria-labelledby="modalTitle"></dialog>
