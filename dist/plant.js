@@ -556,7 +556,7 @@ globalThis.PlantLab=(()=>{
     $('#pl-share').onclick=()=>copyText(local?report():location.href.split('#')[0]+'#lab/plant/'+M.encode(v));
     $('#pl-download').onclick=()=>{
       const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',report()],{type:'text/csv;charset=utf-8'}));
-      a.download='分子图鉴-生产流程.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+      a.download='plant-streams.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
     };
     update();run();
     return ()=>{observer.disconnect();e.dispose();};

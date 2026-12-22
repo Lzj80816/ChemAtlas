@@ -1,0 +1,1831 @@
+{
+  "71-43-2": {
+    "id": "benzene",
+    "key": "UHOVQNZJYSORNB-UHFFFAOYSA-N",
+    "values": {
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "67-56-1": {
+    "id": "methanol",
+    "key": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+    "values": {
+      "dipole_moment": {
+        "cccbdb": 1.7,
+        "poling": 1.7
+      }
+    }
+  },
+  "115-10-6": {
+    "id": "dimethyl-ether",
+    "key": "LCGLNKUTAGEVQW-UHFFFAOYSA-N",
+    "values": {
+      "dipole_moment": {
+        "cccbdb": 1.3,
+        "poling": 1.3
+      }
+    }
+  },
+  "463-82-1": {
+    "id": "neopentane",
+    "key": "CRSOQBOWXPBRES-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 282.65,
+        "nist": 282.6,
+        "yaws": 282.65
+      },
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "540-84-1": {
+    "id": "isooctane",
+    "key": "NHTMVDHEPJAVLT-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 165.79,
+        "nist": 165.77,
+        "ons": 166.15
+      },
+      "Tb": {
+        "org": 372.35,
+        "nist": 372.4,
+        "yaws": 372.39
+      }
+    }
+  },
+  "75-19-4": {
+    "id": "cyclopropane",
+    "key": "LVZWSLJZHVFIQJ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 145.55,
+        "nist": 146.0,
+        "ons": 145.75
+      },
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "287-92-3": {
+    "id": "cyclopentane",
+    "key": "RGSFGYAAUTVSQA-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 179.75,
+        "nist": 179.2,
+        "ons": 179.15
+      },
+      "Tb": {
+        "org": 322.35,
+        "nist": 322.4,
+        "yaws": 322.4
+      }
+    }
+  },
+  "110-82-7": {
+    "id": "cyclohexane",
+    "key": "XDTMQSROBMDMFD-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 279.85,
+        "nist": 279.6,
+        "ons": 280.15
+      },
+      "Tb": {
+        "org": 353.85,
+        "nist": 353.9,
+        "yaws": 353.87
+      }
+    }
+  },
+  "74-85-1": {
+    "id": "ethylene",
+    "key": "VGGSQFUCUMXWEO-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 103.97,
+        "nist": 103.79933,
+        "ons": 104.05
+      },
+      "Tb": {
+        "org": 169.35,
+        "nist": 169.0,
+        "yaws": 169.47
+      },
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "115-07-1": {
+    "id": "propylene",
+    "key": "QQONPFPTGQHPMA-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 87.85,
+        "nist": 87.972905,
+        "ons": 88.075
+      },
+      "Tb": {
+        "org": 225.55,
+        "nist": 225.6,
+        "yaws": 225.46
+      },
+      "dipole_moment": {
+        "cccbdb": 0.36,
+        "poling": 0.4
+      }
+    }
+  },
+  "106-98-9": {
+    "id": "1-butene",
+    "key": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 87.82,
+        "ons": 87.85
+      },
+      "Tb": {
+        "org": 266.85,
+        "nist": 266.8,
+        "yaws": 266.9
+      },
+      "dipole_moment": {
+        "cccbdb": 0.36,
+        "poling": 0.3
+      }
+    }
+  },
+  "590-18-1": {
+    "id": "cis-2-butene",
+    "key": "IAQRGUVFOMOMEM-ARJAWSKDSA-N",
+    "values": {
+      "Tm": {
+        "org": 134.26,
+        "nist": 133.85
+      },
+      "Tb": {
+        "org": 276.87,
+        "nist": 276.84,
+        "yaws": 276.87
+      },
+      "dipole_moment": {
+        "cccbdb": 0.26,
+        "poling": 0.3
+      }
+    }
+  },
+  "624-64-6": {
+    "id": "trans-2-butene",
+    "key": "IAQRGUVFOMOMEM-ONEGZZNKSA-N",
+    "values": {
+      "Tm": {
+        "org": 167.63,
+        "nist": 167.35
+      },
+      "Tb": {
+        "org": 274.03,
+        "nist": 274.2,
+        "yaws": 274.03
+      },
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "115-11-7": {
+    "id": "isobutene",
+    "key": "VQTUBCCKSQIDNK-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 132.45,
+        "nist": 132.34868,
+        "ons": 132.95
+      },
+      "Tb": {
+        "org": 266.15,
+        "nist": 266.7,
+        "yaws": 266.25
+      },
+      "dipole_moment": {
+        "cccbdb": 0.5,
+        "poling": 0.5
+      }
+    }
+  },
+  "106-99-0": {
+    "id": "1-3-butadiene",
+    "key": "KAKZBPTYRLMSJV-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 268.55,
+        "nist": 268.6,
+        "yaws": 268.74
+      }
+    }
+  },
+  "78-79-5": {
+    "id": "isoprene",
+    "key": "RRHGJUQNOFWUDK-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 307.15,
+        "nist": 307.0,
+        "yaws": 307.21
+      }
+    }
+  },
+  "74-99-7": {
+    "id": "propyne",
+    "key": "MWWATHDPGQKSAR-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 170.15,
+        "nist": 170.2,
+        "ons": 170.45
+      },
+      "Tb": {
+        "org": 249.95,
+        "nist": 250.0,
+        "yaws": 249.94
+      }
+    }
+  },
+  "100-41-4": {
+    "id": "ethylbenzene",
+    "key": "YNQLUTRBYVCPMQ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 178.2,
+        "nist": 179.0,
+        "ons": 178.2
+      },
+      "Tb": {
+        "org": 409.35,
+        "nist": 409.3,
+        "yaws": 409.35
+      }
+    }
+  },
+  "95-47-6": {
+    "id": "o-xylene",
+    "key": "CTQNGGLPUBDAKN-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 247.99,
+        "nist": 248.0,
+        "ons": 248.15
+      },
+      "Tb": {
+        "org": 417.55,
+        "nist": 417.0,
+        "yaws": 417.58
+      }
+    }
+  },
+  "108-38-3": {
+    "id": "m-xylene",
+    "key": "IVSZLXZYQVIEFR-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 225.3,
+        "nist": 225.0,
+        "ons": 225.35
+      },
+      "Tb": {
+        "org": 412.25,
+        "nist": 412.3,
+        "yaws": 412.27
+      }
+    }
+  },
+  "106-42-3": {
+    "id": "p-xylene",
+    "key": "URLKBWYHVLBVBO-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 286.45,
+        "nist": 286.4,
+        "ons": 286.15
+      },
+      "Tb": {
+        "org": 411.45,
+        "nist": 411.4,
+        "yaws": 411.51
+      }
+    }
+  },
+  "100-42-5": {
+    "id": "styrene",
+    "key": "PPBRXRYQALVLMV-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 242.5,
+        "nist": 241.0,
+        "ons": 242.15
+      },
+      "Tb": {
+        "org": 418.45,
+        "nist": 419.0,
+        "yaws": 418.31
+      }
+    }
+  },
+  "91-20-3": {
+    "id": "naphthalene",
+    "key": "UFWIBTONFRDIAS-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 353.37,
+        "nist": 353.2,
+        "ons": 353.35
+      }
+    }
+  },
+  "120-12-7": {
+    "id": "anthracene",
+    "key": "MWPLVEDNUUSJAV-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 489.15,
+        "nist": 490.0,
+        "ons": 489.15
+      }
+    }
+  },
+  "85-01-8": {
+    "id": "phenanthrene",
+    "key": "YNPNZTXNASCQKK-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 372.15,
+        "nist": 372.0,
+        "ons": 372.39
+      }
+    }
+  },
+  "108-95-2": {
+    "id": "phenol",
+    "key": "ISWSIDIOOBJBQZ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 314.04,
+        "nist": 314.0,
+        "ons": 314.15
+      },
+      "Tb": {
+        "org": 454.95,
+        "nist": 455.0,
+        "yaws": 454.99
+      }
+    }
+  },
+  "120-80-9": {
+    "id": "catechol",
+    "key": "YCIMNLLNPGFGHC-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 377.75,
+        "nist": 377.0,
+        "ons": 378.15
+      }
+    }
+  },
+  "108-46-3": {
+    "id": "resorcinol",
+    "key": "GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 382.95,
+        "nist": 384.0,
+        "ons": 384.15
+      }
+    }
+  },
+  "100-51-6": {
+    "id": "benzyl-alcohol",
+    "key": "WVDDGKGOMKODPV-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 257.65,
+        "nist": 257.0,
+        "ons": 258.15
+      },
+      "Tb": {
+        "org": 478.45,
+        "nist": 478.0,
+        "yaws": 477.85
+      }
+    }
+  },
+  "71-23-8": {
+    "id": "1-propanol",
+    "key": "BDERNNFJNOPAEC-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 370.19,
+        "nist": 370.3,
+        "yaws": 370.35
+      }
+    }
+  },
+  "71-36-3": {
+    "id": "1-butanol",
+    "key": "LRHPLDYGYMQRHN-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 390.75,
+        "nist": 390.6,
+        "yaws": 390.81
+      }
+    }
+  },
+  "78-92-2": {
+    "id": "2-butanol",
+    "key": "BTANRVKWQNVYAZ-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 372.55,
+        "nist": 372.0,
+        "yaws": 372.7
+      }
+    }
+  },
+  "78-83-1": {
+    "id": "isobutanol",
+    "key": "ZXEKIIBDNHEJCQ-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 380.99,
+        "nist": 380.8,
+        "yaws": 380.81
+      },
+      "dipole_moment": {
+        "cccbdb": 1.64,
+        "poling": 1.7
+      }
+    }
+  },
+  "75-65-0": {
+    "id": "tert-butanol",
+    "key": "DKGAVHZHDRPRBM-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 298.96,
+        "nist": 298.3,
+        "ons": 298.35
+      },
+      "Tb": {
+        "org": 355.45,
+        "nist": 355.5,
+        "yaws": 355.57
+      },
+      "dipole_moment": {
+        "cccbdb": 1.74,
+        "poling": 1.7
+      }
+    }
+  },
+  "107-21-1": {
+    "id": "ethylene-glycol",
+    "key": "LYCAIKOWRPUZTN-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 260.15,
+        "nist": 261.0,
+        "ons": 260.15
+      },
+      "Tb": {
+        "org": 470.65,
+        "nist": 470.5,
+        "yaws": 470.45
+      }
+    }
+  },
+  "57-55-6": {
+    "id": "propylene-glycol",
+    "key": "DNIAPMSPPWPWGF-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 213.15,
+        "ons": 213.15
+      },
+      "Tb": {
+        "org": 460.45,
+        "nist": 460.0,
+        "yaws": 460.75
+      }
+    }
+  },
+  "56-81-5": {
+    "id": "glycerol",
+    "key": "PEDCQBHIVMGVHV-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 291.35,
+        "nist": 290.0,
+        "ons": 291.15
+      }
+    }
+  },
+  "109-99-9": {
+    "id": "tetrahydrofuran",
+    "key": "WYURNTSHIVDZCO-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 164.77,
+        "nist": 164.9169,
+        "ons": 165.15
+      }
+    }
+  },
+  "100-66-3": {
+    "id": "anisole",
+    "key": "RDOXTESZEPMUJZ-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 426.75,
+        "nist": 427.0,
+        "yaws": 426.73
+      }
+    }
+  },
+  "75-07-0": {
+    "id": "acetaldehyde",
+    "key": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 149.75,
+        "nist": 150.0,
+        "ons": 148.65
+      },
+      "Tb": {
+        "org": 293.95,
+        "nist": 293.9,
+        "yaws": 294.0
+      }
+    }
+  },
+  "123-38-6": {
+    "id": "propanal",
+    "key": "NBBJYMSMWIIQGU-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 321.15,
+        "nist": 322.0,
+        "yaws": 321.15
+      }
+    }
+  },
+  "123-72-8": {
+    "id": "butanal",
+    "key": "ZTQSAGDEMFDKMZ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 176.29,
+        "nist": 176.0,
+        "ons": 175.15
+      },
+      "Tb": {
+        "org": 347.95,
+        "nist": 348.0,
+        "yaws": 347.95
+      }
+    }
+  },
+  "100-52-7": {
+    "id": "benzaldehyde",
+    "key": "HUMNYLRZRPPJDN-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 451.85,
+        "nist": 452.0,
+        "yaws": 451.9
+      }
+    }
+  },
+  "121-33-5": {
+    "id": "vanillin",
+    "key": "MWOOGOJBHIARFG-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 354.15,
+        "nist": 355.1,
+        "ons": 354.9
+      },
+      "Tb": {
+        "org": 558.15,
+        "yaws": 558.0
+      }
+    }
+  },
+  "67-64-1": {
+    "id": "acetone",
+    "key": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+    "values": {
+      "dipole_moment": {
+        "cccbdb": 2.88,
+        "poling": 2.9
+      }
+    }
+  },
+  "78-93-3": {
+    "id": "butanone",
+    "key": "ZWEHNKRNPOVVGH-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 186.48,
+        "nist": 186.5,
+        "ons": 186.35
+      },
+      "Tb": {
+        "org": 352.75,
+        "nist": 353.0,
+        "yaws": 352.79
+      }
+    }
+  },
+  "108-94-1": {
+    "id": "cyclohexanone",
+    "key": "JHIVVAPYMSGYDF-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 428.55,
+        "nist": 428.0
+      }
+    }
+  },
+  "98-86-2": {
+    "id": "acetophenone",
+    "key": "KWOLFJPFCHCOCG-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 292.55,
+        "nist": 293.0,
+        "ons": 293.15
+      },
+      "Tb": {
+        "org": 475.25,
+        "nist": 475.0,
+        "yaws": 475.26
+      }
+    }
+  },
+  "64-18-6": {
+    "id": "formic-acid",
+    "key": "BDAGIHXWWSANSR-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 281.45,
+        "nist": 281.5,
+        "ons": 281.45
+      },
+      "Tb": {
+        "org": 374.15,
+        "nist": 373.9,
+        "yaws": 373.65
+      }
+    }
+  },
+  "79-09-4": {
+    "id": "propionic-acid",
+    "key": "XBDQKXXYIPTUBI-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 252.65,
+        "nist": 252.0,
+        "ons": 252.15
+      },
+      "Tb": {
+        "org": 414.65,
+        "nist": 414.0,
+        "yaws": 414.25
+      }
+    }
+  },
+  "107-92-6": {
+    "id": "butyric-acid",
+    "key": "FERIUCNNQQJTOY-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 268.03,
+        "nist": 267.7268,
+        "ons": 267.45
+      },
+      "Tb": {
+        "org": 436.85,
+        "nist": 436.0,
+        "yaws": 436.65
+      }
+    }
+  },
+  "79-10-7": {
+    "id": "acrylic-acid",
+    "key": "NIXOWILDQLNWCW-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 286.71,
+        "nist": 286.0,
+        "ons": 286.15
+      }
+    }
+  },
+  "65-85-0": {
+    "id": "benzoic-acid",
+    "key": "WPYMKLBDIGXBTP-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 395.49,
+        "nist": 395.2,
+        "ons": 395.55
+      }
+    }
+  },
+  "69-72-7": {
+    "id": "salicylic-acid",
+    "key": "YGSDEFSMJLZEOE-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 431.75,
+        "nist": 432.0,
+        "ons": 432.15
+      }
+    }
+  },
+  "57-11-4": {
+    "id": "stearic-acid",
+    "key": "QIQXTHQIDYTFRH-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 342.45,
+        "nist": 341.0,
+        "ons": 342.45
+      }
+    }
+  },
+  "57-10-3": {
+    "id": "palmitic-acid",
+    "key": "IPCSVZSSVZVIGE-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 335.64,
+        "nist": 335.0,
+        "ons": 334.95
+      }
+    }
+  },
+  "107-31-3": {
+    "id": "methyl-formate",
+    "key": "TZIHFWKZFHZASV-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 173.45,
+        "nist": 173.2217,
+        "ons": 173.15
+      },
+      "Tb": {
+        "org": 304.75,
+        "nist": 305.0,
+        "yaws": 304.9
+      },
+      "dipole_moment": {
+        "cccbdb": 1.77,
+        "poling": 1.8
+      }
+    }
+  },
+  "109-94-4": {
+    "id": "ethyl-formate",
+    "key": "WBJINCZRORDGAQ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 193.55,
+        "nist": 193.47826,
+        "ons": 192.65
+      },
+      "Tb": {
+        "org": 327.24,
+        "nist": 327.0,
+        "yaws": 327.46
+      },
+      "dipole_moment": {
+        "cccbdb": 1.98,
+        "poling": 2.0
+      }
+    }
+  },
+  "79-20-9": {
+    "id": "methyl-acetate",
+    "key": "KXKVLQRXCPHEJC-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 174.95,
+        "nist": 175.14947,
+        "ons": 175.15
+      },
+      "Tb": {
+        "org": 329.85,
+        "nist": 330.0,
+        "yaws": 330.09
+      },
+      "dipole_moment": {
+        "cccbdb": 1.72,
+        "poling": 1.7
+      }
+    }
+  },
+  "123-86-4": {
+    "id": "butyl-acetate",
+    "key": "DKPFZGUDAPQIHT-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 399.15,
+        "nist": 399.0,
+        "yaws": 399.26
+      }
+    }
+  },
+  "123-92-2": {
+    "id": "isoamyl-acetate",
+    "key": "MLFHJEHSLIIPHL-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 194.65,
+        "ons": 194.9
+      }
+    }
+  },
+  "105-54-4": {
+    "id": "ethyl-butyrate",
+    "key": "OBNCKNCVKJNDBV-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 394.25,
+        "nist": 394.0,
+        "yaws": 394.65
+      }
+    }
+  },
+  "108-24-7": {
+    "id": "acetic-anhydride",
+    "key": "WFDIJRYMOXRFFG-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 199.75,
+        "nist": 200.0,
+        "ons": 200.15
+      },
+      "Tb": {
+        "org": 412.65,
+        "nist": 412.0,
+        "yaws": 412.7
+      }
+    }
+  },
+  "74-87-3": {
+    "id": "chloromethane",
+    "key": "NEHMKBQYUWJMIP-UHFFFAOYSA-N",
+    "values": {
+      "dipole_moment": {
+        "cccbdb": 1.87,
+        "poling": 1.9
+      }
+    }
+  },
+  "75-09-2": {
+    "id": "dichloromethane",
+    "key": "YMWUJEATGCHHMB-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 312.95,
+        "nist": 313.0,
+        "yaws": 312.9
+      }
+    }
+  },
+  "67-66-3": {
+    "id": "chloroform",
+    "key": "HEDRZPFGACZZDS-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 209.68,
+        "nist": 210.0,
+        "ons": 210.15
+      },
+      "Tb": {
+        "org": 334.35,
+        "nist": 334.3,
+        "yaws": 334.33
+      }
+    }
+  },
+  "56-23-5": {
+    "id": "carbon-tetrachloride",
+    "key": "VZGDMQKNWNREIO-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 250.35,
+        "nist": 250.3,
+        "ons": 250.15
+      },
+      "Tb": {
+        "org": 349.85,
+        "nist": 349.8,
+        "yaws": 349.79
+      },
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "75-01-4": {
+    "id": "vinyl-chloride",
+    "key": "BZHJMEDXRYGGRV-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 259.35,
+        "nist": 259.34462,
+        "yaws": 259.25
+      }
+    }
+  },
+  "106-93-4": {
+    "id": "1-2-dibromoethane",
+    "key": "PAAZPARNPHGIKF-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 282.95,
+        "nist": 282.9,
+        "ons": 283.15
+      },
+      "Tb": {
+        "org": 404.45,
+        "nist": 404.0,
+        "yaws": 404.51
+      },
+      "dipole_moment": {
+        "cccbdb": 1.04,
+        "poling": 1.0
+      }
+    }
+  },
+  "74-96-4": {
+    "id": "bromoethane",
+    "key": "RDHPKYGYEGBMSE-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 154.75,
+        "nist": 155.0,
+        "ons": 154.15
+      },
+      "Tb": {
+        "org": 311.35,
+        "nist": 311.5,
+        "yaws": 311.5
+      },
+      "dipole_moment": {
+        "cccbdb": 2.03,
+        "poling": 2.0
+      }
+    }
+  },
+  "108-90-7": {
+    "id": "chlorobenzene",
+    "key": "MVPPADPHJFYWMZ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 227.95,
+        "nist": 228.0,
+        "ons": 227.995
+      },
+      "Tb": {
+        "org": 404.75,
+        "nist": 404.9,
+        "yaws": 404.87
+      }
+    }
+  },
+  "98-95-3": {
+    "id": "nitrobenzene",
+    "key": "LQNUZADURLCDLV-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 278.8,
+        "nist": 278.9,
+        "ons": 279.0
+      },
+      "Tb": {
+        "org": 483.85,
+        "nist": 484.0,
+        "yaws": 483.95
+      }
+    }
+  },
+  "62-53-3": {
+    "id": "aniline",
+    "key": "PAYRUJLWNCNPSJ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 267.15,
+        "nist": 267.0,
+        "ons": 267.15
+      },
+      "Tb": {
+        "org": 457.25,
+        "nist": 457.0,
+        "yaws": 457.15
+      }
+    }
+  },
+  "74-89-5": {
+    "id": "methylamine",
+    "key": "BAVYZALUXZFZLV-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 179.73,
+        "nist": 179.88261,
+        "ons": 179.95
+      },
+      "Tb": {
+        "org": 266.75,
+        "nist": 266.8,
+        "yaws": 266.82
+      },
+      "dipole_moment": {
+        "cccbdb": 1.31,
+        "poling": 1.3
+      }
+    }
+  },
+  "75-18-3": {
+    "id": "dimethyl-sulfide",
+    "key": "QMMFVYPAHWMCMS-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 174.89,
+        "nist": 174.88351,
+        "ons": 175.15
+      },
+      "Tb": {
+        "org": 310.47,
+        "nist": 311.0,
+        "yaws": 310.48
+      },
+      "dipole_moment": {
+        "cccbdb": 1.5,
+        "poling": 1.5
+      }
+    }
+  },
+  "67-68-5": {
+    "id": "dimethyl-sulfoxide",
+    "key": "IAZDPXIOMUYVGZ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 291.67,
+        "nist": 291.60761,
+        "ons": 291.55
+      }
+    }
+  },
+  "75-05-8": {
+    "id": "acetonitrile",
+    "key": "WEVYAHXRMPXWCK-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "org": 354.75,
+        "nist": 354.8,
+        "yaws": 354.75
+      }
+    }
+  },
+  "107-13-1": {
+    "id": "acrylonitrile",
+    "key": "NLHHRLWOUZZQLW-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 189.64,
+        "nist": 189.5496,
+        "ons": 189.4
+      },
+      "Tb": {
+        "org": 350.35,
+        "nist": 351.0,
+        "yaws": 350.5
+      }
+    }
+  },
+  "68-12-2": {
+    "id": "dimethylformamide",
+    "key": "ZMXDDKWLCZADIW-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 212.85,
+        "nist": 212.7,
+        "ons": 212.15
+      },
+      "Tb": {
+        "org": 425.95,
+        "nist": 426.0,
+        "yaws": 426.15
+      }
+    }
+  },
+  "110-86-1": {
+    "id": "pyridine",
+    "key": "JUJWROOIHBZHMG-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 231.52,
+        "nist": 232.0,
+        "ons": 231.15
+      },
+      "Tb": {
+        "org": 388.35,
+        "nist": 388.5,
+        "yaws": 388.41
+      }
+    }
+  },
+  "110-00-9": {
+    "id": "furan",
+    "key": "YLQBMQCUIZJEEH-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 187.57,
+        "nist": 187.45603,
+        "ons": 187.55
+      },
+      "Tb": {
+        "org": 304.45,
+        "nist": 304.7,
+        "yaws": 304.5
+      },
+      "dipole_moment": {
+        "cccbdb": 0.66,
+        "poling": 0.7
+      }
+    }
+  },
+  "109-97-7": {
+    "id": "pyrrole",
+    "key": "KAESVJOAVNADME-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 249.76,
+        "nist": 250.4006,
+        "ons": 249.95
+      },
+      "Tb": {
+        "org": 402.89,
+        "nist": 403.0,
+        "yaws": 403.0
+      },
+      "dipole_moment": {
+        "cccbdb": 1.84,
+        "poling": 1.8
+      }
+    }
+  },
+  "110-02-1": {
+    "id": "thiophene",
+    "key": "YTPLMLYBLZKORZ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 235.03,
+        "nist": 234.93024,
+        "ons": 235.045
+      },
+      "Tb": {
+        "org": 357.25,
+        "nist": 357.3,
+        "yaws": 357.31
+      },
+      "dipole_moment": {
+        "cccbdb": 0.55,
+        "poling": 0.5
+      }
+    }
+  },
+  "15687-27-1": {
+    "id": "ibuprofen",
+    "key": "HEFNNWSXXWATRW-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 348.15,
+        "ons": 349.15
+      }
+    }
+  },
+  "75-04-7": {
+    "id": "ethylamine",
+    "key": "QUSNBJAOOMFDIB-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 192.15,
+        "nist": 191.0,
+        "ons": 192.05
+      }
+    }
+  },
+  "107-15-3": {
+    "id": "ethylenediamine",
+    "key": "PIICEJLVQHRZGT-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 284.29,
+        "nist": 284.15,
+        "ons": 283.15
+      },
+      "Tb": {
+        "org": 390.05,
+        "nist": 391.0,
+        "yaws": 390.41
+      }
+    }
+  },
+  "124-40-3": {
+    "id": "dimethylamine",
+    "key": "ROSDSFDQCJNGOL-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 180.15,
+        "nist": 179.66467,
+        "ons": 181.15
+      },
+      "Tb": {
+        "org": 280.45,
+        "nist": 281.0,
+        "yaws": 280.03
+      },
+      "dipole_moment": {
+        "cccbdb": 1.03,
+        "poling": 1.0
+      }
+    }
+  },
+  "75-50-3": {
+    "id": "trimethylamine",
+    "key": "GETQZCLCWQTVFV-UHFFFAOYSA-N",
+    "values": {
+      "dipole_moment": {
+        "cccbdb": 0.61,
+        "poling": 0.6
+      }
+    }
+  },
+  "536-74-3": {
+    "id": "phenylacetylene",
+    "key": "UEXCJVNBTNXOEH-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 228.05,
+        "nist": 228.35,
+        "ons": 228.25
+      },
+      "Tb": {
+        "org": 416.15,
+        "nist": 416.19701,
+        "yaws": 416.0
+      }
+    }
+  },
+  "75-36-5": {
+    "id": "acetyl-chloride",
+    "key": "WETWJCDKMRHUPV-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 160.45,
+        "nist": 160.29441,
+        "ons": 161.15
+      }
+    }
+  },
+  "79-03-8": {
+    "id": "propionyl-chloride",
+    "key": "RZWZRACFZGVKFM-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 179.15,
+        "nist": 179.2,
+        "ons": 179.15
+      }
+    }
+  },
+  "98-88-4": {
+    "id": "benzoyl-chloride",
+    "key": "PASDCCFISLVPSO-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 272.65,
+        "nist": 272.04915,
+        "ons": 272.15
+      }
+    }
+  },
+  "141-75-3": {
+    "id": "butyryl-chloride",
+    "key": "DVECBJCOGJRVPX-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 184.15,
+        "nist": 184.2,
+        "ons": 184.15
+      }
+    }
+  },
+  "93-55-0": {
+    "id": "propiophenone",
+    "key": "KRIOVPPHQSLHCZ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 291.75,
+        "nist": 291.60576,
+        "ons": 291.45
+      }
+    }
+  },
+  "495-40-9": {
+    "id": "butyrophenone",
+    "key": "FFSAXUULYPJSKH-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 285.15,
+        "ons": 285.15
+      },
+      "Tb": {
+        "org": 501.65,
+        "nist": 501.7,
+        "yaws": 501.65
+      }
+    }
+  },
+  "119-61-9": {
+    "id": "benzophenone",
+    "key": "RWCCWEUUXYIKHB-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 321.15,
+        "nist": 321.2,
+        "ons": 321.15
+      }
+    }
+  },
+  "5337-93-9": {
+    "id": "4-methylpropiophenone",
+    "key": "PATYHUUYADUHQS-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 280.35,
+        "ons": 280.25
+      }
+    }
+  },
+  "131-58-8": {
+    "id": "2-methylbenzophenone",
+    "key": "CKGKXGQVRVAKEA-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 255.15,
+        "ons": 255.15
+      },
+      "Tb": {
+        "org": 581.15,
+        "yaws": 581.15
+      }
+    }
+  },
+  "100-06-1": {
+    "id": "4-methoxyacetophenone",
+    "key": "NTPLXRHDUXRPNE-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 311.35,
+        "nist": 311.8607,
+        "ons": 311.15
+      }
+    }
+  },
+  "611-94-9": {
+    "id": "4-methoxybenzophenone",
+    "key": "SWFHGTMLYIBPPA-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 334.65,
+        "ons": 334.9
+      },
+      "Tb": {
+        "org": 628.15,
+        "nist": 628.2,
+        "yaws": 628.15
+      }
+    }
+  },
+  "99-91-2": {
+    "id": "4-chloroacetophenone",
+    "key": "BUZYGTVTZYSBCU-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 291.55,
+        "nist": 291.55,
+        "ons": 292.15
+      }
+    }
+  },
+  "7664-41-7": {
+    "id": "ammonia",
+    "key": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 195.42,
+        "nist": 194.95,
+        "ons": 195.45
+      },
+      "Tb": {
+        "inorg": 239.82,
+        "yaws": 239.72
+      }
+    }
+  },
+  "124-38-9": {
+    "id": "carbon-dioxide",
+    "key": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 216.589,
+        "ons": 216.65
+      },
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "7647-14-5": {
+    "id": "sodium-chloride",
+    "key": "FAPWRFPIFSIZLT-UHFFFAOYSA-M",
+    "values": {
+      "Tb": {
+        "inorg": 1738.15,
+        "yaws": 1738.2
+      }
+    }
+  },
+  "1333-74-0": {
+    "id": "hydrogen",
+    "key": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "inorg": 20.271,
+        "yaws": 20.39
+      },
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "7782-44-7": {
+    "id": "oxygen",
+    "key": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 54.36,
+        "nist": 54.8
+      },
+      "Tb": {
+        "inorg": 90.188,
+        "nist": 90.2,
+        "yaws": 90.19
+      }
+    }
+  },
+  "7727-37-9": {
+    "id": "nitrogen",
+    "key": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 63.15,
+        "nist": 63.3
+      },
+      "Tb": {
+        "inorg": 77.355,
+        "nist": 77.355746,
+        "yaws": 77.34
+      }
+    }
+  },
+  "7782-50-5": {
+    "id": "chlorine",
+    "key": "KZBUYRJDOAKODT-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 171.65,
+        "ons": 172.15
+      },
+      "Tb": {
+        "inorg": 239.11,
+        "nist": 239.5,
+        "yaws": 239.12
+      },
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "7782-41-4": {
+    "id": "fluorine",
+    "key": "PXGOKWXKJXAPGV-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "inorg": 85.04,
+        "nist": 85.2,
+        "yaws": 84.95
+      },
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "7726-95-6": {
+    "id": "bromine",
+    "key": "GDTBXPJZTBHREO-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "inorg": 331.95,
+        "yaws": 331.9
+      },
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "7553-56-2": {
+    "id": "iodine",
+    "key": "PNDPGZBMCMUPRI-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 386.85,
+        "ons": 386.7
+      },
+      "Tb": {
+        "inorg": 457.55,
+        "yaws": 457.56
+      }
+    }
+  },
+  "630-08-0": {
+    "id": "carbon-monoxide",
+    "key": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 68.05,
+        "inorg": 68.13,
+        "ons": 68.15
+      },
+      "Tb": {
+        "org": 81.64,
+        "inorg": 81.65,
+        "nist": 81.629668,
+        "yaws": 81.7
+      },
+      "dipole_moment": {
+        "cccbdb": 0.11,
+        "poling": 0.1
+      }
+    }
+  },
+  "7446-09-5": {
+    "id": "sulfur-dioxide",
+    "key": "RAHZWNYVWXNFOC-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "inorg": 263.1,
+        "yaws": 263.13
+      }
+    }
+  },
+  "10102-43-9": {
+    "id": "nitric-oxide",
+    "key": "MWUXSHHQAYIFBG-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "inorg": 121.41,
+        "yaws": 121.38
+      }
+    }
+  },
+  "10024-97-2": {
+    "id": "nitrous-oxide",
+    "key": "GQPLMRYTRLFLPF-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 182.35,
+        "ons": 182.345
+      },
+      "Tb": {
+        "inorg": 184.67,
+        "yaws": 184.67
+      }
+    }
+  },
+  "7647-01-0": {
+    "id": "hydrogen-chloride",
+    "key": "VEXZGXHMUGYJMC-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "inorg": 188.15,
+        "yaws": 188.15
+      },
+      "dipole_moment": {
+        "cccbdb": 1.08,
+        "poling": 1.1
+      }
+    }
+  },
+  "7664-39-3": {
+    "id": "hydrogen-fluoride",
+    "key": "KRHYYFGTRYWZRS-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 189.79,
+        "nist": 190.0,
+        "ons": 189.6
+      },
+      "Tb": {
+        "inorg": 293.15,
+        "nist": 292.7,
+        "yaws": 292.67
+      },
+      "dipole_moment": {
+        "cccbdb": 1.82,
+        "poling": 1.8
+      }
+    }
+  },
+  "10035-10-6": {
+    "id": "hydrogen-bromide",
+    "key": "CPELXLSAUQHCOX-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 186.35,
+        "nist": 186.12253,
+        "ons": 186.65
+      },
+      "Tb": {
+        "inorg": 206.77,
+        "yaws": 206.45
+      },
+      "dipole_moment": {
+        "cccbdb": 0.83,
+        "poling": 0.8
+      }
+    }
+  },
+  "10034-85-2": {
+    "id": "hydrogen-iodide",
+    "key": "XMBWDFGMSWQBCA-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 222.39,
+        "nist": 222.15
+      },
+      "Tb": {
+        "inorg": 237.6,
+        "yaws": 237.55
+      },
+      "dipole_moment": {
+        "cccbdb": 0.45,
+        "poling": 0.5
+      }
+    }
+  },
+  "7783-06-4": {
+    "id": "hydrogen-sulfide",
+    "key": "RWSOTUBLDIXVET-UHFFFAOYSA-N",
+    "values": {
+      "Tb": {
+        "inorg": 213.6,
+        "nist": 212.87,
+        "yaws": 212.8
+      }
+    }
+  },
+  "75-15-0": {
+    "id": "carbon-disulfide",
+    "key": "QGJOPFRUJISHPQ-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "org": 161.45,
+        "inorg": 161.05,
+        "nist": 161.0,
+        "ons": 161.15
+      },
+      "Tb": {
+        "org": 319.35,
+        "inorg": 319.15,
+        "nist": 319.2,
+        "yaws": 319.37
+      }
+    }
+  },
+  "2551-62-4": {
+    "id": "sulfur-hexafluoride",
+    "key": "SFZCNBIFKDRMGX-UHFFFAOYSA-N",
+    "values": {
+      "dipole_moment": {
+        "cccbdb": 0.0,
+        "poling": 0.0
+      }
+    }
+  },
+  "7637-07-2": {
+    "id": "boron-trifluoride",
+    "key": "WTEOIRVLGSZEPR-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 146.35,
+        "ons": 146.35
+      },
+      "Tb": {
+        "inorg": 173.25,
+        "yaws": 173.35
+      }
+    }
+  },
+  "10026-04-7": {
+    "id": "silicon-tetrachloride",
+    "key": "FDNAPBUWERUEDA-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 204.41,
+        "nist": 204.4,
+        "ons": 203.15
+      },
+      "Tb": {
+        "inorg": 330.8,
+        "nist": 330.13022,
+        "yaws": 330.0
+      }
+    }
+  },
+  "7719-12-2": {
+    "id": "phosphorus-trichloride",
+    "key": "FAIAAWCVCHQXDN-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 180.15,
+        "ons": 179.55
+      },
+      "Tb": {
+        "inorg": 349.15,
+        "yaws": 349.25
+      }
+    }
+  },
+  "7697-37-2": {
+    "id": "nitric-acid",
+    "key": "GRYLNZFGIOXLOG-UHFFFAOYSA-N",
+    "values": {
+      "Tm": {
+        "inorg": 231.55,
+        "ons": 231.15
+      }
+    }
+  },
+  "7647-15-6": {
+    "id": "sodium-bromide",
+    "key": "JHJLBTNAGRQEKS-UHFFFAOYSA-M",
+    "values": {
+      "Tb": {
+        "inorg": 1663.15,
+        "yaws": 1663.82
+      }
+    }
+  },
+  "7681-82-5": {
+    "id": "sodium-iodide",
+    "key": "FVAUCKIRQBBSSJ-UHFFFAOYSA-M",
+    "values": {
+      "Tb": {
+        "inorg": 1577.15,
+        "yaws": 1577.0
+      }
+    }
+  }
+}

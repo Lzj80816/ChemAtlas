@@ -27,6 +27,15 @@ for r in rows:
     if r['kind']=='有机物':
         d['hb']=[Lipinski.NumHDonors(m),Lipinski.NumHAcceptors(m)]
     molecules[r['id']]=d
-data=dict(version='2026.12.22.1',rdkit=rdBase.rdkitVersion,molecules=molecules,cards=local('lab-cards.json'),period=local('period-data.json'))
+checks=local('property-checks.json')
+cards=local('lab-cards.json')
+bycas={r['cas']:r for r in rows}
+for cas,check in checks.items():
+    assert bycas[cas]['id']==check['id'] and molecules[check['id']]['key']==check['key']
+    assert all(len(vals)>=2 for vals in check['values'].values())
+for cas,card in cards.items():
+    assert bycas[cas]['zh']==card['name'] and card['fields'] and card['source'].startswith('https://')
+    assert not card['sds'] or card['sds'].startswith('https://')
+data=dict(version='2026.12.22.2',rdkit=rdBase.rdkitVersion,molecules=molecules,cards=cards,checks=checks,period=local('period-data.json'))
 (root/'dist/study-data.js').write_text('globalThis.AtlasData='+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+';\n',encoding='utf8')
 print('records / MOL / InChIKey',len(molecules),sum('mol' in d for d in molecules.values()),sum(bool(d.get('key')) for d in molecules.values()))

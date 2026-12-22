@@ -163,7 +163,7 @@ function results(query){
   $('#pubchem').onclick=()=>requestPubChem(query,analysis);
   bindSearch();
 }
-function library(category='',fav=false){
+function library(category='',fav=false,raw=''){
   const list=fav?rows([...stars].reverse()):COMPOUNDS;
   const choices=['全部','有机物','无机物',...new Set(list.map(x=>x.category))];
   if(!choices.includes(category))category='全部';
@@ -172,18 +172,18 @@ function library(category='',fav=false){
   `<div class="filter-row"><label class="field">${icon('search')}<input type="search" aria-label="筛选物质" placeholder="按名称、化学式或 CAS 号筛选" maxlength="160"></label>
     <select aria-label="物质分类">${choices.map(c=>`<option value="${c}" ${c===category?'selected':''}>${c==='全部'?'全部分类':c}</option>`).join('')}</select>
   </div><div class="library-grid"></div><button class="load-more soft">加载更多</button>`}</div>`;
-  Modes.libraryBar(fav);
+  Modes.libraryBar(fav,raw);
   if(fav&&!list.length)return;
   let limit=24;
   const input=$('.field input'), select=$('.filter-row select'), more=$('.load-more');
   function show(){
     const q=input.value.trim(), value=select.value;
-    const items=(q?search(q).matches:list).filter(r=>(!fav||stars.has(r.id)&&Modes.inside(r.id))&&[r.category,r.kind,'全部'].includes(value));
+    const items=(q?search(q).matches:list).filter(r=>(!fav||stars.has(r.id)&&Modes.inside(r.id))&&Modes.accepts(r)&&[r.category,r.kind,'全部'].includes(value));
     Modes.batch(items);
     $('.count').textContent=`共 ${items.length} 种物质`;
-    $('.library-grid').innerHTML=items.slice(0,limit).map(r=>`<article class="panel library-card">${itemLink(r)}
+    $('.library-grid').innerHTML=items.slice(0,limit).map(r=>`<article class="panel library-card">${itemLink(r)}${Modes.tag(r)}
       <div class="card-foot"><span>${r.category}</span>${favorite(r.id)}</div>${fav?Modes.noteButton(r):''}</article>`).join('')||
-      `<div class="empty">没有匹配的物质，请尝试其他分类或关键词。</div>`;
+      `<div class="empty">没有匹配的物质。请清空数据筛选，或调整分类和关键词。</div>`;
     more.hidden=limit>=items.length;
   }
   Modes.refreshList(()=>{limit=24;show()});
@@ -286,7 +286,7 @@ function route(){
     }
   }
   else if(page==='reaction')reactionPage(arg,extra);
-  else if(page==='library')library(arg);
+  else if(page==='library')library(arg,false,extra);
   else if(page==='favorites')library('',true);
   else if(page==='periodic')periodic(arg);
   else if(page==='tools')toolsView(arg,extra);

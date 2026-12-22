@@ -376,5 +376,130 @@
     "signal": "",
     "ghs": [],
     "form": "Sigma-Aldrich 270733 色谱用水"
+  },
+  "58-08-2": {
+    "name": "咖啡因",
+    "source": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0405&p_lang=en&p_version=2",
+    "fields": [
+      [
+        "熔点",
+        "235 ℃（未列压力）"
+      ],
+      [
+        "升华",
+        "178 ℃（ICSC 注明升华，未列压力）"
+      ],
+      [
+        "密度",
+        "1.23 g/cm³（未列温度）"
+      ],
+      [
+        "水溶性",
+        "2.17 g/100 mL（未列温度）"
+      ],
+      [
+        "Log P",
+        "−0.07（正辛醇/水，未列温度）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-9739-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNTgyMzV8YXBwbGljYXRpb24vcGRmfGFEaGtMMmd5TWk4NU1qRXdNRGN6TlRFME1ERTBMMU5FUWw4NU56TTVYME5JWDBWT0xuQmtaZ3w5NjY5Yjk4YWQxOTI2ZjYyN2MzZWQ3NWNhNWRhNmEzYmZiZGU2ZWRiYzBjOTkyMTI3YTJiNGZkMDMwZDUwNWVm",
+    "signal": "警告",
+    "ghs": [
+      "GHS07"
+    ],
+    "form": "Carl Roth 9739 CH 无水熔点标准品",
+    "reviewedAt": "2026-12-22"
+  },
+  "50-78-2": {
+    "name": "阿司匹林",
+    "source": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0822&p_lang=en&p_version=2",
+    "fields": [
+      [
+        "熔点",
+        "135 ℃（未列压力）"
+      ],
+      [
+        "分解温度",
+        "140 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "1.4 g/cm³（未列温度）"
+      ],
+      [
+        "水溶性",
+        "0.25 g/100 mL（15 ℃）"
+      ],
+      [
+        "Log P",
+        "1.19（正辛醇/水，未列温度）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-2CKL-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDc2NzZ8YXBwbGljYXRpb24vcGRmfGFEbGtMMmd5Wmk4NU1qTXdPVEkzTXpNeE16VTRMMU5FUWw4eVEwdE1YME5JWDBWT0xuQmtaZ3xiOTQ1YTFhMzhjNDQ2ZWJlNWFlZjM0Zjk0N2Y0ZmU5MzMwZWZlOWNhMzNkZGNlNmQ3MzdiOTcyNmM3MTdjNjAz",
+    "signal": "警告",
+    "ghs": [
+      "GHS07"
+    ],
+    "form": "Carl Roth 2CKL CH ≥95%",
+    "reviewedAt": "2026-12-22"
+  },
+  "1310-73-2": {
+    "name": "氢氧化钠",
+    "source": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0360&p_lang=en&p_version=2",
+    "fields": [
+      [
+        "熔点",
+        "318 ℃（未列压力）"
+      ],
+      [
+        "沸点",
+        "1388 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "2.1 g/cm³（未列温度）"
+      ],
+      [
+        "水溶性",
+        "109 g/100 mL（20 ℃）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-1CCX-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODg4NDZ8YXBwbGljYXRpb24vcGRmfGFHWmtMMmhoTXk4NU1UYzBOREEyTnpreE1UazRMMU5FUWw4eFEwTllYMGRDWDBWT0xuQmtaZ3xhMDg5ZDYxZWEzNTE2MzA0Zjk0YjA1YmMxNTY5N2QzMTFlNzEyYmMwZDc0NjdmOWU2Mjg0YTE3MTFiMGEzNTQy",
+    "signal": "危险",
+    "ghs": [
+      "GHS05"
+    ],
+    "form": "Carl Roth 1CCX GB ≥97% 颗粒",
+    "reviewedAt": "2026-12-22"
+  },
+  "1310-58-3": {
+    "name": "氢氧化钾",
+    "source": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0357&p_lang=en&p_version=2",
+    "fields": [
+      [
+        "熔点",
+        "380 ℃（未列压力）"
+      ],
+      [
+        "沸点",
+        "1324 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "2.04 g/cm³（未列温度）"
+      ],
+      [
+        "水溶性",
+        "110 g/100 mL（25 ℃）"
+      ]
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-6751-MT-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTczMjh8YXBwbGljYXRpb24vcGRmfGFEVTBMMmcwTVM4NU1UZ3dPREF3TWpVek9UZ3lMMU5FUWw4Mk56VXhYMDFVWDBWT0xuQmtaZ3w1MTg3ZTVlNjJkZmY2ZjM4YzE1MGQ1Nzc5MTQwOWM5Yzg2Yjg1ODkxYzMwOTRjMGFlYzMzOTY5ZWNkNGNlOTlm",
+    "signal": "危险",
+    "ghs": [
+      "GHS05",
+      "GHS07"
+    ],
+    "form": "Carl Roth 6751 MT ≥85% 颗粒",
+    "reviewedAt": "2026-12-22"
   }
 }

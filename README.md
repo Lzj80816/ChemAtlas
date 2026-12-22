@@ -94,10 +94,24 @@ node checks/online.cjs
 ```
 
 最后一项会联网测试公开示例 nonane 和 C9H20，其他测试可离线运行。
+
 ## 教学与科研模式
 
+- [课堂连答](https://chematlas-cn.deed.page/?view=teach#quiz) 包含结构识别、同分异构、沸点比较和分子极性四个专题，共 20 题。支持五题混合、专题练习、随机一题、跳过、解析和错题重练。刷新当前标签页可续答，分享链接只包含题组与顺序。
+- [科研筛选](https://chematlas-cn.deed.page/?view=research#library/全部/props) 支持按来源、GHS 代码和产品 SDS 取交集，可叠加关键词、分类、收藏分组。批量导出使用完整筛选结果。分类筛选分享不含本机关键词、收藏与备注。
 - [课堂挑战](https://chematlas-cn.deed.page/?view=teach#compare/ethanol/dimethyl-ether/quiz) 支持先看结构再揭晓。可比较不同物质、调整周期表属性着色、导出透明结构图和整理备课夹。
-- [科研速查](https://chematlas-cn.deed.page/?view=research#m/ethanol) 按 CAS 连接物性表与具体产品 SDS。数据版 2026.12.22.1 包含 12 张物性卡、11 个产品 SDS 入口。其余物质仅列基础数据与检索入口。328 个结构提供 MOL、SDF 与计算标识，有构象时可导出 XYZ。
+- [科研速查](https://chematlas-cn.deed.page/?view=research#m/ethanol) 按 CAS 连接物性表与具体产品 SDS。数据版 2026.12.22.2 覆盖 140 种物质，包括 16 种逐项核对原表、124 种新增多表比对。15 种附带特定产品的 GHS 代码和 SDS，其中包括[咖啡因](https://chematlas-cn.deed.page/?view=research#m/caffeine)。其余物质仅列基础数据与检索入口。328 个结构提供 MOL、SDF 与计算标识，有构象时可导出 XYZ。
 - 在[二元精馏案例](https://chematlas-cn.deed.page/?view=research#lab/flowsheet/nrtl)保存基准 A，再改变回流比。相同模型、组分和拓扑下可对比输入、塔顶组成、负荷与残差，导出 CSV，或复制带版本的工况链接。工况链接包含流程参数，避免用于保密项目。分享链接中的流程在独立副本里打开。
 - Ctrl / Cmd + K 为全局搜索。模式、收藏、备注和流程草稿保存在浏览器，切换模式不重建画布。分享备课夹只包含物质 ID。请在清理浏览数据前分别导出收藏备份和流程 JSON。
-- 本地开发保留已有的 dist/study-data.js 即可。更新结构库后在安装 RDKit 的 Python 环境执行 `python source/study-data.py`，生成 InChI、氢键计数和经 RDKit 回读比较的二维 MOL。周期数据与速查卡来自 source 内两个 JSON，详见 [THIRD_PARTY.md](THIRD_PARTY.md)。
+- 本地开发保留已有的 dist/study-data.js 即可。更新结构库后在安装 RDKit 的 Python 环境执行 `python source/study-data.py`，生成 InChI、氢键计数和经 RDKit 回读比较的二维 MOL。如需重建比对数据，按 source/verify-properties.py 文件头下载对应版本的数据包，运行该脚本后再次运行 source/study-data.py。比对方法详见 [THIRD_PARTY.md](THIRD_PARTY.md)。
+
+### 发布前回归
+
+安装与本项目测试环境匹配的 Playwright Core 并设置 CHROME_PATH 后，在仓库根目录运行以下检查。浏览器脚本使用独立会话，截图和报告保存在本地。
+
+```sh
+node checks/run.cjs
+node checks/smoke.cjs dist local
+node checks/practice.cjs dist
+node checks/dual.cjs dist
+```

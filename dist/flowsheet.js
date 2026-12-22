@@ -240,7 +240,7 @@ globalThis.FlowModel=(()=>{
 globalThis.FlowEditor=function(demo=''){
   const {types,db,make,sample,validate,solve,label,prop,n,pct}=FlowModel;
   const W=148,H=116,key='atlas.flow.v1',slot='atlas.savedFlow.v1',clone=x=>JSON.parse(JSON.stringify(x));
-  let g=sample(),draft=false;
+  let g=validate(sample()),draft=false;
   try{const raw=localStorage.getItem(key);if(raw){g=validate(JSON.parse(raw));draft=true;}}catch{}
   const shared=globalThis.Modes?.flowLink(demo);
   const isDemo=!!shared||["sap","nrtl","multi","acid","octet"].includes(demo),sap=()=>g.method==="sap",special=()=>Mixture.isNew(g.method);
@@ -547,7 +547,6 @@ globalThis.FlowEditor=function(demo=''){
   });
   for(const b of $$('[data-demo]'))b.onclick=()=>open(sample(b.dataset.demo));
   const handlers={pointermove:move,pointerup:finish,pointercancel:finish,keydown:keyboard};
-  for(const [name,fn] of Object.entries(handlers))window.addEventListener(name,fn);
   function open(data){
     if(!alive)return;
     try{
@@ -562,7 +561,7 @@ globalThis.FlowEditor=function(demo=''){
   function download(filename,content,type){
     const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type}));a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
   }
-  $('#fs-export').onclick=()=>download('分子图鉴-流程方案.json',JSON.stringify(g,null,2),'application/json');
+  $('#fs-export').onclick=()=>download('flowsheet-design.json',JSON.stringify(g,null,2),'application/json');
   $('#mx-csv').onclick=()=>{
     const a=result.audit;
     const rows=[
@@ -573,17 +572,18 @@ globalThis.FlowEditor=function(demo=''){
       ['总计',a.material,a.hin,a.hout,a.known?a.net:null,a.known?a.reaction:null,a.energy],
       [],['热负荷明细','kW'],...a.loads
     ];
-    download('分子图鉴-物料与能量衡算.csv','\ufeff'+rows.map(row=>row.map(v=>'"'+String(v??'未知').replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8');
+    download('flowsheet-balance.csv','\ufeff'+rows.map(row=>row.map(v=>'"'+String(v??'未知').replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8');
   };
   $('#fs-import').onclick=()=>$('#fs-file').click();
   $('#fs-file').onchange=async e=>{
     const file=e.target.files[0];e.target.value='';if(!file)return;
     try{if(file.size>150000)throw Error();open(JSON.parse(await file.text()));}catch{if(alive)fail('请选择有效的流程 JSON 文件。');}
   };
-  $('#fs-csv').onclick=()=>download('分子图鉴-自定义物流.csv','\ufeff'+[headers(),...table().map(row=>row.map((x,i)=>!sap()&&!special()&&i===7&&x!=null?pct(x):typeof x==='number'?n(x,9):x))].map(r=>r.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8');
+  $('#fs-csv').onclick=()=>download('flowsheet-streams.csv','\ufeff'+[headers(),...table().map(row=>row.map((x,i)=>!sap()&&!special()&&i===7&&x!=null?pct(x):typeof x==='number'?n(x,9):x))].map(r=>r.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8');
   if(isDemo&&!shared)selected=g.method==='sap'?5:3;draw();fit();setTip(isDemo?'独立示例 · 请手动保存或导出':draft?'已恢复本机草稿 · 右出左入':'');
   let previousWidth=area.clientWidth;
   const resize=new ResizeObserver(()=>{if(area.clientWidth!==previousWidth){previousWidth=area.clientWidth;fit();}});resize.observe(area);
+  for(const [name,fn] of Object.entries(handlers))window.addEventListener(name,fn);
   return ()=>{alive=false;resize.disconnect();gesture?.ghost?.remove();for(const [name,fn] of Object.entries(handlers))window.removeEventListener(name,fn);};
 };
 

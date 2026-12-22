@@ -95,8 +95,8 @@ function viewer(row){
       case 'reset': pose=initial();paint();break;
       case 'hydrogen': showH=!showH;render();op('hydrogen').focus({preventScroll:true});break;
       case 'save': if(model){
-        $('canvas',scene).toBlob(blob=>saveBlob(blob,row.zh+'-3D.png'));
-      }else saveBlob(new Blob([drawingSVG(active(),row.zh,true)],{type:'image/svg+xml;charset=utf-8'}),row.zh+'-结构图.svg');
+        $('canvas',scene).toBlob(blob=>saveBlob(blob,row.id+'-3D.png'));
+      }else saveBlob(new Blob([drawingSVG(active(),row.zh,true)],{type:'image/svg+xml;charset=utf-8'}),row.id+'-structure.svg');
     }
   };
   let pointer=null;

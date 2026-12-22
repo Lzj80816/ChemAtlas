@@ -29,3 +29,9 @@
 - 元素趋势使用 [mendeleev 1.4.0](https://pypi.org/project/mendeleev/1.4.0/) 的 Pauling 电负性、第一电离能与 [Cordero 共价半径](https://doi.org/10.1039/B801115J)。详见[字段和上游来源](https://mendeleev.readthedocs.io/en/stable/data.html)。source/period-data.json 附完整 MIT 许可及估算标记，页面的数据说明中亦可查看。
 - [物性卡数据](source/lab-cards.json) 逐项记录 ILO / WHO 国际化学品安全卡或 Sigma-Aldrich 产品页，按产品和地区链接 Carl Roth 与 Air Liquide 的 SDS。仅摘录数值、代号和来源。供应商文档、商标及外部数据库遵循各自的使用条件。使用前请核对实际产品的最新版本。
 - 结构标识与氢键计数使用 RDKit 计算，三维构象为示意。物性来源未列出的条件不补猜，文献记录与类比推导分别标注。
+
+## 多表比对与产品资料
+
+- 数据版 2026.12.22.2 中的 [比对记录](source/property-checks.json) 从 [chemicals 1.5.2](https://github.com/CalebBell/chemicals/tree/v1.5.2/chemicals) 提取，按 CAS 与 InChIKey 双重匹配。每个收录项目至少有两个表值。128 种物质含 227 项比对结果，其中 4 种与 16 张原表卡重合，合计覆盖 140 个 CAS。
+- [相变数据](https://chemicals.readthedocs.io/chemicals.phase_change.html) 取 CRC 有机物或无机物表，熔点与 NIST WebBook、Open Notebook 有值者对照，正常沸点与 NIST WebBook、Yaws 有值者对照。[偶极矩](https://chemicals.readthedocs.io/chemicals.dipole.html) 对照 NIST CCCBDB 和 Poling。仅当各表最大差不超过 1.5 K、1.0 K 或 0.06 D 时保留对应项目。显示首表数值并列出各表值，未填充缺失条件。此标准只用于站内筛选，原始来源可能重合。未复现原实验，不能用作工艺保证值。详见 [构建脚本](source/verify-properties.py) 的排除项。
+- 原表卡新增 ILO / WHO 国际化学品安全卡 [0405 咖啡因](https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0405&p_lang=en&p_version=2)、[0822 乙酰水杨酸](https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0822&p_lang=en&p_version=2)、[0360 氢氧化钠](https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0360&p_lang=en&p_version=2)、[0357 氢氧化钾](https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_card_id=0357&p_lang=en&p_version=2)。Carl Roth 产品 SDS 仅对应标明的货号和地区，不同形态、含水量与纯度需要分开核实。

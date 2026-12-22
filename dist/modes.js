@@ -4,7 +4,7 @@ globalThis.Modes=(()=>{
 const D=AtlasData,root=document.documentElement,site='https://chematlas-cn.deed.page/';
 const lab=['自由搭建','生产流程','精馏塔','吸收塔','萃取塔','反应机理','反应器','换热器','闪蒸罐'].map((name,i)=>[name,'lab/'+['flowsheet','plant','distillation','absorption','extraction','reaction','reactor','heat','flash'][i]]);
 const tools=[['摩尔质量','mass'],['方程式配平','balance'],['溶液稀释','dilution'],['限量试剂','limit'],['产率','yield'],['单位换算','units'],['理想气体','gas'],['pH 估算','ph'],['缓冲溶液','buffer']];
-const shortcuts=[['物质库','library'],['元素周期表','periodic'],['分子并排对比','compare'],['拍照搜题 · 知识库','study'],['合成路线','synth'],['反应生成','reaction'],['我的收藏','favorites'],...tools.map(([n,k])=>[n,'tools/'+k]),...lab];
+const shortcuts=[['课堂连答小测','quiz'],['已核验物性','library/全部/props'],['物质库','library'],['元素周期表','periodic'],['分子并排对比','compare'],['拍照搜题 · 知识库','study'],['合成路线','synth'],['反应生成','reaction'],['我的收藏','favorites'],...tools.map(([n,k])=>[n,'tools/'+k]),...lab];
 const link=(to,title)=>`<a class="link" href="#${to}">${esc(title)}</a>`;
 const external=(url,label)=>`<a class="link" rel="noopener noreferrer" target="_blank" href="${esc(url)}">${esc(label)} ↗</a>`;
 const modeText=(a,b)=>`<span class="teach">${a}</span><span class="research">${b}</span>`;
@@ -20,7 +20,7 @@ const share=(hash,mode=root.dataset.mode)=>copyText(site+'?view='+mode+'#'+hash)
 function view(k){
   root.dataset.mode=k;
   $$('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===k)));
-  $$('details.auto').forEach(d=>d.open=k==='research');
+  $$('details.auto').forEach(d=>d.open=k==='research'||d.classList.contains('proof')&&active.size>0);
   if($('#bench details'))$('#bench details').open=k==='research'||!!baseline;
 }
 function init(){
@@ -93,8 +93,9 @@ function landing(){
   ];
   const latest=rows(recent)[0]||collection.get('ethanol');
   $('.results').insertAdjacentHTML('afterbegin',`<div class="tasks">${tasks.map(([title,k,a,j,b,d])=>`<section><a href="#${k}"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>${title}</a><div>${link(k,a)} ${link(j,b)}</div></section>`).join('')}</div>
-    <div class="caseRow teach"><a href="#compare/ethanol/dimethyl-ether/quiz"><small>课堂挑战　/　同分异构</small><strong>乙醇和二甲醚，谁的沸点更高？</strong><span>看结构，先预测再揭晓　→</span></a><a href="#lab/flowsheet/nrtl"><small>模拟实验　/　精馏塔</small><strong>提高回流比，塔顶会怎样？</strong><span>打开乙醇与水的分离实验　→</span></a></div>
+    <div class="caseRow teach"><a href="#quiz"><small>课堂挑战　/　5 题连答</small><strong>看懂结构，能猜出分子性质吗？</strong><span>同分异构、沸点与极性　→</span></a><a href="#lab/flowsheet/nrtl"><small>模拟实验　/　精馏塔</small><strong>提高回流比，塔顶会怎样？</strong><span>打开乙醇与水的分离实验　→</span></a></div>
     <div class="caseRow research"><a href="#m/${latest.id}"><small>${recent.length?'最近查看':'标识与出处'}　/　${latest.cas}</small><strong>${latest.zh} · ${formula(latest.formula)}</strong><span>查看数据与结构文件　→</span></a><a href="#lab/flowsheet"><small>流程编辑　/　工况 A/B</small><strong>继续本地流程</strong><span>检查衡算、对比参数与导出　→</span></a></div>
+    <div class="homeShortcuts">${modeText(link('compare/ethanol/dimethyl-ether/quiz','单题演示 · 乙醇与二甲醚 →'),link('library/全部/props','核验物性库 · '+totals.props+' 种物质 →'))}</div>
     <div class="section-title homePick"><h2>${modeText('今日分子','结构预览')}</h2>${link('m/caffeine','咖啡因详情 →')}</div>`);
 }
 function presentBar(){
@@ -102,7 +103,8 @@ function presentBar(){
 }
 function route(page,arg,extra){
   present(false);if($('#modal').open)$('#modal').close();
-  if(page==='compare')compare(arg,extra);
+  if(page==='quiz')quiz(arg,extra);
+  else if(page==='compare')compare(arg,extra);
   else if(page==='tools'&&tools.slice(2).some(x=>x[1]===arg))calculator(arg);
   else if(page==='pack')sharedGroup(arg);
   else return false;
@@ -114,6 +116,7 @@ function after(page,arg,extra){
     else landing();
   }
   if(page==='periodic')period();
+  if(page==='quiz')document.title='课堂连答 · 分子图鉴';
   if(page==='tools')$('.subpage h1').insertAdjacentHTML('afterend','<div class="jumpGrid toolLinks">'+tools.map(([n,k])=>`<a class="${(arg||'mass')===k?'primary':'soft'}" href="#tools/${k}">${n}</a>`).join('')+'</div>');
   if(page==='lab')workbench(arg||'reaction');
   if(page==='reaction')reactionExport();
@@ -128,8 +131,8 @@ function batchFile(list,kind){
     if(list.some(r=>!chem(r).mol))return notify('部分结构无法无损写出，请缩小范围');
     file(name+'.sdf',list.map(r=>chem(r).mol+'>  <CAS>\n'+r.cas+'\n\n>  <InChIKey>\n'+chem(r).key+'\n\n$$$$\n').join(''),'chemical/x-mdl-sdfile');
   }else if(kind==='csv'){
-    file(name+'.csv',csv([['中文名','English','分子式','CAS','摩尔质量 g/mol','SMILES','InChI','InChIKey','数据版本'],...list.map(r=>[r.zh,r.en,r.formula,r.cas,r.mass,r.smiles,chem(r).inchi,chem(r).key,D.version])]),'text/csv');
-  }else file(name+'.json',JSON.stringify({version:D.version,compounds:list.map(({id,zh,en,formula,smiles,cas,mass})=>({id,zh,en,formula,smiles,cas,mass,inchi:D.molecules[id].inchi,key:D.molecules[id].key,card:D.cards[cas]}))},null,2),'application/json');
+    file(name+'.csv',csv([['中文名','English','分子式','CAS','摩尔质量 g/mol','SMILES','InChI','InChIKey','数据版本','核验方式','物性原表','原表物性','GHS','产品','SDS','多表熔点 K','多表正常沸点 K','多表偶极矩 D','比对数据与来源'],...list.map(r=>[r.zh,r.en,r.formula,r.cas,r.mass,r.smiles,chem(r).inchi,chem(r).key,D.version,...exportChecks(r)])]),'text/csv');
+  }else file(name+'.json',JSON.stringify({version:D.version,compounds:list.map(({id,zh,en,formula,smiles,cas,mass})=>({id,zh,en,formula,smiles,cas,mass,inchi:D.molecules[id].inchi,key:D.molecules[id].key,card:D.cards[cas],checks:D.checks[cas],sources:rawSources(collection.get(id))}))},null,2),'application/json');
 }
 async function png(svg,name){
   const img=new Image();
@@ -174,35 +177,35 @@ function detail(r){
   const field=(k,v,copy=false)=>`<div><dt>${esc(k)}</dt><dd>${esc(v||'未收录')} ${copy&&v?copyBtn(v):''}</dd></div>`;
   $('.details').insertAdjacentHTML('beforeend',`<div class="act"><button id="exportM" class="primary">${modeText('导出课件图','导出结构与数据')}</button>${presentBar()}<button class="link" id="citeM">引用</button>${compareLink(r,peer)}</div>`);
   $('.result-grid').insertAdjacentHTML('afterend',`<section class="panel evidence">
-    <div class="section-title"><h2>实验速查</h2><small>数据版 ${D.version}</small></div>
+    <div class="section-title"><h2>实验速查</h2>${tag(r)}<small>数据版 ${D.version}</small></div>
     ${c?.sds?`<div class="risk"><strong>${esc(c.signal)}</strong> · ${c.ghs.map(k=>k+' '+hazard[k.slice(-2)]).join('　')}　${external(c.sds,'产品 SDS')}<p>${esc(c.form)}。仅对应所列产品与地区，请以实际试剂标签和最新版 SDS 为准。</p></div>`:'<p>未核验对应产品 SDS，危险性未知。请核对实际试剂与供应商资料。</p>'}
     <details class="auto"><summary>标识、物性与数据出处</summary><div class="facts2">
       <div><h3>结构标识</h3><dl>${field('InChIKey',d.key,true)}${field('InChI',d.inchi,true)}${d.hb?field('氢键供体 / 受体',d.hb.join(' / ')):''}</dl><p>RDKit ${D.rdkit} 按所列 SMILES 计算。核对盐型、质子化状态和立体化学后再使用。</p></div>
-      <div><h3>${c?external(c.source,c.sds?'ICSC 物性原表':c.form):'物性待核验'}</h3>${c?'<dl>'+c.fields.map(([k,v])=>field(k,v)).join('')+'</dl>':'<p>未收录已核验物性，请在下方数据库核对。</p>'}<p>未列出的条件或属性均待核验。产品 SDS 与物性表分别引用。</p></div>
+      <div>${evidence(r)}<p>未列出的条件或属性均待核验。产品 SDS 与物性表分别引用。</p></div>
     </div><div class="act">${external(nist+'&Mask=280','NIST 红外 / 质谱检索')}${external('https://pubchem.ncbi.nlm.nih.gov/#query='+encodeURIComponent(d.key||r.cas),'PubChem')}<button class="link" id="copyCard">复制带出处的速查卡</button></div></details>
   </section>`);
   $('#exportM').onclick=()=>exportCard(r);$('#citeM').onclick=()=>citations(r);
-  $('#copyCard').onclick=()=>copyText([r.zh+' · '+r.formula+' · CAS '+r.cas,d.key,d.inchi,...(c?[...c.fields.map(f=>f.join(' ')),c.source]:[]),c?.sds?c.form+' '+c.signal+' '+c.ghs.join(' ')+' '+c.sds:'无已核验产品 SDS','ChemAtlas '+D.version+' '+site+'#m/'+r.id].join('\n'));
+  $('#copyCard').onclick=()=>copyText([r.zh+' · '+r.formula+' · CAS '+r.cas,d.key,d.inchi,...(c?[...c.fields.map(f=>f.join(' ')),c.source]:[]),...rawSources(r),c?.sds?c.form+' '+c.signal+' '+c.ghs.join(' ')+' '+c.sds:'无已核验产品 SDS','ChemAtlas '+D.version+' '+site+'#m/'+r.id].join('\n'));
 }
 function compare(id,other){
   const a=collection.get(id)||collection.get('ethanol'),b=other!==a.id&&collection.get(other)||collection.get(a.id==='dimethyl-ether'?'ethanol':'dimethyl-ether');
   const quiz=location.hash.endsWith('/quiz'),same=a.signature===b.signature,pair=[a,b];
   const classic=pair.some(r=>r.id==='ethanol')&&pair.some(r=>r.id==='dimethyl-ether');
   const column=(r,i)=>{
-    const d=chem(r),c=D.cards[r.cas];
+    const d=chem(r);
     return `<article class="panel"><b>结构 ${i?'B':'A'}</b><div class="pairFig">${diagram(r)}</div>
       <div class="reveal"><select aria-label="选择分子 ${i?'B':'A'}">${COMPOUNDS.map(x=>`<option value="${x.id}" ${r===x?'selected':''}>${esc(x.zh)}</option>`).join('')}</select>
       <h2>${link('m/'+r.id,r.zh)} · ${formula(r.formula)}</h2>
       <p>${esc(r.category)}　${number(r.mass)} g/mol</p>
       <p>氢键供体 / 受体（计算）　${d.hb?.join(' / ')||'未列'}</p>
-      <p>沸点　${c?external(c.source,c.fields.find(x=>x[0]==='沸点')[1]):'未核验'}</p><p>${esc(r.description)}</p></div></article>`;
+      <p>沸点　${bpLink(r)}</p><p>${esc(r.description)}</p></div></article>`;
   };
   document.title='分子对比 · 分子图鉴';
   main.innerHTML=`<section class="wrap subpage pair ${quiz?'quiz':''}"><h1>${same?'相同分子式，比较连接方式':'分子并排对比'}</h1>
     <p>${classic?'观察氧原子连接的位置，预测哪一种物质的沸点更高。':'对照左右结构，再展开物性和来源。'}</p>
     <div class="facts2">${pair.map(column).join('')}</div>
     ${classic?'<p class="reveal">乙醇含有 O–H 键，分子之间可以形成氢键。二甲醚没有 O–H 键，纯物质中缺少这种氢键网络。两张物性表均未列压力。</p>':''}
-    <div class="act"><button id="reveal" class="primary">${quiz?'揭晓答案':'隐藏答案'}</button>${presentBar()}<button id="shareQuiz" class="link">复制课堂题链接</button>${link('library','浏览全部物质')}</div></section>`;
+    <div class="act"><button id="reveal" class="primary">${quiz?'揭晓答案':'隐藏答案'}</button><a class="soft" href="#quiz">课堂连答小测</a>${presentBar()}<button id="shareQuiz" class="link">复制课堂题链接</button>${link('library','浏览全部物质')}</div></section>`;
   $$('.pair select').forEach((s,i)=>s.onchange=()=>{if(s.value===pair[1-i].id){s.value=pair[i].id;return notify('请选择另一种物质');}pair[i]=collection.get(s.value);location.hash='compare/'+pair.map(r=>r.id).join('/');});
   $('#reveal').onclick=e=>e.currentTarget.textContent=$('.pair').classList.toggle('quiz')?'揭晓答案':'隐藏答案';
   $('#shareQuiz').onclick=()=>share('compare/'+a.id+'/'+b.id+'/quiz','teach');
@@ -302,9 +305,10 @@ function preview(data){
 function filesBar(){
   return `<button id="takeFiles" class="soft">批量导出</button>`;
 }
-function libraryBar(fav){
+function libraryBar(fav,raw){
   selectedGroup='';batchRows=[];refresh=()=>{};
   $('.subpage .section-title').insertAdjacentHTML('afterend',`<div class="act batch">${fav?`<select aria-label="收藏分组" id="myGroup"></select><button id="backup">备份 JSON</button><button id="restore">导入备份</button><input id="groupFile" type="file" accept=".json" hidden><button id="publicPack">分享所选物质</button>`:link('periodic','周期表与属性趋势')+link('compare','分子对比')+link('favorites','我的收藏')}${filesBar()}</div>`);
+  filterBar(fav,raw);
   $('#takeFiles').onclick=()=>{
     if(!batchRows.length)return notify('当前没有物质');
     modal('导出筛选结果',`<p>共 ${batchRows.length} 种，包含未滚动加载的条目。分组和备注请使用收藏备份。</p><div class="act">${['CSV','JSON','SDF'].map(k=>`<button class="soft" data-batch="${k}">${k}</button>`).join('')}</div>`);
@@ -314,7 +318,7 @@ function libraryBar(fav){
   listGroups();
   $('#myGroup').onchange=e=>{selectedGroup=e.target.value;refresh();};
   $('.subpage').addEventListener('click',e=>{const b=e.target.closest('[data-note]');if(b)groupModal(b.dataset.note);});
-  $('#backup').onclick=()=>file('ChemAtlas-备课夹.json',JSON.stringify(backup(),null,2),'application/json');
+  $('#backup').onclick=()=>file('ChemAtlas-collection.json',JSON.stringify(backup(),null,2),'application/json');
   $('#restore').onclick=()=>$('#groupFile').click();
   $('#groupFile').onchange=async e=>{
     const f=e.target.files[0];if(!f)return;e.target.value='';
@@ -379,7 +383,7 @@ function flowLink(id){
   baseline=null;
   if(!id?.startsWith('v1.'))return;
   const data=unpack(id.slice(3));
-  if(data.version!==D.version)throw Error('工况版本不匹配');
+  if(![D.version,'2026.12.22.1'].includes(data.version))throw Error('工况版本不匹配');
   const g=FlowModel.validate(data.live);
   if(data.base)baseline=FlowModel.validate(data.base);
   return g;
@@ -413,7 +417,7 @@ function flow(g,r,open,refresh,change){
   const known=r.ok&&r.audit?.known!==false;
   const expanded=$('#bench details')?.open??root.dataset.mode==='research';
   const canTune=tower&&['nrtl','ideal'].includes(g.method);
-  $('#bench').innerHTML=`<div class="act"><strong>${modeText('预测与验证','工况对比')} · ${esc(g.method.toUpperCase())}</strong>
+  $('#bench').innerHTML=`<div class="act"><strong>${modeText('预测与验证','工况对比')} · ${esc(typeof g.method==='string'&&g.method.trim()?g.method.toUpperCase():'模型未指定')}</strong>
     ${canTune?`<label>${M.label(tower)} 回流比 <input id="reflux" type="range" min=".3" max="6" step=".1" value="${tower.p.R}"><output>${tower.p.R}</output></label>`:''}
     <button id="baseA" class="soft" ${r.ok?'':'disabled'}>${baseline?'更新基准 A':'保存基准 A'}</button>
     ${baseline?'<button id="recover" class="link">恢复 A</button>':''}
@@ -494,5 +498,218 @@ function reactionExport(){
     file('ChemAtlas-equation.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="120"><text x="50%" text-anchor="middle" y="74" fill="#142748" font-family="sans-serif" font-size="32">${esc(s).replace(/([a-zA-Z)])(\d+)/g,'$1<tspan baseline-shift="sub" font-size="22">$2</tspan>')}</text></svg>`,'image/svg+xml');
   };
 }
-return {init,after,route,element,compareLink,libraryBar,noteButton,inside,flow,flowLink,batch:items=>batchRows=items,refreshList:fn=>refresh=fn};
+// Keep item-level source checks distinct from agreement between reference tables.
+const refs={
+ org:['CRC 有机物表','Misc/Physical Constants of Organic Compounds.csv'],
+ inorg:['CRC 无机物表','Misc/Physical Constants of Inorganic Compounds.csv'],
+ nist:['NIST WebBook 汇编','Misc/webbook_constants.tsv'],
+ ons:['Open Notebook','Phase Change/OpenNotebook Melting Points.tsv'],
+ yaws:['Yaws','Phase Change/Yaws Boiling Points.tsv'],
+ cccbdb:['NIST CCCBDB','Misc/cccbdb.nist.gov Dipoles.csv'],
+ poling:['Poling','Misc/Poling Dipole.csv']
+};
+const labels={Tm:'熔点',Tb:'正常沸点',dipole_moment:'分子偶极矩'};
+const unit=k=>k==='dipole_moment'?' D':' K';
+const sourceUrl=(k,r)=>k==='nist'?'https://webbook.nist.gov/cgi/cbook.cgi?ID=C'+r.cas.replaceAll('-','')+'&Units=SI&Mask=4':
+ 'https://github.com/CalebBell/chemicals/blob/v1.5.2/chemicals/'+refs[k][1].split('/').map(encodeURIComponent).join('/');
+const checks=r=>D.checks[r.cas]?.values||{};
+const primary=(r,k)=>Object.values(checks(r)[k]||{})[0];
+const flags=r=>{
+ const card=D.cards[r.cas];
+ const direct=!!card?.fields.length;
+ return {props:direct||!!D.checks[r.cas],direct,ghs:!!card?.ghs.length,sds:!!card?.sds};
+};
+const filters={props:'已核验物性',direct:'仅原表核对',ghs:'有 GHS',sds:'有 SDS'};
+const totals=Object.fromEntries(Object.keys(filters).map(k=>[k,COMPOUNDS.filter(r=>flags(r)[k]).length]));
+let active=new Set();
+function tag(r){
+ const f=flags(r);
+ if(!f.props&&!f.sds)return '';
+ return `<div class="proofTags"><span>${f.direct?'原表核对':'多表比对'}</span>${f.ghs?'<span>GHS</span>':''}${f.sds?'<span>SDS</span>':''}</div>`;
+}
+const accepts=r=>[...active].every(k=>flags(r)[k]);
+function filterBar(fav,raw=''){
+ active=new Set(raw.split(',').filter(k=>Object.hasOwn(filters,k)));
+ const entries=Object.entries(filters);
+ const area=$('.batch');
+ area.insertAdjacentHTML('afterend',`<details class="proof auto">
+ <summary>科研数据筛选 <span id="activeCount"></span><span>已核验物性 ${totals.props} / ${COMPOUNDS.length}</span></summary>
+ <div class="proofOptions">${entries.map(([k,n])=>`<label><input type="checkbox" data-proof="${k}" ${active.has(k)?'checked':''}>${n} <b>${totals[k]}</b></label>`).join('')}
+ <button class="link" id="proofClear">清空数据筛选</button>${fav?'':'<button class="link" id="proofShare">分享分类与筛选</button>'}</div>
+ <p>勾选多项取交集。全库核验包含 ${totals.direct} 种原表核对及 ${totals.props-totals.direct} 种新增多表比对。多表可能引用相同资料。GHS 与 SDS 仅适用于标注产品。</p></details>`);
+ const info=$('.proof');
+ info.open=root.dataset.mode==='research'||active.size>0;
+ function update(){
+  active=new Set($$('[data-proof]:checked').map(e=>e.dataset.proof));
+  $('#activeCount').textContent=active.size?'已选 '+active.size+' 项':'';
+  $('#proofClear').disabled=!active.size;
+ }
+ update();
+ info.onchange=()=>{update();refresh()};
+ $('#proofClear').onclick=()=>{$$('[data-proof]').forEach(el=>el.checked=false);update();refresh()};
+ if(!fav)$('#proofShare').onclick=()=>{
+  const cat=$('.filter-row select').value;
+  share('library/'+encodeURIComponent(cat)+'/'+[...active].join(','),'research');
+ };
+}
+function propertyRows(r){
+ return Object.entries(checks(r)).map(([k,values])=>{
+  const a=Object.values(values),v=a[0],unitText=unit(k);
+  return {k,v,delta:Math.max(...a)-Math.min(...a),unitText,values,
+   summary:k==='dipole_moment'?fmt(v)+' D':number(v-273.15,2)+' ℃'};
+ });
+}
+function rawSources(r){
+ return propertyRows(r).map(x=>[labels[x.k],...Object.entries(x.values).map(([code,n])=>refs[code][0]+' '+n+x.unitText+' '+sourceUrl(code,r))].join(' · '));
+}
+function evidence(r){
+ const c=D.cards[r.cas],rows=propertyRows(r);
+ const manual=c?`<h3>${external(c.source,c.sds?'ICSC 物性原表':c.form)}</h3><dl>${c.fields.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`:'';
+ if(!rows.length)return manual||'<h3>物性待核验</h3><p>未收录已核验的物性，请核对下方数据库。</p>';
+ return manual+`<h3 class="refHead">多表比对 · ${rows.length} 项</h3>${rows.map(({k,summary,values,delta,unitText})=>`<div class="refItem"><strong>${labels[k]}　${summary}</strong>
+ <p>${k==='Tb'?'纯物质，标准大气压 101.325 kPa':k==='Tm'?'纯物质，汇编未列压力':'汇编未逐项注明测定条件'} · 表间差 ${number(delta,4)}${unitText}</p>
+ ${Object.entries(values).map(([s,v])=>`<div>${external(sourceUrl(s,r),refs[s][0])}<span>${number(v,4)}${unitText}</span></div>`).join('')}</div>`).join('')}
+ <details class="refRule"><summary>如何核对这些数值？</summary><p>按 CAS 和 InChIKey 匹配 ${external('https://pypi.org/project/chemicals/1.5.2/','chemicals 1.5.2')} 数据表。展示首表值，温度由 K 换算为 ℃。纳入上限为熔点差 1.5 K、正常沸点差 1 K、偶极矩差 0.06 D。这是收录标准，不能视为实验不确定度。表间可能同源，未逐篇审阅原始论文。盐、溶液、晶型及产品纯度须另核对。</p></details>`;
+}
+function bpLink(r){
+ const c=D.cards[r.cas],val=c?.fields.find(([key])=>key==='沸点')?.[1];
+ if(val)return external(c.source,val);
+ const bp=propertyRows(r).find(x=>x.k==='Tb');
+ return bp?link('m/'+r.id,bp.summary+'（正常沸点）'):'未核验';
+}
+function exportChecks(r){
+ const f=flags(r),c=D.cards[r.cas];
+ return [f.direct?'原表核对':f.props?'多表比对':'待核验',c?.source||'',c?.fields.map(([k,v])=>k+' '+v).join(' | ')||'',c?.ghs.join(' ')||'',c?.form||'',c?.sds||'',...Object.keys(labels).map(k=>primary(r,k)??''),rawSources(r).join(' | ')];
+}
+
+// Stable IDs. The link contains order and side assignment only.
+const bank=[
+ ['oh','结构识别','ethanol','dimethyl-ether','哪个分子含有 O–H 键？','ethanol','乙醇中氧连着一个氢，二甲醚中氧连接两个碳。'],
+ ['acid','结构识别','acetic-acid','methyl-formate','哪个结构含有羧基？','acetic-acid','羧基包含同一碳上的羰基和羟基。甲酸甲酯含酯基。'],
+ ['ketone','结构识别','propanal','acetone','哪个分子是酮？','acetone','丙酮的羰基碳连接两个碳原子，丙醛的羰基碳连接一个氢。'],
+ ['donor','结构识别','diethyl-ether','1-butanol','哪个分子可通过羟基提供氢键？','1-butanol','正丁醇含羟基，乙醚的氧上没有氢。'],
+ ['secondary','结构识别','1-propanol','isopropanol','哪个分子的羟基连接在仲碳上？','isopropanol','异丙醇中，连接羟基的碳还直接连着两个碳。'],
+ ['ether','同分异构','ethyl-formate','methyl-acetate','两者是构造异构体吗？','yes','两者的分子式均为 C₃H₆O₂，酯基两侧碳链的连接方式不同。'],
+ ['aldehyde','同分异构','butanal','butanone','两者是构造异构体吗？','yes','两者的分子式均为 C₄H₈O，一个是醛，另一个是酮。'],
+ ['alkene','同分异构','ethylene','propylene','两者是构造异构体吗？','no','两者均含碳碳双键，但碳原子数不同，分子式不同。'],
+ ['alkane','同分异构','neopentane','isooctane','两者是构造异构体吗？','no','新戊烷和异辛烷分别有 5 和 8 个碳原子。先核对分子式，再比较连接关系。'],
+ ['branch','同分异构','1-butene','isobutene','两者是构造异构体吗？','yes','两者均为 C₄H₈，但碳骨架不同。'],
+ ['bp1','沸点比较','cyclopentane','cyclohexane','哪个纯物质的正常沸点更高？','Tb','可比较同系列环烷烃在一个标准大气压下的沸点。'],
+ ['bp2','沸点比较','1-butanol','tert-butanol','哪个纯物质的正常沸点更高？','Tb','比较这对同分异构体，注意支链结构与沸点的关系。'],
+ ['bp3','沸点比较','butyric-acid','methyl-acetate','哪个纯物质的正常沸点更高？','Tb','羧酸分子之间可形成氢键，酯分子没有羧酸的 O–H 键。'],
+ ['bp4','沸点比较','acetaldehyde','butanal','哪个纯物质的正常沸点更高？','Tb','比较同系列的两种醛，注意碳链长度。'],
+ ['bp5','沸点比较','1-propanol','ethylene-glycol','哪个纯物质的正常沸点更高？','Tb','乙二醇有两个羟基，能参与分子间氢键。'],
+ ['polar1','分子极性','cis-2-butene','trans-2-butene','表列偶极矩较大的是哪个分子？','dipole_moment','比较双键两侧的空间排布。反式结构中键偶极更易抵消。'],
+ ['polar2','分子极性','acetone','benzene','表列偶极矩较大的是哪个分子？','dipole_moment','丙酮含有极性羰基，苯的对称结构使总偶极矩为零。'],
+ ['polar3','分子极性','dimethyl-ether','carbon-dioxide','表列偶极矩较大的是哪个分子？','dipole_moment','直线形二氧化碳中的两个键偶极相互抵消。'],
+ ['polar4','分子极性','carbon-tetrachloride','chloromethane','表列偶极矩较大的是哪个分子？','dipole_moment','四氯化碳的正四面体结构使四个键偶极相互抵消。'],
+ ['polar5','分子极性','hydrogen-chloride','chlorine','表列偶极矩较大的是哪个分子？','dipole_moment','氯气由两个相同原子组成，氯化氢中的电子分布不对称。']
+];
+const choose=a=>a[Math.floor(Math.random()*a.length)];
+const shuffled=a=>{
+ const b=[...a];
+ for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}
+ return b;
+};
+const quizVersion='v1';
+function resolveQuestion(row){
+ const [id,topic,x,y,prompt,key,why]=row,pair=rows([x,y]);
+ if(pair.length!==2)return null;
+ const binary=['yes','no'].includes(key),numeric=['Tb','dipole_moment'].includes(key);
+ let answer=key;
+ if(numeric){
+   const values=pair.map(r=>Object.values(checks(r)[key]||{}));
+   if(!values.every(v=>v.length>=2&&v.every(Number.isFinite)))return null;
+   if(Math.min(...values[0])>Math.max(...values[1]))answer=x;
+   else if(Math.min(...values[1])>Math.max(...values[0]))answer=y;
+   else return null;
+ }
+ if(binary&&(pair[0].signature===pair[1].signature)!==(answer==='yes'))return null;
+ if(!binary&&![x,y].includes(answer))return null;
+ return {id,topic,prompt,pair,key,answer,why,binary,numeric};
+}
+function quizStart(n=5,exclude='',focus=''){
+ const available=bank.map(resolveQuestion).filter(q=>q&&q.id!==exclude&&(!focus||q.topic===focus));
+ const topics=[...new Set(available.map(q=>q.topic))];
+ const first=shuffled(topics).map(t=>choose(available.filter(q=>q.topic===t)));
+ const set=first.concat(shuffled(available.filter(q=>!first.includes(q)))).slice(0,n);
+ if(!set.length){notify('当前没有适用的已审核题目');return;}
+ const order=set.map(q=>q.id+(Math.random()>.5?'r':'l')).join('.');
+ location.hash='quiz/'+quizVersion+'/'+order+'~'+Math.random().toString(36).slice(2,10);
+}
+function quiz(v,token){
+ document.title='课堂连答 · 分子图鉴';
+ const pool=bank.map(resolveQuestion).filter(Boolean);
+ if(!v&&!token){
+  main.innerHTML=`<div class="wrap subpage quizPage"><section class="panel quizStart"><div class="eyebrow">课堂连答　/　${pool.length} 道题</div><h1>从结构猜性质</h1><p>五题混合练习，每次提交后显示解析和数据依据。也可以选择下方专题集中练习。</p><div class="act"><button id="startFive" class="primary">开始 5 题</button><button id="randomOne" class="soft">随机一题</button>${link('compare','单题对比演示')}</div></section>
+  <h2 class="topicHeading">专题练习</h2><div class="practiceTopics">${[...new Set(pool.map(q=>q.topic))].map(topic=>{
+    const group=pool.filter(q=>q.topic===topic);
+    return `<button class="panel" data-topic="${topic}"><span><strong>${topic}</strong><small>${group.length} 题　→</small></span>${diagram(group[0].pair[0])}</button>`;
+  }).join('')}</div></div>`;
+  $$('[data-topic]').forEach(b=>b.onclick=()=>quizStart(5,'',b.dataset.topic));
+  $('#startFive').onclick=()=>quizStart();$('#randomOne').onclick=()=>quizStart(1);return;
+ }
+ const [sequence,salt,...extra]=(token||'').split('~'),ids=sequence.split('.');
+ const deck=ids.map(code=>{
+  const q=pool.find(x=>x.id===code.slice(0,-1));
+  if(!q||!/[rl]$/.test(code))return null;
+  return {...q,pair:code.endsWith('r')?[...q.pair].reverse():q.pair};
+ });
+ if(v!==quizVersion||!salt||!/^[a-z0-9]{1,12}$/.test(salt)||extra.length||deck.length>5||deck.some(q=>!q)||new Set(deck.map(q=>q.id)).size!==deck.length){
+  main.innerHTML='<div class="wrap subpage"><h1>题组链接无效或题库已更新</h1>'+link('quiz','重新选题')+'</div>';return;
+ }
+ const storage='atlas.practice.'+v+'.'+token;
+ const options=q=>q.binary?[['yes','是'],['no','不是']]:q.pair.map((r,i)=>[r.id,'结构 '+(i?'B':'A')]);
+ let state={index:0,responses:[]};
+ try{
+  const old=JSON.parse(sessionStorage.getItem(storage));
+  if(old&&Number.isInteger(old.index)&&old.index>=0&&old.index<=deck.length&&Array.isArray(old.responses)&&[old.index,old.index+1].includes(old.responses.length)&&old.responses.length<=deck.length&&old.responses.every((a,i)=>a==='skip'||options(deck[i]).some(([k])=>k===a)))state=old;
+ }catch{}
+ function save(){try{sessionStorage.setItem(storage,JSON.stringify(state));}catch{}}
+ let review=false;
+ const textFor=(q,value)=>value==='skip'?'跳过':options(q).find(([id])=>id===value)?.[1];
+ const hint=q=>q.key==='Tb'?'标准大气压 101.325 kPa':q.key==='dipole_moment'?'比较表列值，单位 D':'先看原子如何连接';
+ const proof=q=>q.pair.map((r,i)=>{
+   const val=q.numeric?propertyRows(r).find(x=>x.k===q.key).summary:formula(r.formula);
+   return `<div><b>${i?'B':'A'}　${link('m/'+r.id,r.zh)}</b>　${val}</div>`;
+ }).join('');
+ function draw(){
+  const i=state.index,done=i===deck.length,q=deck[i],answer=state.responses[i];
+  const correct=state.responses.filter((a,j)=>a===deck[j].answer).length;
+  let content='';
+  if(done){
+    const wrong=deck.map((x,j)=>[x,j]).filter(([x,j])=>x.answer!==state.responses[j]);
+    content=`<div class="quizDone"><h1>答对 ${correct} / ${deck.length}</h1><p>答错 ${wrong.filter(([,j])=>state.responses[j]!=='skip').length} 题　跳过 ${state.responses.filter(x=>x==='skip').length} 题</p></div>
+      <div class="act"><button class="primary" id="again">${deck.length===1?'随机下一题':'再来一组'}</button>${wrong.length?'<button id="retryWrong" class="soft">重练错题与跳过题</button>':''}<button class="link" id="reviewAll">${review?'只看错题':'复习全部'}</button></div>
+      ${deck.map((x,j)=>!review&&x.answer===state.responses[j]?'':`<article class="reviewRow"><strong>${j+1}. ${x.prompt}</strong><p>你的选择　${textFor(x,state.responses[j])}　·　正确答案　${textFor(x,x.answer)}</p>${proof(x)}<p>${x.why}</p></article>`).join('')}`;
+  }else{
+    content=`<div class="questionHead"><span>第 ${i+1} / ${deck.length} 题　·　${q.topic}</span><span>答对 ${correct} 题</span></div>
+    <div class="quizTrack" role="progressbar" aria-valuemin="0" aria-valuemax="${deck.length}" aria-valuenow="${state.responses.length}" aria-label="已答题数">${deck.map((entry,j)=>`<i class="${j<state.responses.length?(state.responses[j]===entry.answer?'passed':'missed'):j===i?'current':''}"></i>`).join('')}</div>
+    <h1>${q.prompt}</h1><p>${hint(q)}</p>
+    <div class="quizPair">${q.pair.map((r,j)=>`<div><b>${j?'B':'A'}</b><div>${drawingSVG(STRUCTURES[r.id][0],'结构 '+(j?'B':'A')+'，SMILES '+r.smiles)}</div>${answer?'<strong>'+esc(r.zh)+'</strong>':''}</div>`).join('')}</div>
+    <div class="act quizOptions">${options(q).map(([k,n],j)=>`<button class="soft ${answer&&k===q.answer?'rightChoice':answer===k?'missChoice':''}" data-choice="${j}" ${answer?'disabled':''}>${n}${answer&&k===q.answer?' ✓':answer===k?' ×':''}</button>`).join('')}
+    ${!answer?'<button class="link" data-choice="2">跳过</button>':''}</div>
+    ${answer?`<section class="quizFeedback" role="status"><strong>${answer===q.answer?'答对了':answer==='skip'?'已跳过':'再看一遍'}　·　答案为${textFor(q,q.answer)}</strong><p>${q.why}</p>${proof(q)}<small>${q.numeric?'两组表值范围未重叠。点击物质名称查看多表数据与出处。':'根据本库二维结构与分子式判断。点击名称可查阅结构。'}</small></section><button class="primary" id="nextQuestion">${i+1===deck.length?'查看成绩':'下一题 →'}</button>`:''}`;
+  }
+  main.innerHTML=`<div class="wrap subpage quizPage"><section class="panel quizBoard">${content}</section>
+   <div class="act quizFooter"><button class="link" id="shareSet">复制题组链接</button><button class="soft" id="presentSet">纯净演示</button>${link('quiz','重新选题')}<small>成绩仅在当前标签页保存，不随链接分享</small></div></div>`;
+  $('#shareSet').onclick=()=>share('quiz/'+v+'/'+sequence+'~'+Math.random().toString(36).slice(2,10),'teach');
+  $('#presentSet').onclick=()=>present();
+  if(done){
+   $('#again').onclick=()=>quizStart(deck.length===1?1:5,deck.length===1?deck[0].id:'');
+   $('#reviewAll').onclick=()=>{review=!review;draw()};
+   if($('#retryWrong'))$('#retryWrong').onclick=()=>{location.hash='quiz/'+v+'/'+ids.filter((x,j)=>state.responses[j]!==deck[j].answer).join('.')+'~'+Math.random().toString(36).slice(2,10)};
+  }else{
+   $$('[data-choice]').forEach(b=>b.onclick=()=>{
+    if(state.index!==i||state.responses.length!==i)return;
+    state.responses.push(options(q)[+b.dataset.choice]?.[0]||'skip');save();draw();
+    $('#nextQuestion').focus({preventScroll:true});$('.quizFeedback').scrollIntoView({block:'nearest'});
+   });
+   if($('#nextQuestion'))$('#nextQuestion').onclick=()=>{if(i!==state.index||!answer)return;state.index++;save();draw();scrollTo(0,0);};
+  }
+ }
+ draw();
+}
+
+return {init,after,route,element,compareLink,libraryBar,tag,accepts,noteButton,inside,flow,flowLink,batch:items=>batchRows=items,refreshList:fn=>refresh=fn};
 })();
