@@ -70,8 +70,16 @@ globalThis.Mixture=(()=>{
     g.edges=[[1,0,2,0],[2,0,3,0],[3,0,4,0]];if(!h)g.edges.push([3,1,5,0]);
     return g;
   }
+  // NISTIR 5078 table 1, h_fg in kJ/kg, 0.01 °C and 20 °C increments.
+  const hvWater=[2500.9,2453.5,2406,2357.7,2308,2256.4,2202.1,2144.3,2082,2014.2,1939.7];
   function latent(d,T){
-    if(!eligible(d)||T+273.15>=d.tc)fail(d.name+'缺少可用汽化焓数据或温度达到临界点。');
+    if(!eligible(d)||T+273.15>=(d.id==='7732185'?647.096:d.tc))fail(d.name+'缺少可用汽化焓数据或温度达到临界点。');
+    if(d.id==='7732185'){
+      if(T<0)fail('液态水汽化热模型适用于 0 °C 以上。');
+      if(T>200)return d.mw*hvWater[10]*((647.096-T-273.15)/(647.096-473.15))**.38;
+      const i=Math.min(9,Math.floor(T/20)),lo=i*20||.01;
+      return d.mw*(hvWater[i]+(hvWater[i+1]-hvWater[i])*Math.max(0,T-lo)/(20*(i+1)-lo));
+    }
     return d.vap[1]*((d.tc-T-273.15)/(d.tc-d.vap[0]))**.38;
   }
   function enthalpy(ds,v,T,gas=false){
@@ -415,7 +423,7 @@ globalThis.Mixture=(()=>{
     const max=Math.max(1e-12,...a.loads.map(x=>Math.abs(x[1])));
     const loads=a.loads.map(([n,v])=>`<div class="mx-load"><span>${n}</span><div><i style="width:${Math.abs(v)/max*100}%;background:${v>0?'#d78222':'#3379e6'}"></i></div><b>${v>0?'+':''}${show(v,5)}</b></div>`).join('');
     const note=hyd||sap?`溶液显热按水的等效热容估算。${sap?'物料表仅列溶质。皂化焓参考 <a href="https://fileserver-az.core.ac.uk/download/147900339.pdf#page=113" target="_blank" rel="noopener">40 ℃ 量热实验，图 6-3 ↗</a>，以 −53.8 kJ/mol 近似用于模型温区，实际浓度和温度有差异。':'计入水和 HCl 的摩尔流量。反应焓由用户指定，放热为负。'}`:
-      '焓基准为 25 ℃ 纯液体，采用定比热、CRC 正常沸点汽化热与 <a href="https://chemicals.readthedocs.io/chemicals.phase_change.html#chemicals.phase_change.Watson" target="_blank" rel="noopener">Watson 温度修正 ↗</a>。忽略混合热、压降和热损失。多组分塔按恒摩尔流计算，再沸器负荷由全塔能量差反算。';
+      '焓基准为 25 ℃ 纯液体，采用定比热，水按 NISTIR 5078 表 1 插值（0–0.01 ℃ 取三相点值，200 ℃ 以上用 Watson 外推），其余采用 CRC 正常沸点汽化热与 <a href="https://chemicals.readthedocs.io/chemicals.phase_change.html#chemicals.phase_change.Watson" target="_blank" rel="noopener">Watson 温度修正 ↗</a>。忽略混合热、压降和热损失。多组分塔按恒摩尔流计算，再沸器负荷由全塔能量差反算。';
     box.innerHTML=`<section class="panel pl-meta pp-report mx-report">${front}<h3>物料与能量衡算</h3>
       ${stats([[sap?'溶质进料':'进料质量',metric(a.massIn,'kg/h')],['外送质量',metric(a.massOut,'kg/h')],['质量残差',metric(a.massError,'kg/h')],['能量残差',metric(a.energy,'kW')]])}
       ${!a.known?'<p class="mx-alert">物料已核算。缺少反应焓，以下仅列已知热负荷，能量衡算待补充。</p>':''}

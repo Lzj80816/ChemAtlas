@@ -42,3 +42,8 @@
 - [RDKit PeriodicTable](https://www.rdkit.org/docs/cppapi/classRDKit_1_1PeriodicTable.html) 提供空间填充半径和同位素丰度。整数质量卷积计算假定单电荷完整分子离子，忽略碎片。立体标记只读取 SMILES 指定的构型。二维码由 [python-qrcode](https://github.com/lincolnloop/python-qrcode) 构建。
 - 部分核磁峰位见 [参考位移表](https://nmrcentral.com/spectra-atlas/) 和 [CSB/SJU NMR charts](https://faculty.csbsju.edu/cschaller/Principles%20Chem/structure%20determination/NMRchart.htm)。IR 官能团范围参考 [OpenStax 12.7](https://openstax.org/books/organic-chemistry/pages/12-7-interpreting-infrared-spectra)。所有曲线均为本站教学绘图。
 - GHS 公共标志来自 Wikimedia Commons，见 [GHS02](https://commons.wikimedia.org/wiki/File:GHS-pictogram-flamme.svg)、[GHS03](https://commons.wikimedia.org/wiki/File:GHS-pictogram-rondflam.svg)、[GHS04](https://commons.wikimedia.org/wiki/File:GHS-pictogram-bottle.svg)、[GHS05](https://commons.wikimedia.org/wiki/File:GHS-pictogram-acid.svg)、[GHS06](https://commons.wikimedia.org/wiki/File:GHS-pictogram-skull.svg)、[GHS07](https://commons.wikimedia.org/wiki/File:GHS-pictogram-exclam.svg)、[GHS08](https://commons.wikimedia.org/wiki/File:GHS-pictogram-silhouette.svg)、[GHS09](https://commons.wikimedia.org/wiki/File:GHS-pictogram-pollu.svg)。代码许可不改变第三方资料的权利和使用范围。
+
+## 实测数据快照 2026.12.27.1
+
+- [来源、处理方法及署名](docs/experimental.md)与[物性核对表](source/icsc-audit.csv)。红外数据由 [Daly 等](https://doi.org/10.5281/zenodo.21245871)提供，按区段保留极值。质谱取自 [MassBank](https://github.com/MassBank/MassBank-data)，抽取并排序相对强度峰表。两者均按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名，具体质谱作者、机构及记录号保存在各条记录中。
+- 核磁使用 [BMRB Metabolomics](https://bmrb.io/metabolomics/) 一维峰表，保留条目及谱表编号，未生成仿真曲线。纯水计算依据 [IAPWS-IF97](https://iapws.org/public/documents/UWTF-/IF97-Rev.pdf) 与 [NISTIR 5078](https://www.nist.gov/system/files/documents/srd/NISTIR5078-Tab1.pdf)。

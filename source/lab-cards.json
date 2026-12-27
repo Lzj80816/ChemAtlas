@@ -1438,5 +1438,2321 @@
     "signal": "",
     "ghs": [],
     "classificationStatus": "not_classified"
+  },
+  "287-92-3": {
+    "name": "环戊烷",
+    "scope": "ICSC 0353 · 环戊烷",
+    "form": "ICSC 0353 · 环戊烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0353.htm",
+    "fields": [
+      [
+        "熔点",
+        "-94 ℃"
+      ],
+      [
+        "沸点",
+        "49 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "74-85-1": {
+    "name": "乙烯",
+    "scope": "ICSC 0475 · 乙烯",
+    "form": "ICSC 0475 · 乙烯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0475.htm",
+    "fields": [
+      [
+        "熔点",
+        "-169.2 ℃"
+      ],
+      [
+        "沸点",
+        "-104 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "115-07-1": {
+    "name": "丙烯",
+    "scope": "ICSC 0559 · 丙烯",
+    "form": "ICSC 0559 · 丙烯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0559.htm",
+    "fields": [
+      [
+        "熔点",
+        "-185 ℃"
+      ],
+      [
+        "沸点",
+        "-48 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "590-18-1": {
+    "name": "顺-2-丁烯",
+    "scope": "ICSC 0397 · 顺-2-丁烯",
+    "form": "ICSC 0397 · 顺-2-丁烯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0397.htm",
+    "fields": [
+      [
+        "熔点",
+        "-138.7 ℃"
+      ],
+      [
+        "沸点",
+        "3.7 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "624-64-6": {
+    "name": "反-2-丁烯",
+    "scope": "ICSC 0398 · 反-2-丁烯",
+    "form": "ICSC 0398 · 反-2-丁烯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0398.htm",
+    "fields": [
+      [
+        "熔点",
+        "-105.5 ℃"
+      ],
+      [
+        "沸点",
+        "0.9 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "115-11-7": {
+    "name": "异丁烯",
+    "scope": "ICSC 1027 · 异丁烯",
+    "form": "ICSC 1027 · 异丁烯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1027.htm",
+    "fields": [
+      [
+        "熔点",
+        "-140.3 ℃"
+      ],
+      [
+        "沸点",
+        "-6.9 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "106-99-0": {
+    "name": "1,3-丁二烯",
+    "scope": "ICSC 0017 · 1,3-丁二烯",
+    "form": "ICSC 0017 · 1,3-丁二烯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0017.htm",
+    "fields": [
+      [
+        "熔点",
+        "-109 ℃"
+      ],
+      [
+        "沸点",
+        "-4 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "78-79-5": {
+    "name": "异戊二烯",
+    "scope": "ICSC 0904 · 异戊二烯",
+    "form": "ICSC 0904 · 异戊二烯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0904.htm",
+    "fields": [
+      [
+        "熔点",
+        "-146 ℃"
+      ],
+      [
+        "沸点",
+        "34 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "74-99-7": {
+    "name": "丙炔",
+    "scope": "ICSC 0560 · 丙炔",
+    "form": "ICSC 0560 · 丙炔",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0560.htm",
+    "fields": [
+      [
+        "熔点",
+        "-102.7 ℃"
+      ],
+      [
+        "沸点",
+        "-23.2 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "74-82-8": {
+    "name": "甲烷",
+    "scope": "ICSC 0291 · 甲烷",
+    "form": "ICSC 0291 · 甲烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0291.htm",
+    "fields": [
+      [
+        "熔点",
+        "-183 ℃"
+      ],
+      [
+        "沸点",
+        "-161 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "74-84-0": {
+    "name": "乙烷",
+    "scope": "ICSC 0266 · 乙烷",
+    "form": "ICSC 0266 · 乙烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0266.htm",
+    "fields": [
+      [
+        "熔点",
+        "-183 ℃"
+      ],
+      [
+        "沸点",
+        "-89 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "74-98-6": {
+    "name": "丙烷",
+    "scope": "ICSC 0319 · 丙烷",
+    "form": "ICSC 0319 · 丙烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0319.htm",
+    "fields": [
+      [
+        "熔点",
+        "-189.7 ℃"
+      ],
+      [
+        "沸点",
+        "-42 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "106-97-8": {
+    "name": "正丁烷",
+    "scope": "ICSC 0232 · 正丁烷",
+    "form": "ICSC 0232 · 正丁烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0232.htm",
+    "fields": [
+      [
+        "熔点",
+        "-138 ℃"
+      ],
+      [
+        "沸点",
+        "-0.5 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "75-28-5": {
+    "name": "异丁烷",
+    "scope": "ICSC 0901 · 异丁烷",
+    "form": "ICSC 0901 · 异丁烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0901.htm",
+    "fields": [
+      [
+        "熔点",
+        "-160 ℃"
+      ],
+      [
+        "沸点",
+        "-12 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "78-78-4": {
+    "name": "异戊烷",
+    "scope": "ICSC 1153 · 异戊烷",
+    "form": "ICSC 1153 · 异戊烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1153.htm",
+    "fields": [
+      [
+        "熔点",
+        "-160 ℃"
+      ],
+      [
+        "沸点",
+        "28 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "111-65-9": {
+    "name": "正辛烷",
+    "scope": "ICSC 0933 · 正辛烷",
+    "form": "ICSC 0933 · 正辛烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0933.htm",
+    "fields": [
+      [
+        "熔点",
+        "-56.8 ℃"
+      ],
+      [
+        "沸点",
+        "126 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "100-41-4": {
+    "name": "乙苯",
+    "scope": "ICSC 0268 · 乙苯",
+    "form": "ICSC 0268 · 乙苯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0268.htm",
+    "fields": [
+      [
+        "熔点",
+        "-95 ℃"
+      ],
+      [
+        "沸点",
+        "136 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "95-47-6": {
+    "name": "邻二甲苯",
+    "scope": "ICSC 0084 · 邻二甲苯",
+    "form": "ICSC 0084 · 邻二甲苯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0084.htm",
+    "fields": [
+      [
+        "熔点",
+        "-25 ℃"
+      ],
+      [
+        "沸点",
+        "144 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "108-38-3": {
+    "name": "间二甲苯",
+    "scope": "ICSC 0085 · 间二甲苯",
+    "form": "ICSC 0085 · 间二甲苯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0085.htm",
+    "fields": [
+      [
+        "熔点",
+        "-48 ℃"
+      ],
+      [
+        "沸点",
+        "139 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "106-42-3": {
+    "name": "对二甲苯",
+    "scope": "ICSC 0086 · 对二甲苯",
+    "form": "ICSC 0086 · 对二甲苯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0086.htm",
+    "fields": [
+      [
+        "熔点",
+        "13 ℃"
+      ],
+      [
+        "沸点",
+        "138 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "100-42-5": {
+    "name": "苯乙烯",
+    "scope": "ICSC 0073 · 苯乙烯",
+    "form": "ICSC 0073 · 苯乙烯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0073.htm",
+    "fields": [
+      [
+        "熔点",
+        "-30.6 ℃"
+      ],
+      [
+        "沸点",
+        "145 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "91-20-3": {
+    "name": "萘",
+    "scope": "ICSC 0667 · 萘",
+    "form": "ICSC 0667 · 萘",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0667.htm",
+    "fields": [
+      [
+        "熔点",
+        "80 ℃"
+      ],
+      [
+        "沸点",
+        "218 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "1.16 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "120-12-7": {
+    "name": "蒽",
+    "scope": "ICSC 0825 · 蒽",
+    "form": "ICSC 0825 · 蒽",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0825.htm",
+    "fields": [
+      [
+        "熔点",
+        "218 ℃"
+      ],
+      [
+        "沸点",
+        "342 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "1.25-1.28 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "108-95-2": {
+    "name": "苯酚",
+    "scope": "ICSC 0070 · 苯酚",
+    "form": "ICSC 0070 · 苯酚",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0070.htm",
+    "fields": [
+      [
+        "熔点",
+        "41 ℃"
+      ],
+      [
+        "沸点",
+        "182 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "1.06 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "120-80-9": {
+    "name": "邻苯二酚",
+    "scope": "ICSC 0411 · 邻苯二酚",
+    "form": "ICSC 0411 · 邻苯二酚",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0411.htm",
+    "fields": [
+      [
+        "熔点",
+        "105 ℃"
+      ],
+      [
+        "沸点",
+        "245.5 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "108-46-3": {
+    "name": "间苯二酚",
+    "scope": "ICSC 1033 · 间苯二酚",
+    "form": "ICSC 1033 · 间苯二酚",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1033.htm",
+    "fields": [
+      [
+        "熔点",
+        "110 ℃"
+      ],
+      [
+        "沸点",
+        "280 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "1.28 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "123-31-9": {
+    "name": "对苯二酚",
+    "scope": "ICSC 0166 · 对苯二酚",
+    "form": "ICSC 0166 · 对苯二酚",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0166.htm",
+    "fields": [
+      [
+        "熔点",
+        "172 ℃"
+      ],
+      [
+        "沸点",
+        "287 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "100-51-6": {
+    "name": "苯甲醇",
+    "scope": "ICSC 0833 · 苯甲醇",
+    "form": "ICSC 0833 · 苯甲醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0833.htm",
+    "fields": [
+      [
+        "熔点",
+        "-15 ℃"
+      ],
+      [
+        "沸点",
+        "205 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "71-23-8": {
+    "name": "正丙醇",
+    "scope": "ICSC 0553 · 正丙醇",
+    "form": "ICSC 0553 · 正丙醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0553.htm",
+    "fields": [
+      [
+        "熔点",
+        "-127 ℃"
+      ],
+      [
+        "沸点",
+        "97 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "78-92-2": {
+    "name": "仲丁醇",
+    "scope": "ICSC 0112 · 仲丁醇",
+    "form": "ICSC 0112 · 仲丁醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0112.htm",
+    "fields": [
+      [
+        "熔点",
+        "-115 ℃"
+      ],
+      [
+        "沸点",
+        "100 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "78-83-1": {
+    "name": "异丁醇",
+    "scope": "ICSC 0113 · 异丁醇",
+    "form": "ICSC 0113 · 异丁醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0113.htm",
+    "fields": [
+      [
+        "熔点",
+        "-108 ℃"
+      ],
+      [
+        "沸点",
+        "108 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "75-65-0": {
+    "name": "叔丁醇",
+    "scope": "ICSC 0114 · 叔丁醇",
+    "form": "ICSC 0114 · 叔丁醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0114.htm",
+    "fields": [
+      [
+        "熔点",
+        "25 ℃"
+      ],
+      [
+        "沸点",
+        "83 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "57-55-6": {
+    "name": "1,2-丙二醇",
+    "scope": "ICSC 0321 · 1,2-丙二醇",
+    "form": "ICSC 0321 · 1,2-丙二醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0321.htm",
+    "fields": [
+      [
+        "熔点",
+        "-59 ℃"
+      ],
+      [
+        "沸点",
+        "188.2 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "100-66-3": {
+    "name": "苯甲醚",
+    "scope": "ICSC 1014 · 苯甲醚",
+    "form": "ICSC 1014 · 苯甲醚",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1014.htm",
+    "fields": [
+      [
+        "熔点",
+        "-37 ℃"
+      ],
+      [
+        "沸点",
+        "155 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "75-07-0": {
+    "name": "乙醛",
+    "scope": "ICSC 0009 · 乙醛",
+    "form": "ICSC 0009 · 乙醛",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0009.htm",
+    "fields": [
+      [
+        "熔点",
+        "-123 ℃"
+      ],
+      [
+        "沸点",
+        "20.2 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "100-52-7": {
+    "name": "苯甲醛",
+    "scope": "ICSC 0102 · 苯甲醛",
+    "form": "ICSC 0102 · 苯甲醛",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0102.htm",
+    "fields": [
+      [
+        "熔点",
+        "-26 ℃"
+      ],
+      [
+        "沸点",
+        "179 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "108-94-1": {
+    "name": "环己酮",
+    "scope": "ICSC 0425 · 环己酮",
+    "form": "ICSC 0425 · 环己酮",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0425.htm",
+    "fields": [
+      [
+        "熔点",
+        "-32.1 ℃"
+      ],
+      [
+        "沸点",
+        "156 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "98-86-2": {
+    "name": "苯乙酮",
+    "scope": "ICSC 1156 · 苯乙酮",
+    "form": "ICSC 1156 · 苯乙酮",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1156.htm",
+    "fields": [
+      [
+        "熔点",
+        "20 ℃"
+      ],
+      [
+        "沸点",
+        "202 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "1.03 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "79-09-4": {
+    "name": "丙酸",
+    "scope": "ICSC 0806 · 丙酸",
+    "form": "ICSC 0806 · 丙酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0806.htm",
+    "fields": [
+      [
+        "熔点",
+        "-21 ℃"
+      ],
+      [
+        "沸点",
+        "141 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "107-92-6": {
+    "name": "丁酸",
+    "scope": "ICSC 1334 · 丁酸",
+    "form": "ICSC 1334 · 丁酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1334.htm",
+    "fields": [
+      [
+        "沸点",
+        "164 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "79-10-7": {
+    "name": "丙烯酸",
+    "scope": "ICSC 0688 · 丙烯酸",
+    "form": "ICSC 0688 · 丙烯酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0688.htm",
+    "fields": [
+      [
+        "熔点",
+        "14 ℃"
+      ],
+      [
+        "沸点",
+        "141 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "65-85-0": {
+    "name": "苯甲酸",
+    "scope": "ICSC 0103 · 苯甲酸",
+    "form": "ICSC 0103 · 苯甲酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0103.htm",
+    "fields": [
+      [
+        "熔点",
+        "122 ℃"
+      ],
+      [
+        "沸点",
+        "249 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "1.3 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "57-11-4": {
+    "name": "硬脂酸",
+    "scope": "ICSC 0568 · 硬脂酸",
+    "form": "ICSC 0568 · 硬脂酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0568.htm",
+    "fields": [
+      [
+        "熔点",
+        "69-72 ℃"
+      ],
+      [
+        "分解温度",
+        "376 ℃"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "57-10-3": {
+    "name": "棕榈酸",
+    "scope": "ICSC 0530 · 棕榈酸",
+    "form": "ICSC 0530 · 棕榈酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0530.htm",
+    "fields": [
+      [
+        "熔点",
+        "63 ℃"
+      ],
+      [
+        "沸点",
+        "351-352 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "112-80-1": {
+    "name": "油酸",
+    "scope": "ICSC 1005 · 油酸",
+    "form": "ICSC 1005 · 油酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1005.htm",
+    "fields": [
+      [
+        "熔点",
+        "13.4 ℃"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "107-31-3": {
+    "name": "甲酸甲酯",
+    "scope": "ICSC 0664 · 甲酸甲酯",
+    "form": "ICSC 0664 · 甲酸甲酯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0664.htm",
+    "fields": [
+      [
+        "熔点",
+        "-100 ℃"
+      ],
+      [
+        "沸点",
+        "32 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "109-94-4": {
+    "name": "甲酸乙酯",
+    "scope": "ICSC 0623 · 甲酸乙酯",
+    "form": "ICSC 0623 · 甲酸乙酯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0623.htm",
+    "fields": [
+      [
+        "熔点",
+        "-80 ℃"
+      ],
+      [
+        "沸点",
+        "52-54 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "79-20-9": {
+    "name": "乙酸甲酯",
+    "scope": "ICSC 0507 · 乙酸甲酯",
+    "form": "ICSC 0507 · 乙酸甲酯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0507.htm",
+    "fields": [
+      [
+        "熔点",
+        "-98 ℃"
+      ],
+      [
+        "沸点",
+        "57 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "123-92-2": {
+    "name": "乙酸异戊酯",
+    "scope": "ICSC 0356 · 乙酸异戊酯",
+    "form": "ICSC 0356 · 乙酸异戊酯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0356.htm",
+    "fields": [
+      [
+        "熔点",
+        "-79 ℃"
+      ],
+      [
+        "沸点",
+        "142 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "108-24-7": {
+    "name": "乙酸酐",
+    "scope": "ICSC 0209 · 乙酸酐",
+    "form": "ICSC 0209 · 乙酸酐",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0209.htm",
+    "fields": [
+      [
+        "熔点",
+        "-73 ℃"
+      ],
+      [
+        "沸点",
+        "139 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "56-23-5": {
+    "name": "四氯化碳",
+    "scope": "ICSC 0024 · 四氯化碳",
+    "form": "ICSC 0024 · 四氯化碳",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0024.htm",
+    "fields": [
+      [
+        "熔点",
+        "-23 ℃"
+      ],
+      [
+        "沸点",
+        "76.7 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "75-01-4": {
+    "name": "氯乙烯",
+    "scope": "ICSC 0082 · 氯乙烯",
+    "form": "ICSC 0082 · 氯乙烯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0082.htm",
+    "fields": [
+      [
+        "熔点",
+        "-154 ℃"
+      ],
+      [
+        "沸点",
+        "-13 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "74-96-4": {
+    "name": "溴乙烷",
+    "scope": "ICSC 1378 · 溴乙烷",
+    "form": "ICSC 1378 · 溴乙烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1378.htm",
+    "fields": [
+      [
+        "熔点",
+        "-119 ℃"
+      ],
+      [
+        "沸点",
+        "38.4 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "108-90-7": {
+    "name": "氯苯",
+    "scope": "ICSC 0642 · 氯苯",
+    "form": "ICSC 0642 · 氯苯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0642.htm",
+    "fields": [
+      [
+        "熔点",
+        "-45 ℃"
+      ],
+      [
+        "沸点",
+        "132 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "98-95-3": {
+    "name": "硝基苯",
+    "scope": "ICSC 0065 · 硝基苯",
+    "form": "ICSC 0065 · 硝基苯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0065.htm",
+    "fields": [
+      [
+        "熔点",
+        "5 ℃"
+      ],
+      [
+        "沸点",
+        "211 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "62-53-3": {
+    "name": "苯胺",
+    "scope": "ICSC 0011 · 苯胺",
+    "form": "ICSC 0011 · 苯胺",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0011.htm",
+    "fields": [
+      [
+        "熔点",
+        "-6 ℃"
+      ],
+      [
+        "沸点",
+        "184 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "74-89-5": {
+    "name": "甲胺",
+    "scope": "ICSC 0178 · 甲胺",
+    "form": "ICSC 0178 · 甲胺",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0178.htm",
+    "fields": [
+      [
+        "熔点",
+        "-93 ℃"
+      ],
+      [
+        "沸点",
+        "-6 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "107-13-1": {
+    "name": "丙烯腈",
+    "scope": "ICSC 0092 · 丙烯腈",
+    "form": "ICSC 0092 · 丙烯腈",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0092.htm",
+    "fields": [
+      [
+        "熔点",
+        "-84 ℃"
+      ],
+      [
+        "沸点",
+        "77 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "60-35-5": {
+    "name": "乙酰胺",
+    "scope": "ICSC 0233 · 乙酰胺",
+    "form": "ICSC 0233 · 乙酰胺",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0233.htm",
+    "fields": [
+      [
+        "熔点",
+        "81 ℃"
+      ],
+      [
+        "沸点",
+        "222 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "1.16 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "110-86-1": {
+    "name": "吡啶",
+    "scope": "ICSC 0323 · 吡啶",
+    "form": "ICSC 0323 · 吡啶",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0323.htm",
+    "fields": [
+      [
+        "熔点",
+        "-42 ℃"
+      ],
+      [
+        "沸点",
+        "115 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "110-00-9": {
+    "name": "呋喃",
+    "scope": "ICSC 1257 · 呋喃",
+    "form": "ICSC 1257 · 呋喃",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1257.htm",
+    "fields": [
+      [
+        "熔点",
+        "-85.6 ℃"
+      ],
+      [
+        "沸点",
+        "31.3 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "110-02-1": {
+    "name": "噻吩",
+    "scope": "ICSC 1190 · 噻吩",
+    "form": "ICSC 1190 · 噻吩",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1190.htm",
+    "fields": [
+      [
+        "熔点",
+        "-38 ℃"
+      ],
+      [
+        "沸点",
+        "84 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "57-50-1": {
+    "name": "蔗糖",
+    "scope": "ICSC 1507 · 蔗糖",
+    "form": "ICSC 1507 · 蔗糖",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1507.htm",
+    "fields": [
+      [
+        "分解温度",
+        "186 ℃"
+      ],
+      [
+        "密度",
+        "1.6 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "57-48-7": {
+    "name": "果糖",
+    "scope": "ICSC 1554 · 果糖",
+    "form": "ICSC 1554 · 果糖",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1554.htm",
+    "fields": [
+      [
+        "分解温度",
+        "103-105 ℃"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "50-81-7": {
+    "name": "维生素C",
+    "scope": "ICSC 0379 · 维生素C",
+    "form": "ICSC 0379 · 维生素C",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0379.htm",
+    "fields": [
+      [
+        "分解温度",
+        "190-192 ℃"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "103-90-2": {
+    "name": "对乙酰氨基酚",
+    "scope": "ICSC 1330 · 对乙酰氨基酚",
+    "form": "ICSC 1330 · 对乙酰氨基酚",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1330.htm",
+    "fields": [
+      [
+        "熔点",
+        "169-170 ℃"
+      ],
+      [
+        "密度",
+        "1.3 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "75-04-7": {
+    "name": "乙胺",
+    "scope": "ICSC 0153 · 乙胺",
+    "form": "ICSC 0153 · 乙胺",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0153.htm",
+    "fields": [
+      [
+        "熔点",
+        "-81 ℃"
+      ],
+      [
+        "沸点",
+        "16.6 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "107-15-3": {
+    "name": "乙二胺",
+    "scope": "ICSC 0269 · 乙二胺",
+    "form": "ICSC 0269 · 乙二胺",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0269.htm",
+    "fields": [
+      [
+        "沸点",
+        "117 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "124-40-3": {
+    "name": "二甲胺",
+    "scope": "ICSC 0260 · 二甲胺",
+    "form": "ICSC 0260 · 二甲胺",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0260.htm",
+    "fields": [
+      [
+        "熔点",
+        "-92.2 ℃"
+      ],
+      [
+        "沸点",
+        "7.0 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "75-50-3": {
+    "name": "三甲胺",
+    "scope": "ICSC 0206 · 三甲胺",
+    "form": "ICSC 0206 · 三甲胺",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0206.htm",
+    "fields": [
+      [
+        "熔点",
+        "-117 ℃"
+      ],
+      [
+        "沸点",
+        "3 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "75-36-5": {
+    "name": "乙酰氯",
+    "scope": "ICSC 0210 · 乙酰氯",
+    "form": "ICSC 0210 · 乙酰氯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0210.htm",
+    "fields": [
+      [
+        "熔点",
+        "-112 ℃"
+      ],
+      [
+        "沸点",
+        "51 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "98-88-4": {
+    "name": "苯甲酰氯",
+    "scope": "ICSC 1015 · 苯甲酰氯",
+    "form": "ICSC 1015 · 苯甲酰氯",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1015.htm",
+    "fields": [
+      [
+        "熔点",
+        "-1 ℃"
+      ],
+      [
+        "沸点",
+        "197.2 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "119-61-9": {
+    "name": "二苯甲酮",
+    "scope": "ICSC 0389 · 二苯甲酮",
+    "form": "ICSC 0389 · 二苯甲酮",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0389.htm",
+    "fields": [
+      [
+        "熔点",
+        "48.5 ℃"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "141-53-7": {
+    "name": "甲酸钠",
+    "scope": "ICSC 1165 · 甲酸钠",
+    "form": "ICSC 1165 · 甲酸钠",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1165.htm",
+    "fields": [
+      [
+        "熔点",
+        "253 ℃"
+      ],
+      [
+        "密度",
+        "1.9 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "1333-74-0": {
+    "name": "氢气",
+    "scope": "ICSC 0001 · 氢气",
+    "form": "ICSC 0001 · 氢气",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0001.htm",
+    "fields": [
+      [
+        "熔点",
+        "-259 ℃"
+      ],
+      [
+        "沸点",
+        "-253 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7782-44-7": {
+    "name": "氧气",
+    "scope": "ICSC 0138 · 氧气",
+    "form": "ICSC 0138 · 氧气",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0138.htm",
+    "fields": [
+      [
+        "熔点",
+        "-218.4 ℃"
+      ],
+      [
+        "沸点",
+        "-183 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7782-50-5": {
+    "name": "氯气",
+    "scope": "ICSC 0126 · 氯气",
+    "form": "ICSC 0126 · 氯气",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0126.htm",
+    "fields": [
+      [
+        "熔点",
+        "-101 ℃"
+      ],
+      [
+        "沸点",
+        "-34 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7782-41-4": {
+    "name": "氟气",
+    "scope": "ICSC 0046 · 氟气",
+    "form": "ICSC 0046 · 氟气",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0046.htm",
+    "fields": [
+      [
+        "熔点",
+        "-219 ℃"
+      ],
+      [
+        "沸点",
+        "-188 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7726-95-6": {
+    "name": "溴",
+    "scope": "ICSC 0107 · 溴",
+    "form": "ICSC 0107 · 溴",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0107.htm",
+    "fields": [
+      [
+        "熔点",
+        "-7.2 ℃"
+      ],
+      [
+        "沸点",
+        "58.8 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7553-56-2": {
+    "name": "碘",
+    "scope": "ICSC 0167 · 碘",
+    "form": "ICSC 0167 · 碘",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0167.htm",
+    "fields": [
+      [
+        "熔点",
+        "114 ℃"
+      ],
+      [
+        "沸点",
+        "184 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "630-08-0": {
+    "name": "一氧化碳",
+    "scope": "ICSC 0023 · 一氧化碳",
+    "form": "ICSC 0023 · 一氧化碳",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0023.htm",
+    "fields": [
+      [
+        "熔点",
+        "-205 ℃"
+      ],
+      [
+        "沸点",
+        "-191 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "10102-43-9": {
+    "name": "一氧化氮",
+    "scope": "ICSC 1311 · 一氧化氮",
+    "form": "ICSC 1311 · 一氧化氮",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1311.htm",
+    "fields": [
+      [
+        "熔点",
+        "-163.6 ℃"
+      ],
+      [
+        "沸点",
+        "-151.8 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "10024-97-2": {
+    "name": "一氧化二氮",
+    "scope": "ICSC 0067 · 一氧化二氮",
+    "form": "ICSC 0067 · 一氧化二氮",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0067.htm",
+    "fields": [
+      [
+        "熔点",
+        "-90.8 ℃"
+      ],
+      [
+        "沸点",
+        "-88.5 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7664-39-3": {
+    "name": "氟化氢",
+    "scope": "ICSC 0283 · 氟化氢",
+    "form": "ICSC 0283 · 氟化氢",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0283.htm",
+    "fields": [
+      [
+        "熔点",
+        "-83 ℃"
+      ],
+      [
+        "沸点",
+        "20 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "10035-10-6": {
+    "name": "溴化氢",
+    "scope": "ICSC 0282 · 溴化氢",
+    "form": "ICSC 0282 · 溴化氢",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0282.htm",
+    "fields": [
+      [
+        "熔点",
+        "-87 ℃"
+      ],
+      [
+        "沸点",
+        "-67 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "10034-85-2": {
+    "name": "碘化氢",
+    "scope": "ICSC 1326 · 碘化氢",
+    "form": "ICSC 1326 · 碘化氢",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1326.htm",
+    "fields": [
+      [
+        "熔点",
+        "-50.8 ℃"
+      ],
+      [
+        "沸点",
+        "-35.5 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7783-06-4": {
+    "name": "硫化氢",
+    "scope": "ICSC 0165 · 硫化氢",
+    "form": "ICSC 0165 · 硫化氢",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0165.htm",
+    "fields": [
+      [
+        "熔点",
+        "-85 ℃"
+      ],
+      [
+        "沸点",
+        "-60 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "75-15-0": {
+    "name": "二硫化碳",
+    "scope": "ICSC 0022 · 二硫化碳",
+    "form": "ICSC 0022 · 二硫化碳",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0022.htm",
+    "fields": [
+      [
+        "熔点",
+        "-111 ℃"
+      ],
+      [
+        "沸点",
+        "46 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7637-07-2": {
+    "name": "三氟化硼",
+    "scope": "ICSC 0231 · 三氟化硼",
+    "form": "ICSC 0231 · 三氟化硼",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0231.htm",
+    "fields": [
+      [
+        "熔点",
+        "-127 ℃"
+      ],
+      [
+        "沸点",
+        "-100 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7719-12-2": {
+    "name": "三氯化磷",
+    "scope": "ICSC 0696 · 三氯化磷",
+    "form": "ICSC 0696 · 三氯化磷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0696.htm",
+    "fields": [
+      [
+        "沸点",
+        "76 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "10043-35-3": {
+    "name": "硼酸",
+    "scope": "ICSC 0991 · 硼酸",
+    "form": "ICSC 0991 · 硼酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0991.htm",
+    "fields": [
+      [
+        "分解温度",
+        "171 ℃"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "1305-78-8": {
+    "name": "氧化钙",
+    "scope": "ICSC 0409 · 氧化钙",
+    "form": "ICSC 0409 · 氧化钙",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0409.htm",
+    "fields": [
+      [
+        "熔点",
+        "2570 ℃"
+      ],
+      [
+        "沸点",
+        "2850 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "1309-48-4": {
+    "name": "氧化镁",
+    "scope": "ICSC 0504 · 氧化镁",
+    "form": "ICSC 0504 · 氧化镁",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0504.htm",
+    "fields": [
+      [
+        "熔点",
+        "2800 ℃"
+      ],
+      [
+        "沸点",
+        "3600 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7681-49-4": {
+    "name": "氟化钠",
+    "scope": "ICSC 0951 · 氟化钠",
+    "form": "ICSC 0951 · 氟化钠",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0951.htm",
+    "fields": [
+      [
+        "熔点",
+        "993 ℃"
+      ],
+      [
+        "沸点",
+        "1700 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "2.8 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7789-75-5": {
+    "name": "氟化钙",
+    "scope": "ICSC 1323 · 氟化钙",
+    "form": "ICSC 1323 · 氟化钙",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1323.htm",
+    "fields": [
+      [
+        "熔点",
+        "1403 ℃"
+      ],
+      [
+        "沸点",
+        "2500 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "3.2 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7447-41-8": {
+    "name": "氯化锂",
+    "scope": "ICSC 0711 · 氯化锂",
+    "form": "ICSC 0711 · 氯化锂",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0711.htm",
+    "fields": [
+      [
+        "熔点",
+        "613 ℃"
+      ],
+      [
+        "沸点",
+        "1360 ℃（未列压力）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "10361-37-2": {
+    "name": "氯化钡",
+    "scope": "ICSC 0614 · 氯化钡",
+    "form": "ICSC 0614 · 氯化钡",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0614.htm",
+    "fields": [
+      [
+        "熔点",
+        "960 ℃"
+      ],
+      [
+        "沸点",
+        "1560 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "3.9 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "546-93-0": {
+    "name": "碳酸镁",
+    "scope": "ICSC 0969 · 碳酸镁",
+    "form": "ICSC 0969 · 碳酸镁",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0969.htm",
+    "fields": [
+      [
+        "分解温度",
+        "350 ℃"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "513-77-9": {
+    "name": "碳酸钡",
+    "scope": "ICSC 0777 · 碳酸钡",
+    "form": "ICSC 0777 · 碳酸钡",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0777.htm",
+    "fields": [
+      [
+        "密度",
+        "4.43 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7778-80-5": {
+    "name": "硫酸钾",
+    "scope": "ICSC 1451 · 硫酸钾",
+    "form": "ICSC 1451 · 硫酸钾",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1451.htm",
+    "fields": [
+      [
+        "熔点",
+        "1067 ℃"
+      ],
+      [
+        "沸点",
+        "1689 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "2.66 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7727-43-7": {
+    "name": "硫酸钡",
+    "scope": "ICSC 0827 · 硫酸钡",
+    "form": "ICSC 0827 · 硫酸钡",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0827.htm",
+    "fields": [
+      [
+        "分解温度",
+        "1600 ℃"
+      ],
+      [
+        "密度",
+        "4.5 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7757-83-7": {
+    "name": "亚硫酸钠",
+    "scope": "ICSC 1200 · 亚硫酸钠",
+    "form": "ICSC 1200 · 亚硫酸钠",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1200.htm",
+    "fields": [
+      [
+        "分解温度",
+        "600 ℃"
+      ],
+      [
+        "密度",
+        "2.63 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7631-99-4": {
+    "name": "硝酸钠",
+    "scope": "ICSC 0185 · 硝酸钠",
+    "form": "ICSC 0185 · 硝酸钠",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0185.htm",
+    "fields": [
+      [
+        "熔点",
+        "308 ℃"
+      ],
+      [
+        "分解温度",
+        "380 ℃"
+      ],
+      [
+        "密度",
+        "2.3 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7757-79-1": {
+    "name": "硝酸钾",
+    "scope": "ICSC 0184 · 硝酸钾",
+    "form": "ICSC 0184 · 硝酸钾",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0184.htm",
+    "fields": [
+      [
+        "熔点",
+        "333-334 ℃"
+      ],
+      [
+        "分解温度",
+        "400 ℃"
+      ],
+      [
+        "密度",
+        "2.1 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "10022-31-8": {
+    "name": "硝酸钡",
+    "scope": "ICSC 1480 · 硝酸钡",
+    "form": "ICSC 1480 · 硝酸钡",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1480.htm",
+    "fields": [
+      [
+        "熔点",
+        "590 ℃"
+      ],
+      [
+        "密度",
+        "3.24 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7632-00-0": {
+    "name": "亚硝酸钠",
+    "scope": "ICSC 1120 · 亚硝酸钠",
+    "form": "ICSC 1120 · 亚硝酸钠",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1120.htm",
+    "fields": [
+      [
+        "密度",
+        "2.2 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "1344-28-1": {
+    "name": "氧化铝",
+    "scope": "ICSC 0351 · 氧化铝",
+    "form": "ICSC 0351 · 氧化铝",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0351.htm",
+    "fields": [
+      [
+        "熔点",
+        "2054 ℃"
+      ],
+      [
+        "沸点",
+        "3000 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "3.97 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "1314-13-2": {
+    "name": "氧化锌",
+    "scope": "ICSC 0208 · 氧化锌",
+    "form": "ICSC 0208 · 氧化锌",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0208.htm",
+    "fields": [
+      [
+        "熔点",
+        "1975 ℃"
+      ],
+      [
+        "密度",
+        "5.6 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "1313-13-9": {
+    "name": "二氧化锰",
+    "scope": "ICSC 0175 · 二氧化锰",
+    "form": "ICSC 0175 · 二氧化锰",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0175.htm",
+    "fields": [
+      [
+        "分解温度",
+        "535 ℃"
+      ],
+      [
+        "密度",
+        "5.0 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "1313-60-6": {
+    "name": "过氧化钠",
+    "scope": "ICSC 1606 · 过氧化钠",
+    "form": "ICSC 1606 · 过氧化钠",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1606.htm",
+    "fields": [
+      [
+        "分解温度",
+        "460 ℃"
+      ],
+      [
+        "密度",
+        "2.8 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "10101-41-4": {
+    "name": "二水硫酸钙",
+    "scope": "ICSC 1734 · 二水硫酸钙",
+    "form": "ICSC 1734 · 二水硫酸钙",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1734.htm",
+    "fields": [
+      [
+        "熔点",
+        "100-150 ℃"
+      ],
+      [
+        "密度",
+        "2.32 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7446-20-0": {
+    "name": "七水硫酸锌",
+    "scope": "ICSC 0349 · 七水硫酸锌",
+    "form": "ICSC 0349 · 七水硫酸锌",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0349.htm",
+    "fields": [
+      [
+        "熔点",
+        "100 ℃"
+      ],
+      [
+        "密度",
+        "1.97 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "3811-04-9": {
+    "name": "氯酸钾",
+    "scope": "ICSC 0548 · 氯酸钾",
+    "form": "ICSC 0548 · 氯酸钾",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0548.htm",
+    "fields": [
+      [
+        "熔点",
+        "368 ℃"
+      ],
+      [
+        "分解温度",
+        "400 ℃"
+      ],
+      [
+        "密度",
+        "2.3 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "1314-98-3": {
+    "name": "硫化锌",
+    "scope": "ICSC 1627 · 硫化锌",
+    "form": "ICSC 1627 · 硫化锌",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1627.htm",
+    "fields": [
+      [
+        "密度",
+        "4.0 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
+  },
+  "7646-85-7": {
+    "name": "氯化锌",
+    "scope": "ICSC 1064 · 氯化锌",
+    "form": "ICSC 1064 · 氯化锌",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1064.htm",
+    "fields": [
+      [
+        "熔点",
+        "290 ℃"
+      ],
+      [
+        "沸点",
+        "732 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "2.9 g/cm³（未列温度）"
+      ]
+    ],
+    "ghs": [],
+    "sds": "",
+    "signal": "",
+    "classificationStatus": "not_reviewed"
   }
 }

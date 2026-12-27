@@ -29,10 +29,10 @@ const server=http.createServer((req,res)=>{
  const download=async(s,n)=>{const [f]=await Promise.all([p.waitForEvent('download'),click(s)]);check(n,f.suggestedFilename()===n&&fs.statSync(await f.path()).size>40)};
  await p.goto(base,{waitUntil:'domcontentloaded',timeout:65000});
  await sel('.vQuick').waitFor();await shot('home');
- check('version',await p.evaluate(()=>AtlasData.version==='2026.12.26.1'));
+ check('version',await p.evaluate(()=>AtlasData.version==='2026.12.27.1'));
  await p.keyboard.press('Control+k');await sel('#fast').waitFor();check('search',Math.abs((await sel('#modal').boundingBox()).width-Math.min(560,.92*width))<2);await p.keyboard.press('Escape');
  await go('favorites','#proofScope');check('favorites',(await txt('#proofScope')).includes('1 / 1'));
- await go('library','[aria-label="物质分类"]');await p.waitForFunction(()=>document.querySelector('#proofScope')?.textContent.includes('163 / 328'));
+ await go('library','[aria-label="物质分类"]');await p.waitForFunction(()=>document.querySelector('#proofScope')?.textContent.includes('203 / 328'));
  await click('.proof summary');check('product SDS',await txt('[data-proof-count=sds]')==='46');await click('[data-proof=reviewed]');
  check('classification', (await txt('.count')).includes('46'));
  await go('prep','#recipeCSV');await shot('prep');
@@ -47,7 +47,28 @@ const server=http.createServer((req,res)=>{
  await go('m/water','#aiCard');await p.waitForFunction(()=>document.querySelector('.risk')?.textContent.includes('270733'));await click('#viewer [data-mode=space]');await p.selectOption('#vStyle','cpk');await p.selectOption('#pickMode','3');for(const n of ['1','0','2'])await p.selectOption('#vAtom',n);
  check('angle',(await txt('.v2measure output')).includes('°'));await sel('#viewer').scrollIntoViewIfNeeded();await shot('water');
  await p.selectOption('#pickMode','2');for(const n of ['0','1'])await p.selectOption('#vAtom',n);check('distance',(await txt('.v2measure output')).includes('Å'));await download('#viewer [data-op=save]','water-3D.png');
- await go('spectra','#ms');await click('#ir');await click('#ms');await click('#nmr');await shot('spectra');
+ await go('spectra/ethanol','#spGraph');
+ check('IR initial',(await txt('#spOut')).includes('cm⁻¹'));
+ await download('#spCSV','ethanol-ir-ethanol.csv');
+ await click('#spZoom');await shot('infrared');await click('#spZoom');
+ await click('[data-sp=h]');await sel('#spGraph').press('ArrowLeft');
+ check('BMRB',(await txt('.spCard')).includes('bmse000297')&&(await txt('#spOut')).includes('ppm'));
+ await click('[data-sp=c]');await download('#spCSV','ethanol-c-bmse000297.csv');
+ await p.selectOption('#spId','caffeine');await click('[data-sp=ms]');
+ check('MassBank',(await txt('#spMeta')).includes('Caffeine')&&(await txt('#spOut')).includes('m/z'));
+ await p.selectOption('#spId','alanine');await p.selectOption('#spRecord','1');
+ check('MS record',p.url().endsWith('#spectra/alanine/ms-1')&&(await txt('.spCard')).includes('RP000211'));
+ await p.selectOption('#spId','caffeine');
+ await click('#locale');await shot('spectra-en');
+ check('language',await txt('h1')==='Experimental spectra'&&await p.inputValue('#spId')==='caffeine'&&await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await go('home','.vQuick');await shot('home-en');
+ check('en nav',(await txt('.header')).includes('Research')&&await p.evaluate(()=>document.querySelector('#theme').getBoundingClientRect().right<=innerWidth));
+ check('EN search',!(await sel('#query').getAttribute('placeholder')).includes('输入'));
+ await go('m/ethanol','#aiCard');check('en details',(await txt('.evidence')).includes('Lab reference'));
+ await go('library','.proof');check('en library',await txt('h1')==='Library');
+ await p.selectOption('.filter-row select','醇类');await click('#locale');
+ check('restore',await p.inputValue('.filter-row select')==='醇类'&&await txt('h1')==='物质库');
+ await go('teaching','#ms');await click('#ir');await click('#ms');await click('#nmr');await shot('spectra');
  await go('stereo','#stDesc');check('stereo',(await txt('#stDesc')).length>5);
  await go('paper','#pStart');await click('.exam input');await click('#pPrint');check('answer',(await txt('.vPrint')).includes('答案与解析'));await p.keyboard.press('Escape');await click('#pStart');await sel('[data-choice]').waitFor();await click('[data-choice]');await sel('.quizFeedback').waitFor();
  await go('en','#enQuery');await p.fill('#enQuery','64-17-5');check('en',(await txt('#enResults')).includes('Ethanol'));await click('.indexLine');await sel('#enCopy').waitFor();check('english details',(await txt('#main')).includes('64-17-5'));
@@ -62,7 +83,7 @@ const server=http.createServer((req,res)=>{
  if(width===375){const nav=await sel('.dock').boundingBox(),box=await sel('.calc output').boundingBox();check('dock',nav.y+nav.height===812&&box.y+box.height<=nav.y)}
  await go('offline','#offPanel');await p.waitForFunction(()=>!!navigator.serviceWorker.controller,null,{timeout:remote?65000:10000});
  if(width===1280){await click('#moreOff');await p.waitForFunction(()=>document.querySelector('#offMsg').textContent.includes('9 / 9'),null,{timeout:remote?95000:18000})}
- await ctx.setOffline(true);await p.reload({waitUntil:'domcontentloaded'});await go('prep','#recipeCSV');check('offline',true);await ctx.setOffline(false);
+ await ctx.setOffline(true);await p.reload({waitUntil:'domcontentloaded'});await go('prep','#recipeCSV');check('offline',true);await go('spectra/ethanol','#spGraph');check('offline spectrum',(await txt('#spOut')).includes('cm⁻¹'));await ctx.setOffline(false);
  await p.goto(base+'m/ethanol.html');await sel('#structure svg').waitFor();check('seo',(await txt('h1')).includes('乙醇'));await ctx.close();
  }
  assert.deepEqual(errors,[]);console.log('PASS',record.length);

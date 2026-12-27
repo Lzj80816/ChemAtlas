@@ -6,8 +6,8 @@ assert.deepEqual(checks,require('../source/property-checks.json'));
 assert.deepEqual(cards,require('../source/lab-cards.json'));
 const manual=Object.keys(cards),cross=Object.keys(checks);
 const coverage=new Set([...manual,...cross]);
-assert.equal(coverage.size,163);
-assert.equal(manual.length,52);
+assert.equal(coverage.size,203);
+assert.equal(manual.length,167);
 assert.equal(manual.filter(k=>cards[k].sds&&cards[k].ghs.length).length,38);
 for(const cas of manual){
  const c=cards[cas];

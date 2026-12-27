@@ -36,7 +36,7 @@ assert.ok(count>80);assert.equal(count+limited,180);
 const model=demo('nrtl'),r=M.solve(model);
 assert.ok(r.ok);close(r.residual,0);
 const f=r.results.get(3).vle,c=r.results.get(5).column;
-close(f.v,.227095,.00001);
+close(f.v,.2291978531,.00001);
 close(f.x*(1-f.v)+f.y*f.v,f.z);close(f.y*f.P,f.x*f.gb*f.ps[1]);
 close((1-f.y)*f.P,(1-f.x)*f.ga*f.ps[0]);
 close(c.azeo[0],.88,.001);assert.ok(c.top<c.azeo[0]);

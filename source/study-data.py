@@ -36,6 +36,6 @@ for cas,check in checks.items():
 for cas,card in cards.items():
     assert bycas[cas]['zh']==card['name'] and card['fields'] and card['source'].startswith('https://')
     assert not card['sds'] or card['sds'].startswith('https://')
-data=dict(version='2026.12.26.1',rdkit=rdBase.rdkitVersion,molecules=molecules,cards=cards,checks=checks,period=local('period-data.json'))
+data=dict(version='2026.12.27.1',rdkit=rdBase.rdkitVersion,molecules=molecules,cards=cards,checks=checks,period=local('period-data.json'))
 (root/'dist/study-data.js').write_text('globalThis.AtlasData='+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+';\n',encoding='utf8')
 print('records / MOL / InChIKey',len(molecules),sum('mol' in d for d in molecules.values()),sum(bool(d.get('key')) for d in molecules.values()))

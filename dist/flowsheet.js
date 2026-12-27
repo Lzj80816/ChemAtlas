@@ -24,6 +24,7 @@ globalThis.FlowModel=(()=>{
     const d=prop(id),k=T+273.15,row=d.rows.find(([l,h])=>k>=l-1e-9&&k<=h+1e-9);
     if(d.review)throw Error(d.name+'的蒸气压与正常沸点数据不一致，暂不用于相平衡计算。');
     if(!row||d.tc&&k>=d.tc)throw Error(d.name+'在 '+n(T)+' ℃ 无适用蒸气压参数，请调节上游温度或更换物系。');
+    if(id==='7732185'&&k>=273.15)return phys.waterPressure(k);
     return 10**(row[2]-row[3]/(k+row[4]));
   }
   function sat(pair,T){

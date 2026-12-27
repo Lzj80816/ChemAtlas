@@ -13,7 +13,7 @@ const solve=g=>{
   return r;
 };
 assert.equal(M.db.filter(H.eligible).length,156);
-close(H.latent(M.prop('7732185'),373.12-273.15),40650);
+close(H.latent(M.prop('7732185'),100),2256.4*18.01528);
 close(H.rr([.5,.3,.2],[1.685,.742,.532]),.6907302627738,1e-10);
 const pair=['7732185','64175'];
 for(const x of [0,.2,.6,.9,1])H.activity(pair,[1-x,x],78).forEach((a,i)=>close(a,P.gamma(pair,78,x)[i],1e-10));
@@ -25,7 +25,7 @@ for(const T of [70,76,78,80,82,84,90]){
 }
 const b=H.benchmark();assert.equal(b.rows.length,6);assert.ok(b.T<.25&&b.methanol<.005&&b.ethanol<.006);
 const nominal=solve(g),f=nominal.results.get(3).flash;
-close(f.v,.35076908155);close(nominal.audit.net,49.84429,.00001);
+close(f.v,.35237700614);close(nominal.audit.net,49.9575134,.00001);
 for(const kind of ['multi','octet']){
  const a=demo(kind),r=solve(a),c=r.results.get(5).tower,st=c.stages;
  assert.equal(st.length,a.nodes[4].p.N+1);assert.equal(st[0].x.length,kind==='multi'?3:8);

@@ -184,7 +184,16 @@ globalThis.ProcessPhysics=(()=>{
     const x=Math.min(a,b)>0?extent/Math.min(a,b):0;
     return done([out],'转化 '+round(100*x,2)+'%',s.T.toFixed(2)+' ℃ · k = '+round(k,5)+' L/(mol·s)，停留 '+round(tau,2)+' s。'+(!a||!b?'缺少反应物。':'按限制反应物计算单程转化率。'),{converted,kin:{a,b,k,tau,x,T:s.T,mode:p.mode}});
   }
-  return {extend,params,point,gamma,flash,column,rate,rates,progress,aqueous,specs};
+  // IAPWS-IF97 (2007), Region 4, eq. 30. Input K, output bar.
+  function waterPressure(k){
+    if(!(k>=273.15&&k<=647.096))throw RangeError('IF97 R4: 273.15–647.096 K');
+    const t=k-.23855557567849/(k-650.17534844798);
+    const a=t*t+1167.0521452767*t-724213.16703206;
+    const b=-17.073846940092*t*t+12020.824702470*t-3232555.0322333;
+    const c=14.915108613530*t*t-4823.2657361591*t+405113.40542057;
+    return 10*(2*c/(-b+Math.sqrt(b*b-4*a*c)))**4;
+  }
+  return {waterPressure,extend,params,point,gamma,flash,column,rate,rates,progress,aqueous,specs};
 })();
 
 globalThis.ProcessPanel=(()=>{
@@ -260,7 +269,7 @@ globalThis.ProcessPanel=(()=>{
       constants();
       $('#pp-count').textContent=list.length+' 种 · '+filtered.length+' 对';
       const num=(v,d=3)=>v==null?'—':n(v,d);
-      $('.fs-pressures').innerHTML=table(['物质 / Antoine','CAS','分子式','饱和蒸气压 bar','液相 Cp J/(mol·K)','M g/mol','沸点 K','Tc K','Pc bar','偏心因子'],list.map(d=>{
+      $('.fs-pressures').innerHTML=table(['物质 / Psat','CAS','分子式','饱和蒸气压 bar','液相 Cp J/(mol·K)','M g/mol','沸点 K','Tc K','Pc bar','偏心因子'],list.map(d=>{
         let P='—';
         if(Number.isFinite(T))try{const value=psat(d.id,T);P=value<.0001?value.toExponential(3):n(value,6);}catch{P='超出温区';}
         if(d.review)P='沸点校验未通过';

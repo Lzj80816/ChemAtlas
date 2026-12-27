@@ -1189,3 +1189,41 @@ html{scroll-padding-block:12px 85px}
  .vPrint .v2scroll{overflow:visible}
  .vPrint :is(th,td){font-size:9pt;white-space:normal;overflow-wrap:anywhere}
 }
+/* Experimental spectra and bilingual navigation */
+.spCard{padding:clamp(14px,2.6vw,30px);overflow-wrap:anywhere}
+.spLine,.spRead{display:flex;gap:14px;align-items:center;justify-content:space-between}
+.spLine{align-items:end;flex-wrap:wrap}
+.spLine a{padding:10px 0}
+.spLine label{display:grid;flex:1;min-width:0;gap:6px;font-size:14px;color:var(--sub)}
+.spLine label:nth-child(2){flex:2}
+.spCard select{width:100%;max-width:100%;font-size:15px;color:var(--ink)}
+.spCard #spRecord{width:auto;min-width:0}
+.spRead{margin:14px 0 8px}
+.spRead .soft{white-space:nowrap}
+.spRead output{font-size:clamp(14px,2vw,18px);font-weight:600;color:var(--aqua);font-variant-numeric:tabular-nums}
+.spCard small,#spMeta{color:var(--sub);font-size:14px;line-height:1.6}
+#spGraph{width:100%;background:var(--light);border-radius:14px;display:block;cursor:crosshair;touch-action:pan-y}
+#spGraph text{fill:var(--sub);stroke:none;font-size:12px;font-variant-numeric:tabular-nums}
+#locale{font-size:14px;white-space:nowrap;color:var(--blue);min-height:38px;font-weight:650;padding:4px}
+html:lang(en) .front .intro h1{font-size:clamp(32px,3.2vw,48px);line-height:1.12;letter-spacing:-.025em}
+html:lang(en) .intro em{display:block}
+html:lang(en) .detail-title .en,html:lang(en) footer .en{display:none}
+html:lang(en) .tasks section{overflow-wrap:anywhere}
+html:lang(en) .header nav{gap:clamp(12px,1.5vw,24px)}
+html:lang(en) .header .bar{gap:10px}
+html:lang(en) .header .utilities{gap:6px}
+@media(max-width:1200px){.header .utilities{gap:5px}.header #jump kbd{display:none}}
+@media(max-width:650px){
+ .spLine{display:grid;grid-template-columns:1fr auto;gap:8px}
+ .spLine label:nth-child(2){grid-row:2;grid-column:1/-1}
+ .spRead{gap:6px}
+ .spRead .soft{padding:8px;font-size:13px}
+ .header .utilities{gap:2px}
+ .header .brand b{font-size:17px}
+ .header .switcher button{font-size:13px;padding:7px}
+ html:lang(en) .header .brand b{font-size:15px}
+ html:lang(en) .tasks section>a{font-size:15px}
+ html:lang(en) .tasks a{overflow-wrap:normal}
+ html:lang(en) .tasks section div{flex-wrap:wrap}
+}
+@media(max-width:370px){.header .brand b{display:none}}

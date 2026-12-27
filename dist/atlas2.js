@@ -54,7 +54,7 @@ function measure(root,model,queue){
 function details(r){
  const c=D.cards[r.cas],m=X.models[r.id],d=D.molecules[r.id];
  const host=$('.evidence');if(!host)return;
- host.insertAdjacentHTML('afterbegin',group(btn('aiCard','复制给 AI','primary'),m?link('spectra/'+r.id,'谱图教学'):'',link('prep','实验备料单'),c?.sds?btn('labelPrint','标签预览'):'',`<a class="link" target="_blank" rel="noopener" href="https://github.com/Lzj80816/ChemAtlas/issues/new?title=${encodeURIComponent('数据核对 '+r.id+' '+D.version)}&body=${encodeURIComponent('CAS '+r.cas+'\n字段、建议数值与来源链接：')}">补充来源</a>`));
+ host.insertAdjacentHTML('afterbegin',group(btn('aiCard','复制给 AI','primary'),Experiments[r.id]?link('spectra/'+r.id,'实测谱图'):'',m?link('teaching/'+r.id,'谱图教学'):'',link('prep','实验备料单'),c?.sds?btn('labelPrint','标签预览'):'',`<a class="link" target="_blank" rel="noopener" href="https://github.com/Lzj80816/ChemAtlas/issues/new?title=${encodeURIComponent('数据核对 '+r.id+' '+D.version)}&body=${encodeURIComponent('CAS '+r.cas+'\n字段、建议数值与来源链接：')}">补充来源</a>`));
  if(c?.solubilityNote)host.insertAdjacentHTML('beforeend','<p>'+esc(c.solubilityNote)+' <a class="link" rel="noopener" target="_blank" href="'+esc(c.secondarySource)+'">NIOSH 来源</a></p>');
  const marks=c?.ghs?.map(k=>'<img alt="'+k+' '+esc(ghs[k]||'')+'" width="38" height="38" src="'+X.ghs[k]+'">').join('')||'';
  if(c?.sds){
@@ -229,8 +229,8 @@ const examples={
 function spectra(id='ethyl-acetate'){
  if(!X.models[id]||!collection.has(id))id='ethyl-acetate';
  const r=collection.get(id),m=X.models[id],modes=examples[id],model=STRUCTURES[id][2];
- page('交互谱图','参考峰、官能团示意与理论同位素簇分开显示。点击峰位查看归属。',`<section class="panel"><div class="vFields"><label>物质<select id="spectralM">${[...new Set([...Object.keys(examples),...Object.keys(X.models)])].map(k=>`<option value="${k}" ${id===k?'selected':''}>${esc(collection.get(k).zh)} · ${examples[k]?'三种视图':'同位素簇'}</option>`).join('')}</select></label></div>${group(modes?btn('nmr','¹H NMR')+btn('ir','IR'):'',btn('ms','MS · 同位素簇'),link('m/'+id,'查看分子'))}<div class="specgrid"><div><div id="sPlot"></div><div class="act" id="peaks"></div><h3 id="peakInfo"></h3></div><div><canvas id="peakCanvas" aria-label="归属原子编号"></canvas><p id="marked"></p></div></div><p id="specNote"></p></section>`);
- $('#spectralM').onchange=e=>location.hash='spectra/'+e.target.value;
+ page('谱图教学','参考峰、官能团示意与理论同位素簇分开显示。点击峰位查看归属。',`<section class="panel"><div class="vFields"><label>物质<select id="spectralM">${[...new Set([...Object.keys(examples),...Object.keys(X.models)])].map(k=>`<option value="${k}" ${id===k?'selected':''}>${esc(collection.get(k).zh)} · ${examples[k]?'三种视图':'同位素簇'}</option>`).join('')}</select></label></div>${group(modes?btn('nmr','¹H NMR')+btn('ir','IR'):'',btn('ms','MS · 同位素簇'),link('m/'+id,'查看分子'))}<div class="specgrid"><div><div id="sPlot"></div><div class="act" id="peaks"></div><h3 id="peakInfo"></h3></div><div><canvas id="peakCanvas" aria-label="归属原子编号"></canvas><p id="marked"></p></div></div><p id="specNote"></p></section>`);
+ $('#spectralM').onchange=e=>location.hash='teaching/'+e.target.value;
  function plot(k){
   const ms=k==='ms',ir=k==='ir',p=ms?m.ms.map(([x,y])=>[x,'相对丰度 '+y+'%',[],y]):modes[+ir];
   const min=ms?p[0][0]-1:ir?4000:10,max=ms?p.at(-1)[0]+1:ir?500:0,unit=ms?'m/z':ir?'cm⁻¹':'ppm';
@@ -254,6 +254,7 @@ function spectra(id='ethyl-acetate'){
 function process(g,r,table,tower,known){
  const M=FlowModel,b=$('#bench'),scan=tower&&['ideal','nrtl'].includes(g.method);
  b.insertAdjacentHTML('beforeend',group(btn('flowDoc','工程报告'),btn('flowAI','复制工况给 AI'),scan?btn('sweep','回流比扫描','primary'):'')+'<div id="sweepOut"></div>');
+ if(g.pair.includes('7732185'))b.insertAdjacentHTML('beforeend','<p class="vNote"><strong>H₂O</strong> · <a class="link" target="_blank" rel="noopener" href="https://iapws.org/public/documents/UWTF-/IF97-Rev.pdf#page=34">IAPWS-IF97 R4 ↗</a> · <span>水的饱和蒸气压</span> · <a class="link" target="_blank" rel="noopener" href="https://www.nist.gov/system/files/documents/srd/NISTIR5078-Tab1.pdf">NISTIR 5078 ↗</a> · <span>多组分汽化热插值 0.01–200 °C</span></p>');
  const units=()=>[['设备','参数（模型内部字段与单位）'],...g.nodes.map(u=>[M.label(u),Object.entries(u.p).map(([k,v])=>{const f=M.fields(u.type,g.method,g)?.[k];return (f?.[0]||k)+' '+JSON.stringify(v)+(f?.[4]||'')}).join(' / ')])];
  const text=()=>[g.method.toUpperCase()+' · '+(r.ok?'已求解':'未通过求解')+' · '+(known?'能量项见衡算':'反应焓或能量数据不完整'),'稳态教学估算。外推、共沸和电解质需要另行验证。',D.version].join(' ');
  $('#flowAI').onclick=()=>preview('工况与模型参数',text()+'\n'+JSON.stringify({graph:g,results:table},null,2));
@@ -319,7 +320,7 @@ function hub(en=false){
  }
  const paths=[
  ['高中有机 · 结构与性质','从同分异构到沸点，最后完成课堂测试。',['draw','画键线式'],['compare/ethanol/dimethyl-ether','比较异构体'],['quiz','连答小测']],
- ['大学有机 · 从结构到光谱','从乙酸乙酯开始，核对原子与特征峰。',['m/ethyl-acetate','查看 3D'],['spectra','谱图归属'],['stereo','立体化学']],
+ ['大学有机 · 从结构到光谱','从乙酸乙酯开始，核对原子与特征峰。',['m/ethyl-acetate','查看 3D'],['teaching','谱图归属'],['stereo','立体化学']],
  ['实验室 · 记录与复核','先核对产品规格，再计算用量、导出。',['library/全部/props','物性库'],['prep','实验备料单'],['favorites','我的收藏']],
  ['化工原理 · 分离过程','观察塔内流动，在流程图选择精馏示例并扫描回流比。',['lab/distillation','精馏塔'],['lab/flowsheet/nrtl','乙醇与水'],['lab/flowsheet','流程设计']],
  ['教师 · 课堂练习','自由选题，导出带答案的练习卷。',['paper','选题组卷'],['quiz','专题小测'],['study','拍照解题']],
@@ -361,10 +362,10 @@ function offline(){
   }catch{msg.textContent='下载或校验失败，可重试。已完成项保留。'}finally{a.disabled=b.disabled=false}
  };
 }
-function route(page,arg){
- const f=({prep,drawing,draw:drawing,hub:()=>hub(),en:()=>arg&&collection.has(arg)?englishCard(collection.get(arg)):hub(true),spectra:()=>spectra(arg),offline,stereo});
- if(!Object.hasOwn(f,page))return false;
- f[page]();return true;
+function route(key,arg){
+ const f=({prep,drawing,draw:drawing,hub:()=>hub(),en:()=>arg&&collection.has(arg)?englishCard(collection.get(arg)):hub(true),spectra:()=>Spectra.open(arg,{page,file,csv}),teaching:()=>spectra(arg),offline,stereo});
+ if(!Object.hasOwn(f,key))return false;
+ f[key]();return true;
 }
 function mount(p,id){
  if(p==='m'&&collection.has(id)){
@@ -375,7 +376,7 @@ function mount(p,id){
  if(p==='tools')$('.toolLinks')?.insertAdjacentHTML('afterbegin',link('prep','实验备料单'));
  if(p==='lab'&&(!id||id==='reaction'))$('.guide')?.insertAdjacentHTML('beforeend','<a class="link" href="https://github.com/Lzj80816/ChemAtlas/issues/new?title='+encodeURIComponent('机理核对 '+D.version)+'">纠错与补充来源</a>');
  if(p==='reaction')$('.subpage')?.insertAdjacentHTML('beforeend',group(link('prep','实验备料单'),'<a class="link" href="https://github.com/Lzj80816/ChemAtlas/issues/new?title='+encodeURIComponent('反应核对 '+D.version+' '+location.hash)+'">补充来源</a>'));
- if($('.front'))$('.hot').insertAdjacentHTML('afterend',`<div class="vQuick"><a href="#hub">2.0　学习路径</a><a href="#draw">结构画板</a><a href="#prep">实验备料</a><a href="#spectra">交互谱图</a><a href="#en">EN</a></div>`);
+ if($('.front'))$('.hot').insertAdjacentHTML('afterend',`<div class="vQuick"><a href="#hub">2.0　学习路径</a><a href="#draw">结构画板</a><a href="#prep">实验备料</a><a href="#spectra">实测谱图</a><a href="#teaching">谱图教学</a></div>`);
 }
 if('serviceWorker'in navigator&&location.protocol!=='file:'&&document.querySelector('link[rel=manifest]'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{}));
 return {measure,paper,process,route,mount}

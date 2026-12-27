@@ -385,7 +385,7 @@ function flowLink(id){
   baseline=null;
   if(!id?.startsWith('v1.'))return;
   const data=unpack(id.slice(3));
-  if(![D.version,'2026.12.22.2','2026.12.22.1'].includes(data.version))throw Error('工况版本不匹配');
+  if(![D.version,'2026.12.26.1','2026.12.22.2','2026.12.22.1'].includes(data.version))throw Error('工况版本不匹配');
   const g=FlowModel.validate(data.live);
   if(data.base)baseline=FlowModel.validate(data.base);
   return g;
