@@ -1,5 +1,6 @@
-const {chromium}=require('../build/node_modules/playwright-core');
+const {chromium}=require(require('fs').existsSync(__dirname+'/../build/node_modules/playwright-core')?'../build/node_modules/playwright-core':'playwright-core');
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict');
+fs.mkdirSync('checks/screens',{recursive:true});
 const target=process.argv[2]||'dist',live=target.startsWith('https:'),file=target.endsWith('.html');
 let browser,server;
 (async()=>{
@@ -30,10 +31,10 @@ let browser,server;
  const w=async width=>{await p.setViewportSize({width,height:812});await p.waitForTimeout(180);assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1))};
  p.on('console',m=>{if(m.type()==='error')errors.push(m.text().slice(0,120))});
  await p.goto(url+'#library',{waitUntil:'domcontentloaded'});await p.waitForSelector('.proof');await click('[data-view=research]');await count(328);
- await toggle('props');await count(140);await shot('verify-library');await toggle('direct');await count(16);await toggle('ghs');await count(15);await toggle('sds');await count(15);
+ await toggle('props');await count(163);await shot('verify-library');await toggle('direct');await count(52);await toggle('ghs');await count(38);await toggle('sds');await count(38);
  await p.fill('.field input','水');await p.fill('.field input','7732-18-5');await count(0);await click('#proofClear');await count(1);
  await p.fill('.field input','');await toggle('props');await p.selectOption('.filter-row select','有机物');
- const total=Number((await p.innerText('.subpage .count')).match(/\d+/)[0]);assert(total>24&&total<140);
+ const total=Number((await p.innerText('.subpage .count')).match(/\d+/)[0]);assert(total>24&&total<163);
  await click('#takeFiles');const wait=p.waitForEvent('download');await click('[data-batch="JSON"]');
  const f=await wait,items=JSON.parse(fs.readFileSync(await f.path(),'utf8')).compounds;
  assert(items.length===total&&items.every(r=>r.card||r.checks));await p.keyboard.press('Escape');
@@ -65,6 +66,6 @@ let browser,server;
  await jump('quiz/v99/test~bad','.quizPage, .subpage h1');assert.match(await p.innerText('main'),/无效/);
  await jump('quiz','#randomOne');await click('#randomOne');await p.waitForSelector('.questionHead');
  await click('[data-choice="1"]');await click('#nextQuestion');await click('#again');await p.waitForSelector('.questionHead');
- await jump('library/全部/props,sds','.proof');await count(15);
+ await jump('library/全部/props,sds','.proof');await count(46);
  assert.deepEqual(errors,[]);console.log('OK filters, batch export, 20 questions, resume, retry and links',target);
 })().catch(e=>{console.error(e.stack.slice(0,550));process.exitCode=1;}).finally(async()=>{if(browser)await browser.close();if(server)server.close()});

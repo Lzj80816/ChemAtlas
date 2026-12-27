@@ -6,18 +6,23 @@ assert.deepEqual(checks,require('../source/property-checks.json'));
 assert.deepEqual(cards,require('../source/lab-cards.json'));
 const manual=Object.keys(cards),cross=Object.keys(checks);
 const coverage=new Set([...manual,...cross]);
-assert.equal(coverage.size,140);
-assert.equal(manual.length,16);
-assert.equal(manual.filter(k=>cards[k].sds&&cards[k].ghs.length).length,15);
+assert.equal(coverage.size,163);
+assert.equal(manual.length,52);
+assert.equal(manual.filter(k=>cards[k].sds&&cards[k].ghs.length).length,38);
 for(const cas of manual){
  const c=cards[cas];
  assert.equal(c.name,byCAS.get(cas).zh);
  assert(c.fields.length>0&&c.fields.every(([k,v])=>k&&v));
  assert(c.source.startsWith('https://'));
- if(c.sds)assert(c.sds.startsWith('https://')&&c.ghs.every(k=>/^GHS0[1-9]$/.test(k))&&c.form&&c.signal);
+ if(c.sds)assert(c.sds.startsWith('https://')&&c.ghs.every(k=>/^GHS0[1-9]$/.test(k))&&c.form&&(c.signal||c.classificationStatus==='not_classified'));
 }
 assert(!cards['58-08-2'].fields.some(([k])=>k==='沸点'));
-assert.equal(cards['7732-18-5'].sds,'');
+assert.equal(cards['7732-18-5'].classificationStatus,'not_classified');
+assert.equal(cards['67-68-5'].classificationStatus,'classified');
+assert.equal(cards['67-68-5'].ghs.length,0);
+assert.equal(manual.filter(k=>cards[k].sds).length,46);
+assert.match(cards['7664-93-9'].form,/95–98/);
+assert(!cards['7664-93-9'].fields.some(([k])=>k==='沸点'));
 let fields=0;
 for(const cas of cross){
  const {id,key,values}=checks[cas];

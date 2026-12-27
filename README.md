@@ -1,4 +1,28 @@
-# 分子图鉴 · ChemAtlas
+# 分子图鉴 · ChemAtlas 2.0
+
+[进入中文网站](https://chematlas-cn.deed.page/) · [学习路径](https://chematlas-cn.deed.page/#hub) · [English index](https://chematlas-cn.deed.page/#en) · [离线包](https://chematlas-cn.deed.page/chematlas-offline.zip)
+
+## 2.0 新增入口
+
+| 任务 | 操作与适用范围 |
+| --- | --- |
+| [画结构](https://chematlas-cn.deed.page/#draw) | 点选原子、连接成键、撤销与闭环，按连接关系比对分子。限常见价态、中性单分子，未判定立体构型。库内匹配显示 InChIKey，库外可将生成的 SMILES 送入既有的本地推导模块。 |
+| [实验备料](https://chematlas-cn.deed.page/#prep) | 由目标量倒推，或给库存找限量试剂。质量按质量分数校正，溶液使用有效浓度，体积需对应温度和规格下的密度。支持 CSV、Markdown 和手动复制。仅作计量练习。 |
+| [三维测量](https://chematlas-cn.deed.page/#m/water) | 在 3D 模型中依次点选两个或三个原子，三点的中间点是顶点。221 个示意构象支持球棍、棍状和空间填充。数值取自 XYZ 所用坐标，没有实验测定含义。 |
+| [交互谱图](https://chematlas-cn.deed.page/#spectra) | 7 个教学样例含部分核磁参考峰及红外示意位置。221 个模型可看理论同位素簇。原始实测谱图另见对应数据库。 |
+| [流程扫描](https://chematlas-cn.deed.page/#lab/flowsheet/nrtl) | 取首座精馏塔的 11 个回流比点，计算塔顶组成与流程净热负荷。保留原图和草稿。可打印、存 PDF 或下载 HTML 报告。 |
+| [课堂组卷](https://chematlas-cn.deed.page/#paper) | 自选 1–5 题连答，纸面练习可选整套，附答案页。另有 [立体化学](https://chematlas-cn.deed.page/#stereo) 和错题对比链接。 |
+
+物质页和工况中的「复制给 AI」只输出本地预览。剪贴板内容由用户决定是否发送。带二维码的标签只辅助识别所列产品。危险性和禁忌信息必须核实所在地、浓度、具体商品与最新 SDS。
+
+## 生成站点与验证
+
+- Node 22+ 和 Python 3.12 可直接使用已提交的数据。运行 `node checks/run.cjs` 做离线回归。需要重新构建模型元数据时安装 RDKit、qrcode 与 Pillow，在更新 study-data.js 后运行 `python source/extras.py`。
+- `python source/publish-static.py outputs/public-v2` 输出独立页面、站点地图、应用和离线包。指定空目录。`ATLAS_SITE` 可改静态页的 canonical 基址。自托管需另行核对二维码和分享地址。根目录通过 HTTPS 提供，确保 sw.js 是 JavaScript，.gz 文件按二进制原样返回。
+- 公开 [JSON 索引](https://chematlas-cn.deed.page/molecules.json) 有 [JSON Schema](https://chematlas-cn.deed.page/schema.json)。静态示例为 [乙醇](https://chematlas-cn.deed.page/m/ethanol.html)，交互嵌入可用 `/#m/ethanol/embed`。旧哈希路由仍可用。英文入口覆盖索引检索，详情说明以中文为主。
+- 运行 `npm install --no-save --prefix build playwright-core` 后，把 NODE_PATH 指向 build/node_modules，设置 CHROME_PATH，再运行 `node checks/atlas2.cjs outputs/public-v2`。测试会新建浏览器上下文并模拟离线。更新站点资源时需更新 sw.js 的缓存版本。
+- 基础应用缓存就绪后，可在 [离线管理](https://chematlas-cn.deed.page/#offline) 按需下载本地识图与文献数据。发布包只包含公开资源，不打包用户的收藏和草稿。
+
 
 中文化学学习与化工流程模拟网站。输入物质名称查看结构，上传题目和结构图检索反应，或把设备拖到画布上连接管道、调节工况、查看物流与衡算结果。
 
@@ -100,7 +124,7 @@ node checks/online.cjs
 - [课堂连答](https://chematlas-cn.deed.page/?view=teach#quiz) 包含结构识别、同分异构、沸点比较和分子极性四个专题，共 20 题。支持五题混合、专题练习、随机一题、跳过、解析和错题重练。刷新当前标签页可续答，分享链接只包含题组与顺序。
 - [科研筛选](https://chematlas-cn.deed.page/?view=research#library/全部/props) 支持按来源、GHS 代码和产品 SDS 取交集，可叠加关键词、分类、收藏分组。批量导出使用完整筛选结果。分类筛选分享不含本机关键词、收藏与备注。
 - [课堂挑战](https://chematlas-cn.deed.page/?view=teach#compare/ethanol/dimethyl-ether/quiz) 支持先看结构再揭晓。可比较不同物质、调整周期表属性着色、导出透明结构图和整理备课夹。
-- [科研速查](https://chematlas-cn.deed.page/?view=research#m/ethanol) 按 CAS 连接物性表与具体产品 SDS。数据版 2026.12.22.2 覆盖 140 种物质，包括 16 种逐项核对原表、124 种新增多表比对。15 种附带特定产品的 GHS 代码和 SDS，其中包括[咖啡因](https://chematlas-cn.deed.page/?view=research#m/caffeine)。其余物质仅列基础数据与检索入口。328 个结构提供 MOL、SDF 与计算标识，有构象时可导出 XYZ。
+- [科研速查](https://chematlas-cn.deed.page/?view=research#m/ethanol) 按 CAS 连接物性表与具体产品 SDS。数据版 2026.12.26.1 覆盖 163 种物质，包括 52 种核对原表、111 种仅多表比对。46 种有产品 SDS，其中 38 种有 GHS 图标，其中包括[咖啡因](https://chematlas-cn.deed.page/?view=research#m/caffeine)。其余物质仅列基础数据与检索入口。328 个结构提供 MOL、SDF 与计算标识，有构象时可导出 XYZ。
 - 在[二元精馏案例](https://chematlas-cn.deed.page/?view=research#lab/flowsheet/nrtl)保存基准 A，再改变回流比。相同模型、组分和拓扑下可对比输入、塔顶组成、负荷与残差，导出 CSV，或复制带版本的工况链接。工况链接包含流程参数，避免用于保密项目。分享链接中的流程在独立副本里打开。
 - Ctrl / Cmd + K 为全局搜索。模式、收藏、备注和流程草稿保存在浏览器，切换模式不重建画布。分享备课夹只包含物质 ID。请在清理浏览数据前分别导出收藏备份和流程 JSON。
 - 本地开发保留已有的 dist/study-data.js 即可。更新结构库后在安装 RDKit 的 Python 环境执行 `python source/study-data.py`，生成 InChI、氢键计数和经 RDKit 回读比较的二维 MOL。如需重建比对数据，按 source/verify-properties.py 文件头下载对应版本的数据包，运行该脚本后再次运行 source/study-data.py。比对方法详见 [THIRD_PARTY.md](THIRD_PARTY.md)。

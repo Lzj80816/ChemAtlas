@@ -9,19 +9,19 @@
   };
   const radii = {H:.275, C:.44, O:.405, N:.425, F:.38, Cl:.49, Br:.53, I:.58, S:.51, P:.49};
   const buffers = new WeakMap();
-  function project(atoms, yaw, pitch) {
+  function project(atoms, yaw, pitch, style) {
     const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
     let l = Infinity, t = Infinity, r = -Infinity, b = -Infinity;
     const points = atoms.map(([el, x, y, z]) => {
       const u = x*cy + z*sy, w = z*cy - x*sy, v = -y*cp + w*sp;
-      const radius = radii[el] || .465;
+      const radius = style==='cpk' ? AtlasExtra.radii[el] : style==='stick' ? .155 : radii[el] || .465;
       l = Math.min(l,u-radius); r = Math.max(r,u+radius);
       t = Math.min(t,v-radius); b = Math.max(b,v+radius);
       return {x:u, y:v, z:w*cp+y*sp, radius, el};
     });
     return {points, width:r-l, height:b-t, cx:(l+r)/2, cy:(t+b)/2};
   }
-  globalThis.drawMolecule = function(canvas, model, {yaw=.16, pitch=-.27, zoom=1, dark=false}={}) {
+  globalThis.drawMolecule = function(canvas, model, {yaw=.16, pitch=-.27, zoom=1, dark=false, style="ball",selected=[]}={}) {
     const rect = canvas.getBoundingClientRect();
     if (!rect.width || !rect.height) return;
     // Supersample small displays, but keep the pixel budget bounded in full screen.
@@ -40,7 +40,7 @@
     const {img,depth} = buf, pixels = img.data;
     pixels.fill(0); depth.fill(-Infinity);
     const [atoms,bonds] = model;
-    const view = project(atoms,yaw,pitch), home = project(atoms,.16,-.27);
+    const view = project(atoms,yaw,pitch,style), home = project(atoms,.16,-.27,style);
     // Do not magnify a molecule just because its long axis points at the camera.
     const scale = .9 * zoom * Math.min(W/Math.max(home.width,view.width),
       H/Math.max(home.height,view.height));
@@ -81,7 +81,7 @@
         }
       }
     }
-    for (const [a,b,order] of bonds) {
+    if(style!=='cpk')for (const [a,b,order] of bonds) {
       const A = points[a], B = points[b];
       const dx = B.x-A.x, dy = B.y-A.y, dz = B.z-A.z;
       const span = Math.hypot(dx,dy), length = Math.hypot(span,dz);
@@ -112,5 +112,15 @@
       }
     }
     ctx.putImageData(img,0,0);
+    canvas.hitPoints=points.map(({x,y,z,radius},i)=>({i,x:x/ratio,y:y/ratio,z:z/ratio,r:radius/ratio}));
+    ctx.save();ctx.scale(ratio,ratio);
+    ctx.strokeStyle='#ffab00';ctx.lineWidth=2;ctx.beginPath();
+    for(const i of selected){const p=canvas.hitPoints[i];ctx.lineTo(p.x,p.y)}
+    ctx.stroke();
+    selected.forEach((i,k)=>{
+      const {x,y}=canvas.hitPoints[i];ctx.beginPath();ctx.arc(x,y,10,0,Math.PI*2);
+      ctx.fillStyle='#ffcf54';ctx.fill();ctx.stroke();ctx.fillStyle='#182943';ctx.textAlign='center';ctx.font='bold 13px Arial';ctx.fillText(k+1,x,y+4);
+    });
+    ctx.restore();
   };
 })();

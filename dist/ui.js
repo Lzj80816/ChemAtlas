@@ -63,6 +63,10 @@ function modal(title,body){
 }
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal'||e.target.closest('[data-close]'))$('#modal').close();});
 $('#modal').addEventListener('close',()=>{const t=$('#toast');if(t)document.body.append(t);});
+function atlasScrollTop(){
+  const box=document.getElementById('atlasPage');
+  (box && matchMedia('(max-width:760px)').matches ? box : window).scrollTo(0,0);
+}
 function themeIcon(){
   const dark=document.documentElement.dataset.theme==='dark';
   $('#theme').innerHTML=icon(dark?'sun':'moon',21);

@@ -1018,6 +1018,33 @@ html{scroll-padding-block:12px 85px}
  .clean #exitClean{top:auto;bottom:124px;right:10px;font-size:12px}
 }
 
+/* v17 review. Use only the native arrow. */
+#modal:has(#fast){width:min(560px,92vw);max-width:92vw;box-sizing:border-box}
+#modal #fast{width:100%;min-width:0;box-sizing:border-box}
+.filter-row select,.rx-change select,#myGroup{
+  appearance:auto;-webkit-appearance:auto;background-image:none;
+  box-sizing:border-box;height:44px;min-height:44px;max-height:44px;
+  border-width:1px;line-height:22px;padding:10px;
+}
+@media(max-width:760px){
+  html{--foot:env(safe-area-inset-bottom,0px)}
+  html.hosted{--foot:var(--badge-space)}
+  html,html.hosted{--nav:calc(54px + var(--foot));scroll-padding-bottom:0}
+  html body,html.hosted body{padding-bottom:0}
+  body:has(input:focus,textarea:focus,.viewer.expanded),html.clean body{--nav:var(--foot)}
+  #atlasPage{
+    height:calc(100vh - var(--nav));height:calc(100dvh - var(--nav));
+    overflow-y:auto;scroll-padding-block:12px 20px;padding-bottom:20px
+  }
+  body.locked #atlasPage{overflow:hidden}
+  html .dock,html.hosted .dock{
+    position:fixed;bottom:0;height:var(--nav);padding-bottom:var(--foot);
+    box-sizing:border-box;background:var(--paper);pointer-events:none
+  }
+  .dock :is(a,button){pointer-events:auto}
+  .hosted .dock::after{content:none}
+}
+
 
 /* Evidence and research facets */
 .homeShortcuts{text-align:right;margin:-11px 0 14px;font-size:.93rem}
@@ -1086,3 +1113,79 @@ html{scroll-padding-block:12px 85px}
 .quizTrack .passed{background:var(--aqua)}.quizTrack .current{background:var(--blue)}.quizTrack .missed{background:var(--star)}
 .quizOptions button:disabled{opacity:1}
 @media(max-width:600px){.practiceTopics{gap:10px}.practiceTopics button{display:block;padding:14px}.practiceTopics svg{margin-top:8px;width:100%;height:70px}.practiceTopics small{margin-top:5px}}
+
+
+/* ChemAtlas 2.0 */
+.vQuick,.v2act,.v2measure{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.vQuick{margin-top:18px;gap:8px 17px;font-size:14px;color:var(--aqua);font-weight:600}
+.vQuick a:first-child{padding:5px 11px;border-radius:9px;background:var(--softgreen)}
+.vQuick a:hover{text-decoration:underline}
+.v2>p,.v2 .panel p,#sweepOut p,.vPrint p{margin:8px 0 17px;color:var(--sub);line-height:1.8}
+.v2 a,.v2 button,.v2 input{min-width:0}
+.v2 .panel{padding:clamp(16px,3vw,30px);min-width:0;margin:16px 0}
+.v2 .panel h2,.vPrint h2{font-size:1.23rem;margin:16px 0 6px}
+.v2 .panel h2:first-child{margin-top:0}
+.v2 .panel h3,.vPrint h3{margin:16px 0 7px}
+.v2act,.v2 .act,#bench .v2act{margin:14px 0;gap:9px;flex-wrap:wrap}
+.v2act .soft,.v2 .soft{padding:9px 15px;font-size:.93rem}
+.v2 label,.vFields label{color:var(--sub);font-size:.92rem;min-width:0}
+.v2 :is(select,input:not([type=checkbox])),.vFields input,.v2text,.v2measure select{
+ font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--border);
+ padding:8px 11px;border-radius:9px;max-width:100%;min-height:42px}
+.v2text,.v2 label :is(select,input),#bench .vFields input,#enQuery{display:block;width:100%;max-width:100%;margin:5px 0}
+.v2 input:focus{border-color:var(--blue);box-shadow:0 0 0 2px var(--tint)}
+.v2 fieldset{border:1px solid var(--border);border-radius:12px;padding:10px 15px;margin:14px 0;min-width:0}
+.v2 legend{font-weight:600;padding:0 7px}
+.vFields,.vPaths,.specgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));align-items:end;gap:10px 15px;margin:14px 0}
+.vPaths{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.vPaths .panel{margin:0;display:flex;flex-direction:column}
+.vPaths .panel .act{margin:auto 0 0}
+.specgrid{grid-template-columns:1.6fr 1fr;align-items:center}
+.specgrid>*{min-width:0}
+.specgrid canvas{width:100%;height:235px}
+.v2 code,.v2 small,.v2 h3,.v2 h2{overflow-wrap:anywhere}
+.v2 small{color:var(--sub)}
+.v2 .exam:not([hidden]),.indexLine{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.indexLine{justify-content:space-between;flex-wrap:wrap}
+.v2 .exam:hover,.indexLine:hover{color:var(--blue)}
+.exam input{width:18px;height:18px;flex:none;accent-color:var(--blue)}
+.v2scroll{width:100%;overflow:auto;margin:14px 0}
+.v2scroll table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}
+.v2scroll th,.v2scroll td{padding:10px;text-align:left;border-bottom:1px solid var(--border);white-space:nowrap}
+.v2scroll th{background:var(--light)}
+#sketch{width:100%;height:min(43vh,380px);border:1px solid var(--line);border-radius:14px;cursor:crosshair;background:radial-gradient(circle,var(--grid) 1px,transparent 1px) center/17px 17px,var(--light)}
+#sketch g,[data-p]{cursor:pointer}
+.v2measure{position:absolute;top:57px;width:100%;z-index:2;justify-content:center;font-size:13px;gap:4px}
+.v2measure select{min-height:32px;padding:3px;max-width:28%}
+.v2measure output{cursor:copy;width:100%;text-align:center;font-size:12px;color:var(--aqua);font-weight:600}
+.measuring .scene{top:118px}
+.measuring .rotate-hint{display:none}
+#sPlot svg,.vScan svg,.vPrint svg{width:100%;max-height:236px}
+#sPlot .activeP{stroke:var(--aqua);stroke-width:10}
+#peaks .activeP{background:var(--blue);color:var(--paper)}
+.vScan{max-width:740px;margin:15px auto}
+#modal:has(.vPrint){width:min(94vw,940px);max-width:94vw}
+.vPrint section{break-inside:avoid}
+.vPrint .break{break-before:page}
+.vLabel h1{font-size:clamp(18px,3vw,24px);overflow-wrap:anywhere}.vLabel{border:2px solid currentColor;padding:16px;min-height:164px}
+.vLabel>img{float:right;width:130px}.vMarks{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0}.vMarks img{width:38px;height:38px;float:none}.vMarks:empty{display:none}
+@media(max-width:760px){
+ .vPaths,.specgrid{grid-template-columns:1fr}
+ .vQuick{gap:7px 12px;font-size:13px}
+ .v2 .panel h2,.v2 h3{font-size:1rem}
+ .v2measure{top:52px}
+ .viewer.measuring:not(.expanded){min-height:394px}
+ .v2 .act{flex-wrap:wrap}
+ .v2 .soft,.v2act .soft{padding:9px 10px;font-size:.85rem}
+ footer.wrap{gap:9px;flex-wrap:wrap}
+ .specgrid canvas{height:180px}
+}
+@media print{
+ html:has(.vPrint),body:has(.vPrint){overflow:visible!important;background:white!important;color:black!important}
+ body:has(.vPrint)>:not(#modal),#modal:has(.vPrint)>:not(:has(.vPrint),.vPrint),#modal:has(.vPrint) :is(.v2act,[data-close],#modalTitle){display:none!important}
+ #modal:has(.vPrint){position:static;display:block;margin:0;border:0;max-height:none;max-width:none;width:100%;height:auto;overflow:visible;background:#fff;color:#111}
+ #modal::backdrop{background:none}
+ .vPrint p{color:black}
+ .vPrint .v2scroll{overflow:visible}
+ .vPrint :is(th,td){font-size:9pt;white-space:normal;overflow-wrap:anywhere}
+}

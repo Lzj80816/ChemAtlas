@@ -173,12 +173,15 @@ function library(category='',fav=false,raw=''){
     <select aria-label="物质分类">${choices.map(c=>`<option value="${c}" ${c===category?'selected':''}>${c==='全部'?'全部分类':c}</option>`).join('')}</select>
   </div><div class="library-grid"></div><button class="load-more soft">加载更多</button>`}</div>`;
   Modes.libraryBar(fav,raw);
-  if(fav&&!list.length)return;
+  if(fav&&!list.length){Modes.updateProof([],true);return;}
   let limit=24;
   const input=$('.field input'), select=$('.filter-row select'), more=$('.load-more');
   function show(){
     const q=input.value.trim(), value=select.value;
-    const items=(q?search(q).matches:list).filter(r=>(!fav||stars.has(r.id)&&Modes.inside(r.id))&&Modes.accepts(r)&&[r.category,r.kind,'全部'].includes(value));
+    const scope=fav?list.filter(r=>stars.has(r.id)&&Modes.inside(r.id)):list;
+    Modes.updateProof(scope,fav);
+    const members=fav?new Set(scope.map(r=>r.id)):null;
+    const items=(q?search(q).matches:scope).filter(r=>(!members||members.has(r.id))&&Modes.accepts(r)&&[r.category,r.kind,'全部'].includes(value));
     Modes.batch(items);
     $('.count').textContent=`共 ${items.length} 种物质`;
     $('.library-grid').innerHTML=items.slice(0,limit).map(r=>`<article class="panel library-card">${itemLink(r)}${Modes.tag(r)}
@@ -294,7 +297,8 @@ function route(){
   else if(page==='m'&&collection.has(arg))home(collection.get(arg),false);
   else home(collection.get('caffeine'),true);
   Modes.after(page,arg,extra);
-  window.scrollTo(0,0);
+  Atlas2.mount(page,arg,extra);
+  atlasScrollTop();
 }
 main.addEventListener('click',e=>{
   const btn=e.target.closest('[data-star]');
@@ -312,6 +316,7 @@ main.addEventListener('click',e=>{
   if(link&&link.hash===location.hash&&link.getAttribute('href').startsWith('#m/')){e.preventDefault();route();}
 });
 $('#about').onclick=()=>modal('数据来源与使用说明',`<div class="explain">
+  <p>数据版本 ${esc(AtlasData.version)}</p>
   <h3>拍照与文件导入</h3><p>结构图默认在浏览器内解析，自动查文献并推导路线。识别适用于单个清晰键线式，无法判断立体构型。请复核文字、官能团和取代位置。复杂结构请使用 MOL 或 SDF。仅选择联网复核并确认后，当前预览图才会转发给 DECIMER，请勿发送保密结构。</p>
   <h3>题目与合成路线</h3><p>搜题匹配教材知识点和内置计算题型。合成路线依照收录的反应和中间体整理，来源见各步骤。元素守恒不保证实验可行性，教学示意不能作为实验操作规程。</p>
   <h3>查询范围</h3><p>内置 ${COMPOUNDS.length} 种物质和 118 个元素。输入名称、别名、CAS 号或化学式。分子式不一定唯一确定结构，候选结果仅覆盖已收录的物质。</p>

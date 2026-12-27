@@ -581,9 +581,18 @@ globalThis.FlowEditor=function(demo=''){
   };
   $('#fs-csv').onclick=()=>download('flowsheet-streams.csv','\ufeff'+[headers(),...table().map(row=>row.map((x,i)=>!sap()&&!special()&&i===7&&x!=null?pct(x):typeof x==='number'?n(x,9):x))].map(r=>r.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8');
   if(isDemo&&!shared)selected=g.method==='sap'?5:3;draw();fit();setTip(isDemo?'独立示例 · 请手动保存或导出':draft?'已恢复本机草稿 · 右出左入':'');
-  let previousWidth=area.clientWidth;
-  const resize=new ResizeObserver(()=>{if(area.clientWidth!==previousWidth){previousWidth=area.clientWidth;fit();}});resize.observe(area);
+  let previousWidth=area.clientWidth,fitFrame=0;
+  const resize=new ResizeObserver(()=>{
+    cancelAnimationFrame(fitFrame);
+    fitFrame=requestAnimationFrame(()=>{
+      if(!alive||!area.isConnected||area.clientWidth<=65||area.clientHeight<=125)return;
+      if(previousWidth===area.clientWidth)return;
+      previousWidth=area.clientWidth;
+      fit();
+    });
+  });
+  resize.observe(area);
   for(const [name,fn] of Object.entries(handlers))window.addEventListener(name,fn);
-  return ()=>{alive=false;resize.disconnect();gesture?.ghost?.remove();for(const [name,fn] of Object.entries(handlers))window.removeEventListener(name,fn);};
+  return ()=>{alive=false;cancelAnimationFrame(fitFrame);resize.disconnect();gesture?.ghost?.remove();for(const [name,fn] of Object.entries(handlers))window.removeEventListener(name,fn);};
 };
 

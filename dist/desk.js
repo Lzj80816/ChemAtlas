@@ -379,6 +379,7 @@ function deskPage(page,arg='',extra=''){
   };
   if(initial&&arg==='ai'&&['paper','patent','sample'].includes(extra)){showLibrary();$$('[data-ai]',out)[['paper','patent','sample'].indexOf(extra)].click();}
   else if(!initial&&arg==='card'&&/^\d+$/.test(extra||'')){showLibrary();deskLibrary('Study').then(()=>{if(alive())out.querySelector('[data-card="'+Number(extra)+'"]')?.click();}).catch(()=>{});}
+  else if(initial&&arg==='sketch'&&extra){text.value=extra;$('[data-raw]').click();}
   else if(initial&&collection.has(arg))plan(arg);
   else if(['lookup','query'].includes(arg)&&extra){text.value=extra;analyze(initial);}
   else showLibrary();

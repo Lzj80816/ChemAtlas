@@ -30,10 +30,11 @@ function viewer(row){
   const scene=$('.scene',root), label=$('.view-label',root);
   const op=name=>$(`[data-op="${name}"]`,root);
   const active=()=>showH && full?full:base;
+  let measure;
   function paint(){
     if(!root.isConnected)return;
     if(model){
-      drawMolecule($('canvas',scene),spatial,{...pose,dark:document.documentElement.dataset.theme==='dark'});
+      drawMolecule($('canvas',scene),spatial,{...pose,...measure?.settings,dark:document.documentElement.dataset.theme==='dark'});
     }else{
       const svg=$('svg',scene);
       svg.style.transform=`translate(${pose.x}px,${pose.y}px) scale(${pose.zoom})`;
@@ -43,7 +44,7 @@ function viewer(row){
   }
   function queue(){cancelAnimationFrame(frame);frame=requestAnimationFrame(paint);}
   function render(){
-    pose=initial();
+    pose=initial();measure=null;root.querySelector(".v2measure")?.remove();root.classList.toggle("measuring",model);
     $$('[data-mode]',root).forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.mode==='space')===model)));
     const download=model?'下载模型图片（PNG）':'下载结构式（SVG）';
     op('save').title=download;op('save').setAttribute('aria-label',download);
@@ -51,6 +52,7 @@ function viewer(row){
     if(model){
       label.innerHTML=`<div class="legend">${symbols.map(s=>`<span><i style="background:${ATOM_COLORS[s]||'#91a2ac'}"></i>${s}</span>`).join('')}</div>`;
       scene.innerHTML=`<canvas role="img" aria-label="${esc(row.zh)}三维球棍模型，拖动旋转"></canvas><span class="rotate-hint">拖动旋转</span>`;
+      measure=Atlas2.measure(root,spatial,queue);
     }else{
       const data=active();
       scene.innerHTML=drawingSVG(data,row.zh+'结构图');
@@ -95,19 +97,28 @@ function viewer(row){
       case 'reset': pose=initial();paint();break;
       case 'hydrogen': showH=!showH;render();op('hydrogen').focus({preventScroll:true});break;
       case 'save': if(model){
-        $('canvas',scene).toBlob(blob=>saveBlob(blob,row.id+'-3D.png'));
+        paint();
+        const picture=$('canvas',scene),copy=document.createElement('canvas');
+        copy.width=picture.width;copy.height=picture.height+54;
+        const ctx=copy.getContext('2d');ctx.drawImage(picture,0,0);
+        ctx.fillStyle='#15375b';ctx.fillRect(0,picture.height,copy.width,54);
+        ctx.fillStyle='white';ctx.font='19px sans-serif';
+        ctx.fillText(row.zh+' · '+$('.v2measure output',root).textContent+' · ChemAtlas '+AtlasData.version,12,picture.height+33,copy.width-24);
+        copy.toBlob(blob=>saveBlob(blob,row.id+'-3D.png'));
       }else saveBlob(new Blob([drawingSVG(active(),row.zh,true)],{type:'image/svg+xml;charset=utf-8'}),row.id+'-structure.svg');
     }
   };
-  let pointer=null;
+  let pointer=null,start;
   scene.onpointerdown=e=>{
     if((!model && pose.zoom<=1)||pointer||e.button!==0)return;
-    pointer=e;scene.setPointerCapture(e.pointerId);
+    start=e;pointer=e;scene.setPointerCapture(e.pointerId);
   };
   scene.onpointermove=e=>{
     if(pointer?.pointerId!==e.pointerId)return;
-    drag(e.clientX-pointer.clientX,e.clientY-pointer.clientY);pointer=e;
+    if(start&&Math.hypot(start.clientX-e.clientX,start.clientY-e.clientY)<5)return;
+    start=null;drag(e.clientX-pointer.clientX,e.clientY-pointer.clientY);pointer=e;
   };
+  scene.onpointerup=e=>{if(start&&pointer?.pointerId===e.pointerId&&model)measure?.pick(e);start=null};
   scene.onlostpointercapture=()=>{pointer=null;};
   scene.addEventListener('wheel',e=>{
     if(!expanded && !scene.matches(':focus'))return;

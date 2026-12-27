@@ -19,6 +19,7 @@ html = re.sub(r'\s*<link rel="preload"[^>]+>', '',html)
 html = html.replace('assets/logo.svg',uri('assets/logo.svg','image/svg+xml'))
 css=(dist/'style.css').read_text(encoding='utf-8').replace('assets/hero.webp',uri('assets/hero.webp','image/webp'))
 html=html.replace('<link rel="stylesheet" href="style.css">','<style>\n'+css+'\n</style>')
+html=re.sub(r'<link rel="manifest"[^>]*>','',html)
 scripts=[]
 def collect(match):
     if match[1]=='desk.js':

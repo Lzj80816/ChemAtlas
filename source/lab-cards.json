@@ -30,7 +30,9 @@
       "GHS02",
       "GHS07"
     ],
-    "form": "Carl Roth 9065 AU ≥99.8%"
+    "form": "Carl Roth 9065 AU ≥99.8%",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 乙醇"
   },
   "67-56-1": {
     "name": "甲醇",
@@ -64,7 +66,9 @@
       "GHS06",
       "GHS08"
     ],
-    "form": "Carl Roth 0082 CH ≥99.9%"
+    "form": "Carl Roth 0082 CH ≥99.9%",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 甲醇"
   },
   "67-64-1": {
     "name": "丙酮",
@@ -97,7 +101,9 @@
       "GHS02",
       "GHS07"
     ],
-    "form": "Carl Roth 5025 CH ≥99.5%"
+    "form": "Carl Roth 5025 CH ≥99.5%",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 丙酮"
   },
   "64-19-7": {
     "name": "乙酸",
@@ -126,7 +132,9 @@
       "GHS02",
       "GHS05"
     ],
-    "form": "Carl Roth 7332 GB ≥99%"
+    "form": "Carl Roth 7332 GB ≥99%",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 乙酸"
   },
   "141-78-6": {
     "name": "乙酸乙酯",
@@ -159,7 +167,9 @@
       "GHS02",
       "GHS07"
     ],
-    "form": "Carl Roth 6784 CH ≥99.5%"
+    "form": "Carl Roth 6784 CH ≥99.5%",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 乙酸乙酯"
   },
   "71-43-2": {
     "name": "苯",
@@ -189,7 +199,9 @@
       "GHS07",
       "GHS08"
     ],
-    "form": "Carl Roth 7173 CH ≥99.5%"
+    "form": "Carl Roth 7173 CH ≥99.5%",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 苯"
   },
   "108-88-3": {
     "name": "甲苯",
@@ -223,7 +235,9 @@
       "GHS07",
       "GHS08"
     ],
-    "form": "Carl Roth 3H9K DE ≥99.8%"
+    "form": "Carl Roth 3H9K DE ≥99.8%",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 甲苯"
   },
   "110-54-3": {
     "name": "正己烷",
@@ -258,7 +272,9 @@
       "GHS08",
       "GHS09"
     ],
-    "form": "Carl Roth 4723 CH ≥99%"
+    "form": "Carl Roth 4723 CH ≥99%",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 正己烷"
   },
   "115-10-6": {
     "name": "二甲醚",
@@ -287,7 +303,9 @@
       "GHS02",
       "GHS04"
     ],
-    "form": "Air Liquide SG MSSG-115-10-6 100% 液化气体"
+    "form": "Air Liquide SG MSSG-115-10-6 100% 液化气体",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 二甲醚"
   },
   "67-63-0": {
     "name": "异丙醇",
@@ -320,7 +338,9 @@
       "GHS02",
       "GHS07"
     ],
-    "form": "Carl Roth 20T1 GB ≥99.9%"
+    "form": "Carl Roth 20T1 GB ≥99.9%",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 异丙醇"
   },
   "60-29-7": {
     "name": "乙醚",
@@ -353,7 +373,9 @@
       "GHS02",
       "GHS07"
     ],
-    "form": "Carl Roth 5920 DE ≥99.5% 稳定型"
+    "form": "Carl Roth 5920 DE ≥99.5% 稳定型",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 乙醚"
   },
   "7732-18-5": {
     "name": "水",
@@ -372,10 +394,12 @@
         "1.000 g/mL（3.98 ℃）"
       ]
     ],
-    "sds": "",
+    "sds": "https://www.sigmaaldrich.com/US/en/sds/sigald/270733",
     "signal": "",
     "ghs": [],
-    "form": "Sigma-Aldrich 270733 色谱用水"
+    "form": "Sigma-Aldrich 270733 色谱用水 · US OSHA HCS · SDS 6.9 (2025-06-20)",
+    "classificationStatus": "not_classified",
+    "scope": "物性原表 · 水"
   },
   "58-08-2": {
     "name": "咖啡因",
@@ -408,7 +432,9 @@
       "GHS07"
     ],
     "form": "Carl Roth 9739 CH 无水熔点标准品",
-    "reviewedAt": "2026-12-22"
+    "reviewedAt": "2026-12-22",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 咖啡因"
   },
   "50-78-2": {
     "name": "阿司匹林",
@@ -441,7 +467,9 @@
       "GHS07"
     ],
     "form": "Carl Roth 2CKL CH ≥95%",
-    "reviewedAt": "2026-12-22"
+    "reviewedAt": "2026-12-22",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 阿司匹林"
   },
   "1310-73-2": {
     "name": "氢氧化钠",
@@ -470,7 +498,9 @@
       "GHS05"
     ],
     "form": "Carl Roth 1CCX GB ≥97% 颗粒",
-    "reviewedAt": "2026-12-22"
+    "reviewedAt": "2026-12-22",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 氢氧化钠"
   },
   "1310-58-3": {
     "name": "氢氧化钾",
@@ -500,6 +530,913 @@
       "GHS07"
     ],
     "form": "Carl Roth 6751 MT ≥85% 颗粒",
-    "reviewedAt": "2026-12-22"
+    "reviewedAt": "2026-12-22",
+    "classificationStatus": "classified",
+    "scope": "物性原表 · 氢氧化钾"
+  },
+  "67-66-3": {
+    "name": "三氯甲烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0027.htm",
+    "fields": [
+      [
+        "熔点",
+        "-64 ℃"
+      ],
+      [
+        "沸点",
+        "62 ℃（未列压力）"
+      ],
+      [
+        "水溶解度",
+        "20 ℃: 0.8 g/100 mL"
+      ],
+      [
+        "密度",
+        "1.48 g/ml（20°C）"
+      ]
+    ],
+    "scope": "ICSC 0027 · 三氯甲烷",
+    "form": "Carl Roth 6340-AU-EN · 三氯甲烷 ≥99% 稳定型 · 2025-08-04",
+    "sds": "https://www.carlroth.com/medias/SDB-6340-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMzA5NzB8YXBwbGljYXRpb24vcGRmfGFHVTRMMmcxTVM4NU1qTXpNRGMwTkRnM016STJMMU5FUWw4Mk16UXdYMEZWWDBWT0xuQmtaZ3w5ZDJlYThjMDhhOTk0NGE4NzEyMjY2N2E5ZDk5ZmZlYzY2MGU4MGM1NmU3OGQyMzBmNzI3ZDBmYmNmODZhOTgw",
+    "signal": "危险",
+    "ghs": [
+      "GHS06",
+      "GHS08"
+    ],
+    "classificationStatus": "classified"
+  },
+  "75-09-2": {
+    "name": "二氯甲烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0058.htm",
+    "fields": [
+      [
+        "熔点",
+        "-97 ℃"
+      ],
+      [
+        "沸点",
+        "40 ℃（未列压力）"
+      ],
+      [
+        "相对密度（水=1）",
+        "1.3 (20 ℃)"
+      ],
+      [
+        "水溶解度",
+        "20 ℃: 1.3 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 0058 · 二氯甲烷",
+    "form": "Carl Roth 37EN-AU-EN · 二氯甲烷 ≥99.9% 稳定型 · 2024-11-05",
+    "sds": "https://www.carlroth.com/medias/SDB-37EN-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMjQ2NTd8YXBwbGljYXRpb24vcGRmfGFHRmxMMmd6T1M4NU1UZ3hNamM0TkRBME5qTTRMMU5FUWw4ek4wVk9YMEZWWDBWT0xuQmtaZ3xkNzIzMzI1Y2IyNWNiZjhlYzk4ZjFjYTcxZTU1NDI5YmFlNjY0MzU4NmQ2ZWM1ZGVhNDFlODIzYmQ1Y2MxYzk0",
+    "signal": "警告",
+    "ghs": [
+      "GHS07",
+      "GHS08"
+    ],
+    "classificationStatus": "classified",
+    "incompatible": "钢、铝、部分塑料、橡胶制品"
+  },
+  "75-05-8": {
+    "name": "乙腈",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0088.htm",
+    "fields": [
+      [
+        "熔点",
+        "-46 ℃"
+      ],
+      [
+        "沸点",
+        "82 ℃（未列压力）"
+      ],
+      [
+        "相对密度（水=1）",
+        "0.8"
+      ]
+    ],
+    "scope": "ICSC 0088 · 乙腈",
+    "form": "Carl Roth 3H97-GB-EN · 乙腈 ≥99.8% · 2025-04-02",
+    "sds": "https://www.carlroth.com/medias/SDB-3H97-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNzk1NjR8YXBwbGljYXRpb24vcGRmfGFHRTNMMmhpWVM4NU1qRXdOamMwT0RjeU16VXdMMU5FUWw4elNEazNYMGRDWDBWT0xuQmtaZ3w4MTY5ODllZWJjZWJkYzQwMzU0M2JjNzQ5ZmY3NDc1MGJkYjk1Nzg4ZTU0NDU4MTAxN2I2NDVhYzBhYjhkZjgz",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "classificationStatus": "classified",
+    "incompatible": "橡胶制品",
+    "solubilityNote": "乙腈与水互溶。ICSC 0088 另列溶解度读数，未将其作为饱和上限。",
+    "secondarySource": "https://stacks.cdc.gov/view/cdc/210094/cdc_210094_DS1.pdf"
+  },
+  "71-36-3": {
+    "name": "正丁醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0111.htm",
+    "fields": [
+      [
+        "熔点",
+        "-90 ℃"
+      ],
+      [
+        "沸点",
+        "117 ℃（未列压力）"
+      ],
+      [
+        "相对密度（水=1）",
+        "0.81"
+      ],
+      [
+        "水溶解度",
+        "20 ℃: 7.7 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 0111 · 正丁醇",
+    "form": "Carl Roth 7171-IE-EN · 正丁醇 ≥99.4% · 2024-10-09",
+    "sds": "https://www.carlroth.com/medias/SDB-7171-IE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMDMyMTd8YXBwbGljYXRpb24vcGRmfGFEaGtMMmcxTlM4NU1UYzVPVGN6TVRVMk9EazBMMU5FUWw4M01UY3hYMGxGWDBWT0xuQmtaZ3wyZWJhYmVlMDEyNjZmNTAyOGMyOGJhODUwNTAxY2NlNTYwOWZjYjdmYjRkMzNmMTZlMDY4NGUyNGUxMGE3YmFk",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS05",
+      "GHS07"
+    ],
+    "classificationStatus": "classified"
+  },
+  "7647-01-0": {
+    "name": "氯化氢",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0163.htm",
+    "fields": [
+      [
+        "熔点",
+        "-114.2 ℃"
+      ],
+      [
+        "沸点",
+        "-85.1 ℃（未列压力）"
+      ],
+      [
+        "水溶解度",
+        "30 ℃: 67 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 0163 · 氯化氢气体，非盐酸",
+    "form": "Carl Roth K025-GB-EN · 盐酸 1 mol/L（仅限该溶液） · 2025-03-03",
+    "sds": "https://www.carlroth.com/medias/SDB-K025-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMTA0NjF8YXBwbGljYXRpb24vcGRmfGFHTTVMMmhtTWk4NU1qQTFNREl3TlRVM016UXlMMU5FUWw5TE1ESTFYMGRDWDBWT0xuQmtaZ3xjYzk2MzIyZTIzYzdiYzY3MzA3YzNjYjk2YTY4ZmNmZWFmZTk0MDBjMjZkNjIwZDhjMGY2ZTExYmY0YjQzMzEw",
+    "signal": "警告",
+    "ghs": [
+      "GHS05"
+    ],
+    "classificationStatus": "classified",
+    "incompatible": "多种金属"
+  },
+  "7722-84-1": {
+    "name": "过氧化氢",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0164.htm",
+    "fields": [
+      [
+        "沸点（70%）",
+        "125 ℃（未列压力）"
+      ],
+      [
+        "沸点（90%）",
+        "141 ℃（未列压力）"
+      ]
+    ],
+    "scope": "ICSC 0164 · 过氧化氢水溶液，逐项注明浓度",
+    "form": "Carl Roth CP26-DE-EN · 过氧化氢 30% 稳定型 · 2025-03-10",
+    "sds": "https://www.carlroth.com/medias/SDB-CP26-DE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzNDkwMjl8YXBwbGljYXRpb24vcGRmfGFHSmtMMmcwTlM4NU1qQTJPRFl4TVRBek1UTTBMMU5FUWw5RFVESTJYMFJGWDBWT0xuQmtaZ3wwMjg0ZDE3YWM4MDMxNzg3M2ZiZDM2MzBlNDU4MDJhYTRmMTk3NzdmOTFkOGQ4YmUwNDEwZjIwMTVkZjQ2YzYy",
+    "signal": "危险",
+    "ghs": [
+      "GHS05",
+      "GHS07"
+    ],
+    "classificationStatus": "classified",
+    "incompatible": "铅、铁、铜、青铜、黄铜、银、锌、铬"
+  },
+  "7697-37-2": {
+    "name": "硝酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0183.htm",
+    "fields": [
+      [
+        "熔点",
+        "-41.6 ℃"
+      ],
+      [
+        "沸点",
+        "121 ℃（未列压力）"
+      ],
+      [
+        "相对密度（水=1）",
+        "1.4"
+      ]
+    ],
+    "scope": "ICSC 0183 · 硝酸水溶液 >70%",
+    "form": "Carl Roth X898-GB-EN · 硝酸 65% · 2025-08-05",
+    "sds": "https://www.carlroth.com/medias/SDB-X898-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzNDQyNzJ8YXBwbGljYXRpb24vcGRmfGFHWTNMMmhrTnk4NU1qTTBOREk1TWpnd01qZzJMMU5FUWw5WU9EazRYMGRDWDBWT0xuQmtaZ3w0MTAzNGE0NmM5YTQwZTQwYjBlYzEyMDE1ZGVjYmY2NmZjMzcwNmQ4ZTIyMWViZmMwMGU4OWJhY2RlMzhjOWY4",
+    "signal": "危险",
+    "ghs": [
+      "GHS03",
+      "GHS05",
+      "GHS06"
+    ],
+    "classificationStatus": "classified",
+    "incompatible": "可燃材料、纤维素及多种金属"
+  },
+  "110-82-7": {
+    "name": "环己烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0242.htm",
+    "fields": [
+      [
+        "熔点",
+        "7 ℃"
+      ],
+      [
+        "沸点",
+        "81 ℃（未列压力）"
+      ],
+      [
+        "相对密度（水=1）",
+        "0.8"
+      ],
+      [
+        "水溶解度",
+        "25 ℃: 0.0058 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 0242 · 环己烷",
+    "form": "Carl Roth 7333-GB-EN · 环己烷 HPLC · 2025-06-11",
+    "sds": "https://www.carlroth.com/medias/SDB-7333-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTgyNjR8YXBwbGljYXRpb24vcGRmfGFEWXhMMmczWWk4NU1qSXpNVFE0TXpNNU1qTXdMMU5FUWw4M016TXpYMGRDWDBWT0xuQmtaZ3w2NGIwNTMzNzU5N2NhZGFjMzQyMDQ3OWVkZDc1MDNkOTVkNjQxOWZmOWE0ODg0MWNlNTE4NWU0ODU0NTIzMWIy",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08",
+      "GHS09"
+    ],
+    "classificationStatus": "classified"
+  },
+  "107-21-1": {
+    "name": "乙二醇",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0270.htm",
+    "fields": [
+      [
+        "熔点",
+        "-13 ℃"
+      ],
+      [
+        "沸点",
+        "197 ℃（未列压力）"
+      ],
+      [
+        "相对密度（水=1）",
+        "1.1"
+      ]
+    ],
+    "scope": "ICSC 0270 · 乙二醇",
+    "form": "Carl Roth 6881-GB-EN · 乙二醇 ≥99.5% · 2024-09-18",
+    "sds": "https://www.carlroth.com/medias/SDB-6881-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNjMwMDN8YXBwbGljYXRpb24vcGRmfGFEWmhMMmd4TUM4NU1UYzVPVFUyTURFNU1qTXdMMU5FUWw4Mk9EZ3hYMGRDWDBWT0xuQmtaZ3w0MDAwYTA5MmE5MTI5YTk0NDNjMzlmYzdhNzQ4ZmRmMTllYmQ5ODBmNjNkZTYyZDQyNDA4YWRlNzhmMDM0MTIw",
+    "signal": "警告",
+    "ghs": [
+      "GHS07",
+      "GHS08"
+    ],
+    "classificationStatus": "classified"
+  },
+  "7664-93-9": {
+    "name": "硫酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0362.htm",
+    "fields": [
+      [
+        "熔点",
+        "10 ℃"
+      ],
+      [
+        "分解温度",
+        "340 ℃"
+      ],
+      [
+        "相对密度（水=1）",
+        "1.8 (20 ℃)"
+      ]
+    ],
+    "scope": "ICSC 0362 · 浓硫酸 >51% 且 <100%",
+    "form": "Carl Roth X944-IE-EN · 硫酸 95–98% · 2025-08-04",
+    "sds": "https://www.carlroth.com/medias/SDB-X944-IE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMjYzMjV8YXBwbGljYXRpb24vcGRmfGFESmtMMmd4Tnk4NU1qTXpNVEF3TURjNU1UTTBMMU5FUWw5WU9UUTBYMGxGWDBWT0xuQmtaZ3w4OGRkN2I4ZmFkYjU5YTFkMTJhMzMxNWYzNTJjMzU1NjczOWIwMmZjMGY2NDgzMDBmYzBjMDUxMDgyYjhmYTJk",
+    "signal": "危险",
+    "ghs": [
+      "GHS05"
+    ],
+    "classificationStatus": "classified",
+    "incompatible": "多种金属"
+  },
+  "1305-62-0": {
+    "name": "氢氧化钙",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0408.htm",
+    "fields": [
+      [
+        "分解温度",
+        "580 ℃"
+      ],
+      [
+        "相对密度（水=1）",
+        "2.2"
+      ]
+    ],
+    "scope": "ICSC 0408 · 氢氧化钙",
+    "form": "Carl Roth 3529-AU-EN · 氢氧化钙 ≥96% · 2024-10-09",
+    "sds": "https://www.carlroth.com/medias/SDB-3529-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDk0NTJ8YXBwbGljYXRpb24vcGRmfGFEQmpMMmhrTlM4NU1UZ3lNalUwTWpNMU5qYzRMMU5FUWw4ek5USTVYMEZWWDBWT0xuQmtaZ3w0ZTcyYjUxZDAyN2EwN2VlYWYwZDk1MWRjMWZiMzMwMGJlZTU0NjFhY2M3YTJkNWY0NWYxYTVlNmJhNDI1ZGU1",
+    "signal": "危险",
+    "ghs": [
+      "GHS05",
+      "GHS07"
+    ],
+    "classificationStatus": "classified"
+  },
+  "7664-41-7": {
+    "name": "氨",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0414.htm",
+    "fields": [
+      [
+        "熔点",
+        "-78 ℃"
+      ],
+      [
+        "沸点",
+        "-33 ℃（未列压力）"
+      ],
+      [
+        "相对密度（水=1）",
+        "0.7 (-33 ℃)"
+      ],
+      [
+        "水溶解度",
+        "20 ℃: 54 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 0414 · 无水氨，非氨水",
+    "form": "Carl Roth 6756-CH-EN · 氨水 10%（仅限该溶液） · 2025-06-12",
+    "sds": "https://www.carlroth.com/medias/SDB-6756-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNjQ1NDZ8YXBwbGljYXRpb24vcGRmfGFEa3pMMmhrWlM4NU1qSXpOek0yTmpJek1UTTBMMU5FUWw4Mk56VTJYME5JWDBWT0xuQmtaZ3w0YzUyNjFmYTIzMWYzZWUzODg3MDY3OTQzNzM5ZjI3NmNlYWRiMzY2NzhhNTAzMzRkNDdlMzljN2I5ZTk5OGIz",
+    "signal": "危险",
+    "ghs": [
+      "GHS05",
+      "GHS07"
+    ],
+    "classificationStatus": "classified",
+    "incompatible": "铜、铁、锌"
+  },
+  "68-12-2": {
+    "name": "N,N-二甲基甲酰胺",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0457.htm",
+    "fields": [
+      [
+        "熔点",
+        "-61 ℃"
+      ],
+      [
+        "沸点",
+        "153 ℃（未列压力）"
+      ],
+      [
+        "相对密度（水=1）",
+        "0.95"
+      ]
+    ],
+    "scope": "ICSC 0457 · N,N-二甲基甲酰胺",
+    "form": "Sigma-Aldrich 227056 · N,N-二甲基甲酰胺 · US · 2025-07-28",
+    "sds": "https://www.sigmaaldrich.com/US/en/sds/SIAL/227056",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "classificationStatus": "classified"
+  },
+  "67-68-5": {
+    "name": "二甲基亚砜",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0459.htm",
+    "fields": [
+      [
+        "熔点",
+        "18.5 ℃"
+      ],
+      [
+        "沸点",
+        "189 ℃（未列压力）"
+      ],
+      [
+        "相对密度（水=1）",
+        "1.1"
+      ]
+    ],
+    "scope": "ICSC 0459 · 二甲基亚砜",
+    "form": "Sigma-Aldrich 276855 · 二甲基亚砜 · US · 2025-07-28 · H227",
+    "sds": "https://www.sigmaaldrich.com/US/en/sds/sial/276855",
+    "signal": "警告",
+    "ghs": [],
+    "classificationStatus": "classified"
+  },
+  "144-62-7": {
+    "name": "草酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0529.htm",
+    "fields": [
+      [
+        "熔点",
+        "189.5 ℃"
+      ],
+      [
+        "密度",
+        "1.9 g/cm³"
+      ],
+      [
+        "水溶解度",
+        "20 ℃: 9 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 0529 · 草酸",
+    "form": "Fisher AA4441030 无水草酸 · US · 2025-12-22",
+    "sds": "https://www.fishersci.com/store/msds?countryCode=US&language=en&partNumber=AA4441030&productDescription=OXALIC+ACID+ANHYDROUS+250G&vendorId=VN00024248",
+    "signal": "危险",
+    "ghs": [
+      "GHS05",
+      "GHS07",
+      "GHS08"
+    ],
+    "classificationStatus": "classified"
+  },
+  "127-09-3": {
+    "name": "乙酸钠",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0565.htm",
+    "fields": [
+      [
+        "熔点",
+        "328 ℃"
+      ],
+      [
+        "密度",
+        "1.5 g/cm³"
+      ],
+      [
+        "水溶解度",
+        "20 ℃: 46.5 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 0565 · 无水乙酸钠",
+    "form": "Carl Roth 2577-GB-EN · 无水乙酸钠 ≥99% · 2024-09-18",
+    "sds": "https://www.carlroth.com/medias/SDB-2577-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDUxNjN8YXBwbGljYXRpb24vcGRmfGFHUXpMMmhpTlM4NU1UZ3pOVEV3TURNMk5URXdMMU5FUWw4eU5UYzNYMGRDWDBWT0xuQmtaZ3xhNjJlOGZkMzhhZjBjOTIxMGNlMTViMDI0MTU5YjkwZDIxMTUwNDIwOWEwYmVlM2UzNTJiNGI3ODIwOGQ3ZjNh",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_classified"
+  },
+  "109-99-9": {
+    "name": "四氢呋喃",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0578.htm",
+    "fields": [
+      [
+        "熔点",
+        "-108.5 ℃"
+      ],
+      [
+        "沸点",
+        "66 ℃（未列压力）"
+      ],
+      [
+        "相对密度（水=1）",
+        "0.89"
+      ]
+    ],
+    "scope": "ICSC 0578 · 四氢呋喃",
+    "form": "Carl Roth 287E-DE-EN · 四氢呋喃 ≥99.5% 稳定型 · 2025-08-04",
+    "sds": "https://www.carlroth.com/medias/SDB-287E-DE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMjI5OTN8YXBwbGljYXRpb24vcGRmfGFHSXpMMmcwWkM4NU1qTXpPREV6TkRjeE1qWXlMMU5FUWw4eU9EZEZYMFJGWDBWT0xuQmtaZ3w2YWM3MGE0NGNmOWZkMWU1YTBmNGZjZjVjZjUyODFiYzA2ZGE5ZmY2MjIxZWU1NzgyMzk0YWM5Njg1NjkyNTA4",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "classificationStatus": "classified",
+    "incompatible": "橡胶制品、部分塑料、锡"
+  },
+  "57-13-6": {
+    "name": "尿素",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0595.htm",
+    "fields": [
+      [
+        "熔点",
+        "132.7-135 ℃"
+      ]
+    ],
+    "scope": "ICSC 0595 · 尿素",
+    "form": "ICSC 0595 · 尿素",
+    "sds": "",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_reviewed"
+  },
+  "142-82-5": {
+    "name": "正庚烷",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0657.htm",
+    "fields": [
+      [
+        "熔点",
+        "-90.7 ℃"
+      ],
+      [
+        "沸点",
+        "98.4 ℃（未列压力）"
+      ],
+      [
+        "密度",
+        "0.68 g/ml（20°C）"
+      ]
+    ],
+    "scope": "ICSC 0657 · 正庚烷",
+    "form": "Carl Roth 8654-MT-EN · 正庚烷 ≥99% · 2024-09-18",
+    "sds": "https://www.carlroth.com/medias/SDB-8654-MT-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMTM2Mzl8YXBwbGljYXRpb24vcGRmfGFEZzNMMmc0TXk4NU1UYzRPVEk0TnpReU5ETXdMMU5FUWw4NE5qVTBYMDFVWDBWT0xuQmtaZ3wzZjExOGRkZWZjNzBlYmZiM2JhNjI3MjE3Y2Y4ZjQ0NDU5MzQzZTEwYTFjOGNiMjE5MTQyODMwZDMyODE5ZjMw",
+    "signal": "危险",
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08",
+      "GHS09"
+    ],
+    "classificationStatus": "classified"
+  },
+  "7722-64-7": {
+    "name": "高锰酸钾",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0672.htm",
+    "fields": [
+      [
+        "分解温度",
+        "240 ℃"
+      ],
+      [
+        "密度",
+        "2.7 g/cm³"
+      ],
+      [
+        "水溶解度",
+        "20 ℃: 6.4 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 0672 · 高锰酸钾",
+    "form": "Carl Roth 1HH5-GB-EN · 高锰酸钾 ≥98% · 2025-08-04",
+    "sds": "https://www.carlroth.com/medias/SDB-1HH5-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMDA5MzF8YXBwbGljYXRpb24vcGRmfGFEaGpMMmhoT1M4NU1qTXpOREEwT1RVeU5qQTJMMU5FUWw4eFNFZzFYMGRDWDBWT0xuQmtaZ3w2ZDY1NzAzNzQxZDU4NTA1NjY4NjAzZmU0OWUwNTcxZThkODYzZWY2YzVlNTZkZTU4YmQwNWMzMDBjZmRlOTQ3",
+    "signal": "危险",
+    "ghs": [
+      "GHS03",
+      "GHS05",
+      "GHS07",
+      "GHS08",
+      "GHS09"
+    ],
+    "classificationStatus": "classified"
+  },
+  "7758-98-7": {
+    "name": "硫酸铜",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0751.htm",
+    "fields": [
+      [
+        "分解温度",
+        "650 ℃"
+      ],
+      [
+        "密度",
+        "3.6 g/cm³"
+      ]
+    ],
+    "scope": "ICSC 0751 · 无水硫酸铜",
+    "form": "ICSC 0751 · 无水硫酸铜",
+    "sds": "",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_reviewed"
+  },
+  "50-99-7": {
+    "name": "葡萄糖",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0865.htm",
+    "fields": [
+      [
+        "熔点",
+        "146 ℃"
+      ],
+      [
+        "相对密度（水=1）",
+        "1.56"
+      ]
+    ],
+    "scope": "ICSC 0865 · 葡萄糖",
+    "form": "ICSC 0865 · 葡萄糖",
+    "sds": "",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_reviewed"
+  },
+  "7757-82-6": {
+    "name": "硫酸钠",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics0952.htm",
+    "fields": [
+      [
+        "熔点",
+        "884 ℃"
+      ],
+      [
+        "相对密度（水=1）",
+        "2.7"
+      ]
+    ],
+    "scope": "ICSC 0952 · 硫酸钠",
+    "form": "ICSC 0952 · 硫酸钠",
+    "sds": "",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_reviewed"
+  },
+  "7664-38-2": {
+    "name": "磷酸",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1008.htm",
+    "fields": [
+      [
+        "熔点",
+        "42 ℃"
+      ],
+      [
+        "分解温度",
+        "213 ℃"
+      ],
+      [
+        "密度",
+        "1.9 g/cm³"
+      ]
+    ],
+    "scope": "ICSC 1008 · 磷酸",
+    "form": "Carl Roth 2608-AU-EN · 磷酸 85% · 2024-09-21",
+    "sds": "https://www.carlroth.com/medias/SDB-2608-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMDgwNzN8YXBwbGljYXRpb24vcGRmfGFHWmpMMmd5Tnk4NU1UZ3pOVEV5TXpNd01qY3dMMU5FUWw4eU5qQTRYMEZWWDBWT0xuQmtaZ3w0ZmRhMmRmZmJmYWI3NzRiNGRmMWJjNjg2NTdhZmJjZjc3ZjcwMjg5M2I4MmJlYWUxYmM0NWQwNjBjMTZmZDVj",
+    "signal": "危险",
+    "ghs": [
+      "GHS05",
+      "GHS07"
+    ],
+    "classificationStatus": "classified"
+  },
+  "144-55-8": {
+    "name": "碳酸氢钠",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1044.htm",
+    "fields": [
+      [
+        "密度",
+        "2.1 g/cm³"
+      ],
+      [
+        "水溶解度",
+        "20 ℃: 9.3 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 1044 · 碳酸氢钠",
+    "form": "Carl Roth 27KH-GB-EN · 碳酸氢钠 ≥99% · 2024-09-18",
+    "sds": "https://www.carlroth.com/medias/SDB-27KH-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDAzOTN8YXBwbGljYXRpb24vcGRmfGFEQmlMMmc1WWk4NU1UZzFPVE16TURrNU1ETTRMMU5FUWw4eU4wdElYMGRDWDBWT0xuQmtaZ3w2YzAxZGViYTgwYmZlYTA4YjRkOTgyMGE2MzNiM2VhNGZjZWY4OTI5M2IzMzUyMWNhNzA3Y2YyZTg5YWFiNzA4",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_classified"
+  },
+  "12125-02-9": {
+    "name": "氯化铵",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1051.htm",
+    "fields": [
+      [
+        "分解温度",
+        "338 ℃"
+      ],
+      [
+        "密度",
+        "1.5 g/cm³"
+      ],
+      [
+        "水溶解度",
+        "25 ℃: 28.3 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 1051 · 氯化铵",
+    "form": "Carl Roth 5470-AU-EN · 氯化铵 ≥99% · 2024-09-19",
+    "sds": "https://www.carlroth.com/medias/SDB-5470-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDEwNjh8YXBwbGljYXRpb24vcGRmfGFEUTBMMmcxWXk4NU1UZ3hNekF3TVRrMU16VTRMMU5FUWw4MU5EY3dYMEZWWDBWT0xuQmtaZ3xiNThmYWM2NDdiMmQ5N2VlMzRhM2JiYWM4YjIzZTkyOWQ4NjBiMmYyYjU2YjhiOTE3YjNiYTgxOWJhY2U1ODhj",
+    "signal": "警告",
+    "ghs": [
+      "GHS07"
+    ],
+    "classificationStatus": "classified"
+  },
+  "7761-88-8": {
+    "name": "硝酸银",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1116.htm",
+    "fields": [
+      [
+        "熔点",
+        "212 ℃"
+      ],
+      [
+        "分解温度",
+        "444 ℃"
+      ],
+      [
+        "密度",
+        "4.35 g/ml（20°C）"
+      ]
+    ],
+    "scope": "ICSC 1116 · 硝酸银",
+    "form": "Sigma-Aldrich 209139 · 硝酸银 · US · 2026-07-09",
+    "sds": "https://www.sigmaaldrich.com/US/en/sds/sigald/209139",
+    "signal": "危险",
+    "ghs": [
+      "GHS03",
+      "GHS05",
+      "GHS08",
+      "GHS09"
+    ],
+    "classificationStatus": "classified"
+  },
+  "497-19-8": {
+    "name": "碳酸钠",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1135.htm",
+    "fields": [
+      [
+        "熔点",
+        "851 ℃"
+      ],
+      [
+        "密度",
+        "2.5 g/cm³"
+      ],
+      [
+        "水溶解度",
+        "20 ℃: 30 g/100 mL"
+      ]
+    ],
+    "scope": "ICSC 1135 · 无水碳酸钠",
+    "form": "Carl Roth A135-AU-EN · 无水碳酸钠 ≥99.5% · 2024-09-18",
+    "sds": "https://www.carlroth.com/medias/SDB-A135-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDAyMjF8YXBwbGljYXRpb24vcGRmfGFETmpMMmczTVM4NU1UYzNORE00TWpJME5ERTBMMU5FUWw5Qk1UTTFYMEZWWDBWT0xuQmtaZ3w5YjIwZDkzY2M1MGUxOTlkY2M4M2MyM2U0NzI5NWVmNWFjNzgzNTdjODFhODQyMmM2MGE2M2Y0NGEyYmNlNmQy",
+    "signal": "警告",
+    "ghs": [
+      "GHS07"
+    ],
+    "classificationStatus": "classified"
+  },
+  "10043-52-4": {
+    "name": "氯化钙",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1184.htm",
+    "fields": [
+      [
+        "熔点",
+        "772 ℃"
+      ],
+      [
+        "沸点",
+        "1670 ℃（未列压力）"
+      ],
+      [
+        "水溶解度",
+        "20 ℃: 74.5 g/100 mL"
+      ],
+      [
+        "密度",
+        "2.2 g/cm³（25°C）"
+      ]
+    ],
+    "scope": "ICSC 1184 · 无水氯化钙",
+    "form": "ICSC 1184 · 无水氯化钙",
+    "sds": "",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_reviewed"
+  },
+  "471-34-1": {
+    "name": "碳酸钙",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1193.htm",
+    "fields": [
+      [
+        "分解温度",
+        "825 ℃"
+      ],
+      [
+        "密度",
+        "2.8 g/cm³"
+      ]
+    ],
+    "scope": "ICSC 1193 · 碳酸钙",
+    "form": "Carl Roth P012-GB-EN · 碳酸钙 ≥99% · 2025-08-04",
+    "sds": "https://www.carlroth.com/medias/SDB-P012-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzg2OTN8YXBwbGljYXRpb24vcGRmfGFHVm1MMmhpTmk4NU1qTXpNRGsyTURRNE5qY3dMMU5FUWw5UU1ERXlYMGRDWDBWT0xuQmtaZ3w4MmMxMzBkYjNlYmFmZjdjZmFjYmQ5NjBjMDM5YzZmMDc1MmQ5MDE1ZDcxMGI3M2U4ZGE0YjE3ZDdjY2FkYjEz",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_classified"
+  },
+  "7758-99-8": {
+    "name": "五水硫酸铜",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1416.htm",
+    "fields": [
+      [
+        "分解温度",
+        "110 ℃"
+      ],
+      [
+        "密度",
+        "2.3 g/cm³"
+      ]
+    ],
+    "scope": "ICSC 1416 · 五水合物",
+    "form": "Carl Roth P024-CH-EN · 五水硫酸铜 ≥99.5% · 2025-08-04",
+    "sds": "https://www.carlroth.com/medias/SDB-P024-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMDAyODh8YXBwbGljYXRpb24vcGRmfGFHSTNMMmhqWWk4NU1qTXpNRGsyTmpjeE1qWXlMMU5FUWw5UU1ESTBYME5JWDBWT0xuQmtaZ3xkNDM1ZjcwY2U1NzViYzJjY2NiOWRlNjU0MTJhMDQxZjM2ZDc0ZjhmZDIzMDQ5ZTU1NjE4MTMzZDhmYTk4MTdk",
+    "signal": "危险",
+    "ghs": [
+      "GHS05",
+      "GHS07",
+      "GHS09"
+    ],
+    "classificationStatus": "classified"
+  },
+  "7447-40-7": {
+    "name": "氯化钾",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1450.htm",
+    "fields": [
+      [
+        "熔点",
+        "770-773 ℃"
+      ],
+      [
+        "密度",
+        "1.98 g/cm³"
+      ]
+    ],
+    "scope": "ICSC 1450 · 氯化钾",
+    "form": "ICSC 1450 · 氯化钾",
+    "sds": "",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_reviewed"
+  },
+  "7778-77-0": {
+    "name": "磷酸二氢钾",
+    "source": "https://www.inchem.org/documents/icsc/icsc/eics1608.htm",
+    "fields": [
+      [
+        "熔点",
+        "253 ℃"
+      ],
+      [
+        "密度",
+        "2.34 g/cm³"
+      ]
+    ],
+    "scope": "ICSC 1608 · 磷酸二氢钾",
+    "form": "Carl Roth P018-AU-EN · 磷酸二氢钾 ≥98% · 2024-09-17",
+    "sds": "https://www.carlroth.com/medias/SDB-P018-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzgzODR8YXBwbGljYXRpb24vcGRmfGFHTmlMMmcxWWk4NU1UYzJORGMxTVRBM016VTRMMU5FUWw5UU1ERTRYMEZWWDBWT0xuQmtaZ3w4ZWVhMGMwZjU5M2MxMDI2OWE5ZWNjNmNiZWI1NWQzNGZmOWQ1NTM2ZmMwZWU1ZDcwYTdmNzNjY2RiN2U0YTY2",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_classified"
+  },
+  "7647-14-5": {
+    "name": "氯化钠",
+    "source": "https://www.carlroth.com/medias/SDB-NH60-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzY2MTN8YXBwbGljYXRpb24vcGRmfHNlY3VyaXR5RGF0YXNoZWV0cy9oYjgvaGM5Lzg5NzI2MDc2ODQ2MzgucGRmfDJjM2U3YTc0YWE1ZmEwMDBkMmQ2ZjA2NzEyYWNkODE4NmU4NmNkNjFmMmYzOWE2ODBmOGMzM2EzMmRmOWZiZDI",
+    "fields": [
+      [
+        "熔点",
+        "801 ℃（1 atm）"
+      ]
+    ],
+    "scope": "产品 SDS `9 · 氯化钠",
+    "form": "Carl Roth NH60-GB-EN · 氯化钠 · 2020-01-17",
+    "sds": "https://www.carlroth.com/medias/SDB-NH60-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzY2MTN8YXBwbGljYXRpb24vcGRmfHNlY3VyaXR5RGF0YXNoZWV0cy9oYjgvaGM5Lzg5NzI2MDc2ODQ2MzgucGRmfDJjM2U3YTc0YWE1ZmEwMDBkMmQ2ZjA2NzEyYWNkODE4NmU4NmNkNjFmMmYzOWE2ODBmOGMzM2EzMmRmOWZiZDI",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_classified"
+  },
+  "7681-11-0": {
+    "name": "碘化钾",
+    "source": "https://www.carlroth.com/medias/SDB-6750-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzU3NTB8YXBwbGljYXRpb24vcGRmfGFEazBMMmd5WXk4NU1UZ3dOems1TmpZME1UVTRMMU5FUWw4Mk56VXdYMEZWWDBWT0xuQmtaZ3xhNGM4ZTUxNmViMDNmNjVkMGMwNTRkOWMyMWFiNGMzNTdhMTdkNGFlYWMzM2NjZTc2OGI2YWQxYmMzNGQwOTJm",
+    "fields": [
+      [
+        "熔点",
+        "681 ℃（未列压力）"
+      ]
+    ],
+    "scope": "产品 SDS `9 · 碘化钾",
+    "form": "Carl Roth 6750-AU-EN · 碘化钾 ≥99.5% · 2024-09-19",
+    "sds": "https://www.carlroth.com/medias/SDB-6750-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzU3NTB8YXBwbGljYXRpb24vcGRmfGFEazBMMmd5WXk4NU1UZ3dOems1TmpZME1UVTRMMU5FUWw4Mk56VXdYMEZWWDBWT0xuQmtaZ3xhNGM4ZTUxNmViMDNmNjVkMGMwNTRkOWMyMWFiNGMzNTdhMTdkNGFlYWMzM2NjZTc2OGI2YWQxYmMzNGQwOTJm",
+    "signal": "危险",
+    "ghs": [
+      "GHS08"
+    ],
+    "classificationStatus": "classified"
+  },
+  "10102-17-7": {
+    "name": "五水硫代硫酸钠",
+    "source": "https://www.carlroth.com/medias/SDB-8649-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDQ0NTl8YXBwbGljYXRpb24vcGRmfGFEQXlMMmc1Tnk4NU1qRXdNRFUwTURRNU9ESXlMMU5FUWw4NE5qUTVYME5JWDBWT0xuQmtaZ3w1ZWRmOTkwNzViMmQ0ZWUzZmIwNTI3YjNjMWZkMTc0ZmVkYWEwMzViMDZjYjc5OTNmZTE2Yjg1YjNkYjY5ODI3",
+    "fields": [
+      [
+        "熔点",
+        "48 ℃（按原表，水合物）"
+      ]
+    ],
+    "scope": "产品 SDS `9 · 五水硫代硫酸钠",
+    "form": "Carl Roth 8649-CH-EN · 五水硫代硫酸钠 ≥98.5% · 2025-03-31",
+    "sds": "https://www.carlroth.com/medias/SDB-8649-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDQ0NTl8YXBwbGljYXRpb24vcGRmfGFEQXlMMmc1Tnk4NU1qRXdNRFUwTURRNU9ESXlMMU5FUWw4NE5qUTVYME5JWDBWT0xuQmtaZ3w1ZWRmOTkwNzViMmQ0ZWUzZmIwNTI3YjNjMWZkMTc0ZmVkYWEwMzViMDZjYjc5OTNmZTE2Yjg1YjNkYjY5ODI3",
+    "signal": "",
+    "ghs": [],
+    "classificationStatus": "not_classified"
   }
 }
