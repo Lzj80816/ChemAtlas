@@ -54,12 +54,13 @@ function measure(root,model,queue){
 function details(r){
  const c=D.cards[r.cas],m=X.models[r.id],d=D.molecules[r.id];
  const host=$('.evidence');if(!host)return;
- host.insertAdjacentHTML('afterbegin',group(btn('aiCard','复制给 AI','primary'),Experiments[r.id]?link('spectra/'+r.id,'实测谱图'):'',m?link('teaching/'+r.id,'谱图教学'):'',link('prep','实验备料单'),c?.sds?btn('labelPrint','标签预览'):'',`<a class="link" target="_blank" rel="noopener" href="https://github.com/Lzj80816/ChemAtlas/issues/new?title=${encodeURIComponent('数据核对 '+r.id+' '+D.version)}&body=${encodeURIComponent('CAS '+r.cas+'\n字段、建议数值与来源链接：')}">补充来源</a>`));
+ host.insertAdjacentHTML('afterbegin',group(btn('aiCard','复制给 AI','primary'),Experiments[r.id]?link('spectra/'+r.id,'实测谱图'):'',m?link('teaching/'+r.id,'谱图教学'):'',c?.sds?btn('labelPrint','标签预览'):'',`<a class="link" target="_blank" rel="noopener" href="https://github.com/Lzj80816/ChemAtlas/issues/new?title=${encodeURIComponent('数据核对 '+r.id+' '+D.version)}&body=${encodeURIComponent('CAS '+r.cas+'\n字段、建议数值与来源链接：')}">补充来源</a>`));
  if(c?.solubilityNote)host.insertAdjacentHTML('beforeend','<p>'+esc(c.solubilityNote)+' <a class="link" rel="noopener" target="_blank" href="'+esc(c.secondarySource)+'">NIOSH 来源</a></p>');
- const marks=c?.ghs?.map(k=>'<img alt="'+k+' '+esc(ghs[k]||'')+'" width="38" height="38" src="'+X.ghs[k]+'">').join('')||'';
+ const marks=(c?.referenceGhs||c?.ghs)?.map(k=>'<img alt="'+k+' '+esc(ghs[k]||'')+'" width="38" height="38" src="'+X.ghs[k]+'">').join('')||'';
+ if(c?.referenceGhs)host.querySelector('details.auto').insertAdjacentHTML('beforebegin',`<div class="risk"><div class="vMarks">${marks}</div><strong>${esc(c.referenceSignal)} · ${c.referenceGhs.join(' ')}</strong> · <a href="${esc(c.source)}" target="_blank" rel="noopener" class="link">${esc(c.scope)} ↗</a><p>ICSC 物质级参考，尚未核对具体产品 SDS。请勿用作试剂标签。</p></div>`);
  if(c?.sds){
   $('.risk',host).insertAdjacentHTML('afterbegin','<div class="vMarks">'+marks+'</div>');
-  $('.risk',host).insertAdjacentHTML('beforeend','<p>所列产品与下方物性原表可能对应不同浓度或形态，使用前请核对。'+(c.incompatible?'该产品 SDS `10.5 列出的不相容材料包括 '+esc(c.incompatible)+'。':'相容性未摘录，请查 SDS 第 7、10 节。')+'</p>');
+  $('.risk',host).insertAdjacentHTML('beforeend','<p>所列产品与下方物性原表可能对应不同浓度或形态，使用前请核对。'+(c.incompatible?'该产品 SDS 第 10.5 节列出的不相容材料包括 '+esc(c.incompatible)+'。':'相容性未摘录，请查 SDS 第 7、10 节。')+'</p>');
  }
  $('#aiCard').onclick=()=>preview('复制给 AI · 不会自动上传',[
   '# '+r.zh+' / '+r.en,r.formula+' · CAS '+r.cas,'SMILES '+(r.smiles||'未收录'),'InChIKey '+(d?.key||'未收录'),
@@ -68,8 +69,8 @@ function details(r){
   c?.sds?[c.form,c.classificationStatus,c.signal,...c.ghs,c.sds].join(' '):'产品 SDS 未核验',
   '未列条件与缺失数据请保留未知，禁止将示意构象当成实测或推测来源。','ChemAtlas '+D.version+' '+site+'#m/'+r.id].join('\n'));
  if($('#labelPrint'))$('#labelPrint').onclick=()=>{
-  const qr=X.qr[r.id];if(!qr)return notify('该产品缺少二维码');
-  printView('辅助标签',`<section class="vLabel"><img style="float:right;width:130px" src="data:image/png;base64,${qr}" alt="物质详情二维码"><h1>${esc(c.form)}</h1><p>关联物质 · ${esc(r.zh)}　${formula(r.formula)}</p><div class="vMarks">${marks}</div><h2>${esc(c.signal||'该版无需 GHS 图标')}　${c.ghs.join(' · ')}</h2><p>${c.ghs.map(k=>esc(ghs[k]||k)).join(' / ')}</p><p>日期 ______　责任人 ______</p><small>辅助识别 · 不替代原厂标签。扫码核对产品规格与 SDS 第 2、7、10 节。</small></section>`);
+  const qr=AtlasShare.qr(site+'#m/'+r.id).createDataURL(4,16);
+  printView('辅助标签',`<section class="vLabel"><img style="float:right;width:130px" src="${qr}" alt="物质详情二维码"><h1>${esc(c.form)}</h1><p>关联物质 · ${esc(r.zh)}　${formula(r.formula)}</p><div class="vMarks">${marks}</div><h2>${esc(c.signal||'该版无需 GHS 图标')}　${c.ghs.join(' · ')}</h2><p>${c.ghs.map(k=>esc(ghs[k]||k)).join(' / ')}</p><p>日期 ______　责任人 ______</p><small>辅助识别 · 不替代原厂标签。扫码核对产品规格与 SDS 第 2、7、10 节。</small></section>`);
  };
 }
 const ghs={GHS01:'爆炸',GHS02:'火焰',GHS03:'氧化',GHS04:'气瓶',GHS05:'腐蚀',GHS06:'急性毒性',GHS07:'感叹号',GHS08:'健康危害',GHS09:'环境'};
@@ -78,7 +79,7 @@ function printView(title,html){
  $('#printNow').onclick=()=>window.print();
  $('#saveDoc').onclick=()=>file('ChemAtlas-report.html','<!doctype html><html lang="zh"><meta charset="utf-8"><title>'+esc(title)+'</title><style>body{font:16px/1.6 sans-serif;margin:5%}table{border-collapse:collapse}td,th{border:1px solid #cad5df;padding:5px;overflow-wrap:anywhere}svg{max-width:100%;max-height:220px}img{max-width:130px}.break{break-before:page}section{break-inside:avoid}</style><body>'+$('.vPrint').innerHTML+'</body></html>','text/html');
 }
-function prep(){
+function prep(selected){
  const row=(id,t,v,unit='')=>`<label>${t} ${unit}<input id="${id}" type="number" step="any" min="0" value="${v}"></label>`;
  page('实验备料单','按配平方程计算理论需求，或按已有库存判断限量试剂。',`<section class="panel"><label>反应式<input id="eq" value="NaHCO3 + CH3COOH = CH3COONa + CO2 + H2O" maxlength="350"></label>${group(btn('balanceV','配平并生成表格','primary'),link('tools/balance','配平工具'))}<div id="recipe"></div></section>`);
  const box=$('#recipe');
@@ -90,7 +91,7 @@ function prep(){
  const eq=[left,right].map(xs=>xs.map(o=>(o.coefficient===1?'':o.coefficient)+o.formula).join(' + ')).join(' → ');
  const options=all.map(o=>COMPOUNDS.filter(r=>r.signature===signature(o.counts)));
  box.innerHTML=`<h2>${esc(eq)}</h2><div class="vFields"><label>模式<select id="calcMode"><option value="target">目标倒推</option><option value="stock">现有库存</option></select></label><label>目标产物<select id="product">${right.map((x,i)=>`<option value="${i+left.length}">${esc(x.formula)}</option>`).join('')}</select></label>${row('target','目标量',1)}<label>目标单位<select id="targetUnit"><option>mol</option><option>g</option></select></label>${row('yieldV','预计产率',80,'%')}</div><p>选择结构以关联资料。质量模式按纯度校正，浓度模式直接使用有效浓度。密度须与所选产品、温度一致。</p>
- ${left.map((o,i)=>`<fieldset><legend>${esc(o.formula)}</legend><div class="vFields"><label>结构 / 来源<select id="mat${i}"><option value="">仅按式量</option>${options[i].map(r=>`<option value="${r.id}" ${options[i].length===1?'selected':''}>${esc(r.zh)}</option>`).join('')}</select></label><label>形式<select id="type${i}"><option value="g">质量 g</option><option value="ml">溶液 mL</option></select></label>${row('pur'+i,'纯度或质量分数',100,'%')}${row('rho'+i,'密度','','g/mL')}${row('conc'+i,'有效浓度','','mol/L')}${row('stock'+i,'库存',1)}</div><small id="spec${i}"></small></fieldset>`).join('')}
+ ${left.map((o,i)=>`<fieldset><legend>${esc(o.formula)}</legend><div class="vFields"><label>结构 / 来源<select id="mat${i}"><option value="">仅按式量</option>${options[i].map(r=>`<option value="${r.id}" ${(r.id===selected||options[i].length===1)?'selected':''}>${esc(r.zh)}</option>`).join('')}</select></label><label>形式<select id="type${i}"><option value="g">质量 g</option><option value="ml">溶液 mL</option></select></label>${row('pur'+i,'纯度或质量分数',100,'%')}${row('rho'+i,'密度','','g/mL')}${row('conc'+i,'有效浓度','','mol/L')}${row('stock'+i,'库存',1)}</div><small id="spec${i}"></small></fieldset>`).join('')}
  <div id="prepared" aria-live="polite"></div>`;
  function run(){
   const stock=$('#calcMode').value==='stock',result=$('#prepared');
@@ -124,7 +125,7 @@ function prep(){
  }
  box.oninput=run;run();
  }catch(e){box.textContent=e.message}
- };$('#balanceV').click();
+ };if(!collection.has(selected))$('#balanceV').click();
 }
 
 function drawing(){
@@ -211,10 +212,17 @@ function paper(pool){
  $('#pSelect').onclick=()=>{fields.forEach(e=>{if(!e.parentElement.hidden)e.checked=true});count()};
  $('#pReset').onclick=()=>{fields.forEach(e=>e.checked=false);count()};
  $('#pStart').onclick=()=>{const qs=selected();if(!qs.length||qs.length>5)return notify('连答请选择 1–5 题');location.hash='quiz/v1/'+qs.map(q=>q.id+'l').join('.')+'~'+Date.now().toString(36)};
- $('#pPrint').onclick=()=>{
-  const qs=selected();if(!qs.length)return notify('请先选题');
+ const printSelected=qs=>{
+  if(!qs.length)return notify('请先选题');
   printView('课堂练习','<h1>结构与性质　姓名 ________</h1>'+qs.map((q,i)=>`<section><h3>${i+1}. ${q.prompt}</h3><div style="display:flex">${q.pair.map((r,j)=>'<div style="width:48%">'+(j?'B':'A')+drawingSVG(STRUCTURES[r.id][0],'结构')+'</div>').join('')}</div></section>`).join('')+'<h2 class="break">答案与解析</h2>'+qs.map((q,i)=>`<p>${i+1}. ${q.binary?(q.answer==='yes'?'是':'否'):(q.pair[0].id===q.answer?'A':'B')}　${q.why}</p>`).join(''));
- };count();
+ };
+ $('#pPrint').onclick=()=>printSelected(selected());
+ window.onbeforeprint=()=>{
+  if(!$('#pPrint')||$('#modal').open)return;
+  const qs=selected();printSelected(qs.length?qs:fields.filter(e=>!e.parentElement.hidden).map(e=>pool[e.dataset.idx]));
+  if($('#modal').open)$('#modal').dataset.autoPrint='yes';
+ };
+ count();
 }
 
 const examples={
@@ -341,6 +349,7 @@ function stereo(){
 function offline(){
  page('离线管理','先联网打开一次，浏览器支持时可从菜单安装到桌面。下载的内容仅保存在本机。',`<section class="panel" id="offPanel"><h2>基础资源</h2><p id="offStatus">正在检查…</p><h2>识图与文献</h2><p>按需下载约 8 MB。外部数据库、远程复核仍需联网。</p>${group(btn('moreOff','下载扩展数据','primary'),btn('clearOff','清除扩展数据'))}<progress value="0" max="1"></progress><p id="offMsg" aria-live="polite"></p></section>`);
  const available=location.protocol!=='file:'&&'serviceWorker'in navigator&&'caches'in window;
+ if($('#zip22')){const a=$('#zip22').cloneNode(true);a.removeAttribute('id');a.className='link';$('#offPanel').prepend(a)}
  const status=$('#offStatus'),msg=$('#offMsg'),a=$('#moreOff'),b=$('#clearOff'),bar=$('#offPanel progress');
  if(!available){status.textContent=location.protocol==='file:'?'本地文件模式。离线单文件包包含本地资料。':'当前环境不支持离线缓存。';a.disabled=b.disabled=true;return}
  const name='atlas-extra-'+D.version;
@@ -363,7 +372,7 @@ function offline(){
  };
 }
 function route(key,arg){
- const f=({prep,drawing,draw:drawing,hub:()=>hub(),en:()=>arg&&collection.has(arg)?englishCard(collection.get(arg)):hub(true),spectra:()=>Spectra.open(arg,{page,file,csv}),teaching:()=>spectra(arg),offline,stereo});
+ const f=({prep:()=>prep(arg),drawing,draw:drawing,hub:()=>hub(),en:()=>arg&&collection.has(arg)?englishCard(collection.get(arg)):hub(true),spectra:()=>Spectra.open(arg,{page,file,csv}),teaching:()=>spectra(arg),offline,stereo});
  if(!Object.hasOwn(f,key))return false;
  f[key]();return true;
 }

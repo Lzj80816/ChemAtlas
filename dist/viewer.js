@@ -105,7 +105,7 @@ function viewer(row){
         ctx.fillStyle='white';ctx.font='19px sans-serif';
         ctx.fillText(row.zh+' · '+$('.v2measure output',root).textContent+' · ChemAtlas '+AtlasData.version,12,picture.height+33,copy.width-24);
         copy.toBlob(blob=>saveBlob(blob,row.id+'-3D.png'));
-      }else saveBlob(new Blob([drawingSVG(active(),row.zh,true)],{type:'image/svg+xml;charset=utf-8'}),row.id+'-structure.svg');
+      }else saveBlob(new Blob([AtlasShare.stamp(drawingSVG(active(),row.zh,true))],{type:'image/svg+xml;charset=utf-8'}),row.id+'-structure.svg');
     }
   };
   let pointer=null,start;

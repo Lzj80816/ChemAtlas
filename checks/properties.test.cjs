@@ -8,7 +8,7 @@ const manual=Object.keys(cards),cross=Object.keys(checks);
 const coverage=new Set([...manual,...cross]);
 assert.equal(coverage.size,203);
 assert.equal(manual.length,167);
-assert.equal(manual.filter(k=>cards[k].sds&&cards[k].ghs.length).length,38);
+assert.equal(manual.filter(k=>cards[k].sds&&cards[k].ghs.length).length,87);
 for(const cas of manual){
  const c=cards[cas];
  assert.equal(c.name,byCAS.get(cas).zh);
@@ -20,7 +20,12 @@ assert(!cards['58-08-2'].fields.some(([k])=>k==='沸点'));
 assert.equal(cards['7732-18-5'].classificationStatus,'not_classified');
 assert.equal(cards['67-68-5'].classificationStatus,'classified');
 assert.equal(cards['67-68-5'].ghs.length,0);
-assert.equal(manual.filter(k=>cards[k].sds).length,46);
+assert.equal(manual.filter(k=>cards[k].sds).length,103);
+assert.equal(manual.filter(k=>cards[k].referenceGhs).length,27);
+for(const c of Object.values(cards).filter(x=>x.referenceGhs)){
+ assert(!c.sds&&!c.ghs.length&&c.classificationStatus==='not_reviewed');
+ assert(c.source.startsWith('https://www.inchem.org/')&&c.referenceGhs.every(x=>/^GHS0[2-9]$/.test(x)));
+}
 assert.match(cards['7664-93-9'].form,/95–98/);
 assert(!cards['7664-93-9'].fields.some(([k])=>k==='沸点'));
 let fields=0;

@@ -557,6 +557,7 @@ globalThis.FlowEditor=function(demo=''){
   }
   $('#fs-example').onchange=e=>{if(e.target.value)open(sample(e.target.value));e.target.value='';};
   $('#fs-undo').onclick=()=>history(true);$('#fs-redo').onclick=()=>history(false);
+  AtlasShare.slots(()=>g,open,validate);
   $('#fs-save').onclick=()=>{try{localStorage.setItem(slot,JSON.stringify(g));notify('已存到当前浏览器，可用“读取存档”恢复');}catch{fail('无法保存，请导出流程文件。');}};
   $('#fs-load').onclick=()=>{try{const s=localStorage.getItem(slot);if(s)open(JSON.parse(s));else fail('这个浏览器还没有存档。');}catch{fail('存档读取失败');}};
   function download(filename,content,type){

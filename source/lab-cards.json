@@ -1103,11 +1103,14 @@
       ]
     ],
     "scope": "ICSC 0751 · 无水硫酸铜",
-    "form": "ICSC 0751 · 无水硫酸铜",
-    "sds": "",
-    "signal": "",
-    "ghs": [],
-    "classificationStatus": "not_reviewed"
+    "form": "Carl Roth CP86 · GB · Copper(II) sulphate ≥99 %, Ph.Eur., anhydrous · 2025-08-04",
+    "sds": "https://www.carlroth.com/medias/SDB-CP86-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODAxOTZ8YXBwbGljYXRpb24vcGRmfGFEVXlMMmhrTVM4NU1qTXpNRGt5T1RZNE5EYzRMMU5FUWw5RFVEZzJYMGRDWDBWT0xuQmtaZ3xjMDEyOGIyZTA0ZWM0NzFjODRiOTZkOWE5OTA1ZWViNDc5MWNjODNjNWNhYjY5ZjUzM2QwOGEyZjc0OWJlY2Jk",
+    "signal": "警告",
+    "ghs": [
+      "GHS07",
+      "GHS09"
+    ],
+    "classificationStatus": "classified"
   },
   "50-99-7": {
     "name": "葡萄糖",
@@ -1299,11 +1302,13 @@
       ]
     ],
     "scope": "ICSC 1184 · 无水氯化钙",
-    "form": "ICSC 1184 · 无水氯化钙",
-    "sds": "",
-    "signal": "",
-    "ghs": [],
-    "classificationStatus": "not_reviewed"
+    "form": "Carl Roth 1L72 · GB · Calcium chloride ROTI®METIC 99,999 % (5N) · 2024-09-19",
+    "sds": "https://www.carlroth.com/medias/SDB-1L72-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDkyMDN8YXBwbGljYXRpb24vcGRmfGFHSTRMMmczT0M4NU1UY3dOREF3TXpRMk1UUXlMMU5FUWw4eFREY3lYMGRDWDBWT0xuQmtaZ3xiOThmNjEwZDUyNDA5NGE4MGM0ZDY3MGE5MzVkZDI1ZWUyODViZGU5Njc4MDAyNTlhNTMwN2M0MGIyMzMxNmVi",
+    "signal": "警告",
+    "ghs": [
+      "GHS07"
+    ],
+    "classificationStatus": "classified"
   },
   "471-34-1": {
     "name": "碳酸钙",
@@ -1363,11 +1368,11 @@
       ]
     ],
     "scope": "ICSC 1450 · 氯化钾",
-    "form": "ICSC 1450 · 氯化钾",
-    "sds": "",
+    "form": "Carl Roth P017 · AU · Potassium chloride · 2024-09-18",
+    "sds": "https://www.carlroth.com/medias/SDB-P017-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMTc4NTd8YXBwbGljYXRpb24vcGRmfGFETmlMMmcxTVM4NU1UYzJORGMxTkRNMU1ETTRMMU5FUWw5UU1ERTNYMEZWWDBWT0xuQmtaZ3w4M2E4NWMzOWU3YTU5MTNhOWUzYzYxYTQ3ODRkNDFlZTAzYWNlZDNlODgxYzkzMGUzNTVjYWQwOGY3YTBjYWFi",
     "signal": "",
     "ghs": [],
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_classified"
   },
   "7778-77-0": {
     "name": "磷酸二氢钾",
@@ -1442,7 +1447,7 @@
   "287-92-3": {
     "name": "环戊烷",
     "scope": "ICSC 0353 · 环戊烷",
-    "form": "ICSC 0353 · 环戊烷",
+    "form": "Carl Roth 2191 · GB · Cyclopentane ≥95 % for synthesis · 2024-09-18",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0353.htm",
     "fields": [
       [
@@ -1454,10 +1459,14 @@
         "49 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-2191-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODM2ODF8YXBwbGljYXRpb24vcGRmfGFHSmpMMmd4TkM4NU1UZ3pORGMzTWpBeU9UYzBMMU5FUWw4eU1Ua3hYMGRDWDBWT0xuQmtaZ3w1NmYxYmFmMDc1ZjEyMWFiZGMwMGEzOWRiNTk5MmVhOGQ5Yzc3OGNjOThjODE1OWE4NDE0MzliZDUwYmExN2E3",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "74-85-1": {
     "name": "乙烯",
@@ -1477,7 +1486,13 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS04",
+      "GHS07"
+    ],
+    "referenceSignal": "危险"
   },
   "115-07-1": {
     "name": "丙烯",
@@ -1517,7 +1532,12 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS04"
+    ],
+    "referenceSignal": "危险"
   },
   "624-64-6": {
     "name": "反-2-丁烯",
@@ -1537,7 +1557,12 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS04"
+    ],
+    "referenceSignal": "危险"
   },
   "115-11-7": {
     "name": "异丁烯",
@@ -1577,7 +1602,13 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS04",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "78-79-5": {
     "name": "异戊二烯",
@@ -1597,7 +1628,13 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "74-99-7": {
     "name": "丙炔",
@@ -1657,7 +1694,12 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS04"
+    ],
+    "referenceSignal": "危险"
   },
   "74-98-6": {
     "name": "丙烷",
@@ -1722,7 +1764,7 @@
   "78-78-4": {
     "name": "异戊烷",
     "scope": "ICSC 1153 · 异戊烷",
-    "form": "ICSC 1153 · 异戊烷",
+    "form": "Carl Roth 3927 · GB · 2-Methylbutane ≥99 %, for synthesis · 2024-09-18",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1153.htm",
     "fields": [
       [
@@ -1734,15 +1776,20 @@
         "28 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-3927-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTkyODB8YXBwbGljYXRpb24vcGRmfGFHUTNMMmcwWkM4NU1UZ3lNalk1TVRFeU16VXdMMU5FUWw4ek9USTNYMGRDWDBWT0xuQmtaZ3w2NDM2ZDZjYjFmMjQyMjA1MzBlYTA2ZTExMGQ1ZmFiYmRjMzgxODcxZjEyMWJkNmI0ZjZjMmI2Y2JiZTg2MDk2",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "111-65-9": {
     "name": "正辛烷",
     "scope": "ICSC 0933 · 正辛烷",
-    "form": "ICSC 0933 · 正辛烷",
+    "form": "Carl Roth 8753 · GB · n-Octane ≥99 %, for synthesis · 2024-09-18",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0933.htm",
     "fields": [
       [
@@ -1754,15 +1801,20 @@
         "126 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-8753-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTcxODZ8YXBwbGljYXRpb24vcGRmfGFESTJMMmcxWWk4NU1UYzRPVE0wTlRBNU5UazRMMU5FUWw4NE56VXpYMGRDWDBWT0xuQmtaZ3xkOWU3YjI3ODdkMmEyMjE1YmQ4M2JlMDQ5YzEyYzIzYjVmZGQyNTA4NzJkMTY3OTY4ODU3NWViMTY2ZjUxZWE5",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "100-41-4": {
     "name": "乙苯",
     "scope": "ICSC 0268 · 乙苯",
-    "form": "ICSC 0268 · 乙苯",
+    "form": "Carl Roth 0272 · GB · Ethylbenzene ≥99 %, for synthesis · 2024-09-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0268.htm",
     "fields": [
       [
@@ -1774,15 +1826,19 @@
         "136 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-0272-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODg2MTd8YXBwbGljYXRpb24vcGRmfGFEVTRMMmczWlM4NU1UZzBOall3TmpFNU1qazBMMU5FUWw4d01qY3lYMGRDWDBWT0xuQmtaZ3wyYTZiZmNlMmUyYmNlNjc0YWI4OTc5NzM5YzAxMjZiODQ2ZWM2ZTcxN2EwMTEwZTcwNzQ1NTg2NGQwNGJhMDFl",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "95-47-6": {
     "name": "邻二甲苯",
     "scope": "ICSC 0084 · 邻二甲苯",
-    "form": "ICSC 0084 · 邻二甲苯",
+    "form": "Carl Roth 1YK3 · GB · o-Xylene ROTICHROM® GC · 2024-10-09",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0084.htm",
     "fields": [
       [
@@ -1794,15 +1850,19 @@
         "144 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-1YK3-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTAwODF8YXBwbGljYXRpb24vcGRmfGFEZGlMMmhpT0M4NU1UZzJOakE0TkRFME56VXdMMU5FUWw4eFdVc3pYMGRDWDBWT0xuQmtaZ3w3YWExODExODQ4MmE1MWJmMTQ5Y2M3MzQ1ODc4NTdmYzViNDdjZDQzOGI5MzI2NzlmMzAwOWE5NTZiNTkzNjFi",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "108-38-3": {
     "name": "间二甲苯",
     "scope": "ICSC 0085 · 间二甲苯",
-    "form": "ICSC 0085 · 间二甲苯",
+    "form": "Carl Roth 3791 · GB · m-Xylene ≥98,5 %, for synthesis · 2025-02-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0085.htm",
     "fields": [
       [
@@ -1814,15 +1874,19 @@
         "139 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-3791-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTM3NDh8YXBwbGljYXRpb24vcGRmfGFEQmtMMmhtTVM4NU1qQXhPRE01TVRRME9Ua3dMMU5FUWw4ek56a3hYMGRDWDBWT0xuQmtaZ3xmZjhlNjdjMWNlYjU3M2U0OTk1MTliNzkwN2Y3ZDg1YTFjZmFmZjIxYWYzZTNmOTk3ZjdjM2U2ZjQwNjY5YTE5",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "106-42-3": {
     "name": "对二甲苯",
     "scope": "ICSC 0086 · 对二甲苯",
-    "form": "ICSC 0086 · 对二甲苯",
+    "form": "Carl Roth 8817 · GB · p-Xylene ≥99 %, for synthesis · 2024-10-09",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0086.htm",
     "fields": [
       [
@@ -1834,15 +1898,19 @@
         "138 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-8817-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTE5OTN8YXBwbGljYXRpb24vcGRmfGFHVmpMMmhqTkM4NU1UYzRPVE00TURFMU56YzBMMU5FUWw4NE9ERTNYMGRDWDBWT0xuQmtaZ3w5ZmJiYTk1NGI3MTc0MTg0OGRjMGY0MzMyNzJlMGRmMTBiMDYxODBjZDczODI3ZjdjNDBmMWJjMzc4OGEyOWQ0",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "100-42-5": {
     "name": "苯乙烯",
     "scope": "ICSC 0073 · 苯乙烯",
-    "form": "ICSC 0073 · 苯乙烯",
+    "form": "Carl Roth 2641 · GB · Styrene ≥99,5 %, for synthesis, stabilized · 2025-08-04",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0073.htm",
     "fields": [
       [
@@ -1854,15 +1922,19 @@
         "145 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-2641-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTU0NTF8YXBwbGljYXRpb24vcGRmfGFHSTBMMmd5TWk4NU1qTXpPREV5TWpreE5qRTBMMU5FUWw4eU5qUXhYMGRDWDBWT0xuQmtaZ3xiYzc4OGMxZTQzYWE3YWRjYzM2OGRhZTIwOWIxNmEyZWUxMjU0YTZiOTk3NGEwNDA0NDFjZDBmZGNjOGEwOGI1",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "91-20-3": {
     "name": "萘",
     "scope": "ICSC 0667 · 萘",
-    "form": "ICSC 0667 · 萘",
+    "form": "Carl Roth 21P2 · GB · Naphthalene ≥99 %, for scintillation · 2025-06-11",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0667.htm",
     "fields": [
       [
@@ -1878,15 +1950,20 @@
         "1.16 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-21P2-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTkyNDR8YXBwbGljYXRpb24vcGRmfGFHWXhMMmhrWmk4NU1qSTFNVEl4TnpreU1ETXdMMU5FUWw4eU1WQXlYMGRDWDBWT0xuQmtaZ3w1MTJjZjEwOWE3MmI1ODBhNDU3OTc3YTNiZDczZjQ1ODhmYWFlNjRmNWQwN2U4MGQ0N2RmZmE1MDA4Y2VjNjIw",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "120-12-7": {
     "name": "蒽",
     "scope": "ICSC 0825 · 蒽",
-    "form": "ICSC 0825 · 蒽",
+    "form": "Carl Roth 21PH · GB · Anthracene ≥99,7 %, for scintillation · 2025-06-11",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0825.htm",
     "fields": [
       [
@@ -1902,15 +1979,17 @@
         "1.25-1.28 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-21PH-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODI0NjF8YXBwbGljYXRpb24vcGRmfGFEazNMMmhqWWk4NU1qSTFNVEl5TVRFNU56RXdMMU5FUWw4eU1WQklYMGRDWDBWT0xuQmtaZ3wzZDk3ODUxODk1ZjFiMzZhN2QxZTU3YzllMWMxMjVmNWM3MWZiNTBhYWNiMzIwOTllMmMzNzc4ZDUyNjA2MWVl",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "108-95-2": {
     "name": "苯酚",
     "scope": "ICSC 0070 · 苯酚",
-    "form": "ICSC 0070 · 苯酚",
+    "form": "Carl Roth 0040 · GB · Phenol ≥99,5 %, p.a., crystalline · 2025-02-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0070.htm",
     "fields": [
       [
@@ -1926,10 +2005,15 @@
         "1.06 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS05",
+      "GHS06",
+      "GHS08",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-0040-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzNTU0NDZ8YXBwbGljYXRpb24vcGRmfGFEVTRMMmd5WVM4NU1qQXhPREkwTURBMk1UYzBMMU5FUWw4d01EUXdYMGRDWDBWT0xuQmtaZ3xjZGQ4NzFlNjMyYzFiMWE0MzhiOTA5MjFlNWFjM2JiODJlYjJjYzJjMTdhNTY0NjMxYzFhOWJjNTliMjE5NDEx",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "120-80-9": {
     "name": "邻苯二酚",
@@ -1949,7 +2033,13 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS05",
+      "GHS06",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "108-46-3": {
     "name": "间苯二酚",
@@ -1978,7 +2068,7 @@
   "123-31-9": {
     "name": "对苯二酚",
     "scope": "ICSC 0166 · 对苯二酚",
-    "form": "ICSC 0166 · 对苯二酚",
+    "form": "Carl Roth 3586 · GB · Hydroquinone ≥99,5 %, p.a. · 2024-09-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0166.htm",
     "fields": [
       [
@@ -1990,15 +2080,20 @@
         "287 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS05",
+      "GHS07",
+      "GHS08",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-3586-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTgxODN8YXBwbGljYXRpb24vcGRmfGFHWXlMMmd5TXk4NU1UZ3lNalUzTnpjME5qSXlMMU5FUWw4ek5UZzJYMGRDWDBWT0xuQmtaZ3xhODlmNzEwYjk1MDFjOTQ0OWYyZWFhZTQ2ZjljNDE4NTYyOWQwNDI2MWI0NzU4ODkxYzA5YjdmOTM2YTAzNmFk",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "100-51-6": {
     "name": "苯甲醇",
     "scope": "ICSC 0833 · 苯甲醇",
-    "form": "ICSC 0833 · 苯甲醇",
+    "form": "Carl Roth 0336 · GB · Benzyl alcohol ROTIPURAN® ≥99 %, p.a. · 2024-09-18",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0833.htm",
     "fields": [
       [
@@ -2010,15 +2105,17 @@
         "205 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-0336-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDkzNzB8YXBwbGljYXRpb24vcGRmfGFHVm1MMmd5T0M4NU1UZzBOalkwTnpFMU1qazBMMU5FUWw4d016TTJYMGRDWDBWT0xuQmtaZ3wyMmQ4NDhkMzU4NDE1NjlhODgwNTJkNzVmNTk5NmZlZTAwZGM5Y2JjMWU4MjU2ODQzMGUwYzQxYTc0MjhjMTE1",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "71-23-8": {
     "name": "正丙醇",
     "scope": "ICSC 0553 · 正丙醇",
-    "form": "ICSC 0553 · 正丙醇",
+    "form": "Carl Roth 1YHN · GB · 1-Propanol ROTICHROM® GC · 2024-10-09",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0553.htm",
     "fields": [
       [
@@ -2030,15 +2127,19 @@
         "97 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS05",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-1YHN-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODMyNzh8YXBwbGljYXRpb24vcGRmfGFEUXpMMmhoWlM4NU1UZzJOakE0TVRFNU9ETTRMMU5FUWw4eFdVaE9YMGRDWDBWT0xuQmtaZ3wxMWIxNmRmMDExYWQ1ZDdlNmM4NWI2M2U5OTA0OGRkZDdkMzc1ZDRhNmNmN2Y0ODE1NjZlMDRhMDM2YjI4Mjkw",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "78-92-2": {
     "name": "仲丁醇",
     "scope": "ICSC 0112 · 仲丁醇",
-    "form": "ICSC 0112 · 仲丁醇",
+    "form": "Carl Roth KK02 · IE · 2-Butanol ≥98,5 %, for synthesis · 2024-09-19",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0112.htm",
     "fields": [
       [
@@ -2050,15 +2151,18 @@
         "100 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-KK02-IE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODg5OTR8YXBwbGljYXRpb24vcGRmfGFHVmlMMmc0Tmk4NU1UYzJORFUyT0RVMU5UZ3lMMU5FUWw5TFN6QXlYMGxGWDBWT0xuQmtaZ3xmYmFhYmU5M2NjYzRmZDdkMDhhYTczMTMzOGUyN2NjNmMxZDRkODJmZTcyMGRkOTMyZDk0ZDExZWQ5ZWE2YjU4",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "78-83-1": {
     "name": "异丁醇",
     "scope": "ICSC 0113 · 异丁醇",
-    "form": "ICSC 0113 · 异丁醇",
+    "form": "Carl Roth 1YHE · GB · 2-Methyl-1-propanol ROTICHROM® GC · 2024-10-09",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0113.htm",
     "fields": [
       [
@@ -2070,10 +2174,14 @@
         "108 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS05",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-1YHE-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODQ0NDh8YXBwbGljYXRpb24vcGRmfGFETmpMMmcwWmk4NU1UZzJOakEzTkRZME5EYzRMMU5FUWw4eFdVaEZYMGRDWDBWT0xuQmtaZ3w0OGNhMjkyOTg5Njc1OTE3MWJjN2ZiZmY5OGM2OGIwMzI2ZjIxZjc1OWYyNzlhNmE5YmE3OGVmYjYzODhhZWQ0",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "75-65-0": {
     "name": "叔丁醇",
@@ -2093,7 +2201,12 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "referenceSignal": "危险"
   },
   "57-55-6": {
     "name": "1,2-丙二醇",
@@ -2138,7 +2251,7 @@
   "75-07-0": {
     "name": "乙醛",
     "scope": "ICSC 0009 · 乙醛",
-    "form": "ICSC 0009 · 乙醛",
+    "form": "Carl Roth 3004 · GB · Acetaldehyde ≥99,5 %, p.a. · 2025-08-04",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0009.htm",
     "fields": [
       [
@@ -2150,15 +2263,19 @@
         "20.2 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-3004-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODM0NzF8YXBwbGljYXRpb24vcGRmfGFHTTRMMmc0T0M4NU1qTXpOREl6T0RVNU56UXlMMU5FUWw4ek1EQTBYMGRDWDBWT0xuQmtaZ3xlZDNmY2Q5ZTU4NjNhN2Q3MjQ0ZWExNjVhOWJlOTQ1YTU5Y2ZmY2M5NGUxODc5ZTdiNWY4YzM2ZjBmZDVkYTg5",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "100-52-7": {
     "name": "苯甲醛",
     "scope": "ICSC 0102 · 苯甲醛",
-    "form": "ICSC 0102 · 苯甲醛",
+    "form": "Carl Roth 4372 · GB · Benzaldehyde ≥99,5 %, for synthesis · 2025-02-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0102.htm",
     "fields": [
       [
@@ -2170,15 +2287,19 @@
         "179 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS07",
+      "GHS08",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-4372-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTA0NTF8YXBwbGljYXRpb24vcGRmfGFEYzFMMmc1WVM4NU1qQXhPRFF4TkRNNE56VXdMMU5FUWw4ME16Y3lYMGRDWDBWT0xuQmtaZ3w4ZGE1NmM4MGZhNzIyNmM1N2I0YmU0YjFjOGQxYWQ0ZjhjNTM5MGVhMTA3ZjkyZDRmODlhODE5OGM2ODcyMzc2",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "108-94-1": {
     "name": "环己酮",
     "scope": "ICSC 0425 · 环己酮",
-    "form": "ICSC 0425 · 环己酮",
+    "form": "Carl Roth CP27 · GB · Cyclohexanone ≥99,5 %, extra pure · 2024-10-09",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0425.htm",
     "fields": [
       [
@@ -2190,15 +2311,19 @@
         "156 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS05",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-CP27-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTExMDZ8YXBwbGljYXRpb24vcGRmfGFESmpMMmhoTVM4NU1UYzJPVE14T0RZd05URXdMMU5FUWw5RFVESTNYMGRDWDBWT0xuQmtaZ3xjYmI3ZDQzMzFiYWZiMGMzNjQyZTNjMTQ1NDZlZGFjMGEyNzcwMGZiMTk3MWMyNDNhZmZmNzE2NTIzMGM4YjI5",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "98-86-2": {
     "name": "苯乙酮",
     "scope": "ICSC 1156 · 苯乙酮",
-    "form": "ICSC 1156 · 苯乙酮",
+    "form": "Carl Roth 0986 · GB · Acetophenone ≥98 %, for synthesis · 2024-09-18",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1156.htm",
     "fields": [
       [
@@ -2214,15 +2339,17 @@
         "1.03 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-0986-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNTA2MDN8YXBwbGljYXRpb24vcGRmfGFEZGxMMmhsTmk4NU1UZzBNREUwTXpNMk1ETXdMMU5FUWw4d09UZzJYMGRDWDBWT0xuQmtaZ3xjZjI2OTJmZDQxZjJjM2IyMTBiYTVkN2Y4ZGQzZTQwNDI2YWJmNDEwMmNkYzc4MTQ5YzYyNTk1ZTczMzlhMGI5",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "79-09-4": {
     "name": "丙酸",
     "scope": "ICSC 0806 · 丙酸",
-    "form": "ICSC 0806 · 丙酸",
+    "form": "Carl Roth 6026 · MT · Propionic acid ≥99,5%, for synthesis · 19.09.2024",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0806.htm",
     "fields": [
       [
@@ -2234,15 +2361,19 @@
         "141 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS05",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-6026-MT-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzNDU4MTF8YXBwbGljYXRpb24vcGRmfGFETmlMMmcwTmk4NU1UZ3dOelk1TlRVd016WTJMMU5FUWw4Mk1ESTJYMDFVWDBWT0xuQmtaZ3xkNmFiZmEyMTI1MDA0MTE3ZDlhNWJmZDcxNDEyN2VhZWU3ZDNlMWIwZjQ1MmJmM2MxYWI0MzkyNDIxNmVhY2Yx",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "107-92-6": {
     "name": "丁酸",
     "scope": "ICSC 1334 · 丁酸",
-    "form": "ICSC 1334 · 丁酸",
+    "form": "Carl Roth 3277 · GB · Butyric acid ≥99%, for synthesis · 2024-09-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1334.htm",
     "fields": [
       [
@@ -2250,10 +2381,13 @@
         "164 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS05",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-3277-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMTEzMzZ8YXBwbGljYXRpb24vcGRmfGFHWTRMMmcyWWk4NU1UZ3pNREEwTmpnNE5ERTBMMU5FUWw4ek1qYzNYMGRDWDBWT0xuQmtaZ3w0YTAwODExMzdiM2UzYzEwM2JmZjg0ZTU4ZmM2NzZiMzY4YTI5YTIzYWYwYzk0NzdlOTBhMTMzYzEwYTllNDli",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "79-10-7": {
     "name": "丙烯酸",
@@ -2273,12 +2407,18 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS05",
+      "GHS06"
+    ],
+    "referenceSignal": "危险"
   },
   "65-85-0": {
     "name": "苯甲酸",
     "scope": "ICSC 0103 · 苯甲酸",
-    "form": "ICSC 0103 · 苯甲酸",
+    "form": "Carl Roth P738 · CH · Benzoic acid ≥99,5 %, p.a., ACS · 12.06.2025",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0103.htm",
     "fields": [
       [
@@ -2294,10 +2434,13 @@
         "1.3 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS05",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-P738-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTAxMTR8YXBwbGljYXRpb24vcGRmfGFHSTNMMmd3WWk4NU1qSXpNVGN6T0RZMU5UQXlMMU5FUWw5UU56TTRYME5JWDBWT0xuQmtaZ3xhM2M1MmZjY2VlNGFhNDhiMzljMjc1ZDYxMjQyNTJmNmYzYmM3ZmZiNWFlNTY0YTFkODU2YTE5MGI4MTM4ZTFi",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "57-11-4": {
     "name": "硬脂酸",
@@ -2342,7 +2485,7 @@
   "112-80-1": {
     "name": "油酸",
     "scope": "ICSC 1005 · 油酸",
-    "form": "ICSC 1005 · 油酸",
+    "form": "Carl Roth 3562 · AU · Oleic acid · 2024-09-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1005.htm",
     "fields": [
       [
@@ -2351,9 +2494,9 @@
       ]
     ],
     "ghs": [],
-    "sds": "",
+    "sds": "https://www.carlroth.com/medias/SDB-3562-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzEzMjN8YXBwbGljYXRpb24vcGRmfGFEYzFMMmcwWXk4NU1UZ3lNalUyTlRrME9UYzBMMU5FUWw4ek5UWXlYMEZWWDBWT0xuQmtaZ3xjZDhkM2EzMTk0MGQzNGQ2N2JhNThjNzFhNzAzYzZiMDdlMzQ1OTMxMWRmMzhiZTRmMWU0ZjMwMGMzZjhkZmYw",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_classified"
   },
   "107-31-3": {
     "name": "甲酸甲酯",
@@ -2373,12 +2516,17 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "referenceSignal": "危险"
   },
   "109-94-4": {
     "name": "甲酸乙酯",
     "scope": "ICSC 0623 · 甲酸乙酯",
-    "form": "ICSC 0623 · 甲酸乙酯",
+    "form": "Carl Roth 3574 · DE · Formic acid ethyl ester ≥99 % · 10.03.2025",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0623.htm",
     "fields": [
       [
@@ -2390,15 +2538,18 @@
         "52-54 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-3574-DE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTA4MTR8YXBwbGljYXRpb24vcGRmfGFHRXlMMmhsTlM4NU1qQTJOamM0TURJNE16RTRMMU5FUWw4ek5UYzBYMFJGWDBWT0xuQmtaZ3xjNTRjNWJkOGY5OTliYTQ1ZjI4NDQ1YzYyMDZjMDI1ZTJmY2FkMDYyYTQwYWM1ZDIzYjY2NDQ5NzZjYTM1Yjgw",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "79-20-9": {
     "name": "乙酸甲酯",
     "scope": "ICSC 0507 · 乙酸甲酯",
-    "form": "ICSC 0507 · 乙酸甲酯",
+    "form": "Carl Roth 5187 · CH · Essigsäuremethylester ROTICHROM® GC · 16.08.2021",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0507.htm",
     "fields": [
       [
@@ -2410,15 +2561,18 @@
         "57 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-5187-CH-DE.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNzM0MDF8YXBwbGljYXRpb24vcGRmfHNlY3VyaXR5RGF0YXNoZWV0cy9oNDgvaDRmLzkwOTE0MzkzNjIwNzgucGRmfDllN2VhNzMxYTNiYjQ0MDcxYzFlMjFlMGJlZTYxNDg5MTBkMGY5OTFmNDk3OWY1NGVmNzE1YjFjN2RjNTMxYjc",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "123-92-2": {
     "name": "乙酸异戊酯",
     "scope": "ICSC 0356 · 乙酸异戊酯",
-    "form": "ICSC 0356 · 乙酸异戊酯",
+    "form": "Carl Roth 7341 · GB · Isoamyl acetate ≥98 %, extra pure · 2024-09-18",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0356.htm",
     "fields": [
       [
@@ -2430,15 +2584,17 @@
         "142 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-7341-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNzM2NzR8YXBwbGljYXRpb24vcGRmfGFHSXdMMmcxTkM4NU1UYzVPVGd4TWpFM09ESXlMMU5FUWw4M016UXhYMGRDWDBWT0xuQmtaZ3wyMDE1NzQzZjVkZDVjZTdhY2ZlNmE2YzIwOTY3ZmMyYzEyZjk3MjJhMmViNzc2Y2I4YTM0MTQzM2JhYTcyMjU0",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "108-24-7": {
     "name": "乙酸酐",
     "scope": "ICSC 0209 · 乙酸酐",
-    "form": "ICSC 0209 · 乙酸酐",
+    "form": "Carl Roth 4483 · GB · Acetic acid anhydride ≥99 % for synthesis · 2025-09-24",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0209.htm",
     "fields": [
       [
@@ -2450,10 +2606,14 @@
         "139 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS05",
+      "GHS06"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-4483-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMzg2ODF8YXBwbGljYXRpb24vcGRmfGFHTTNMMmc1TXk4NU1qUXhNRGs1T1Rrek1URTRMMU5FUWw4ME5EZ3pYMGRDWDBWT0xuQmtaZ3xjNDIyN2FiNzMyYWJhMzMxMjU2OWQyYjI5NGQwYTczZDA5ZmYzMTk5MWE0MmE1ZTEzYjIxNjYzM2VmZDEwOTUw",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "56-23-5": {
     "name": "四氯化碳",
@@ -2473,7 +2633,12 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS06",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "75-01-4": {
     "name": "氯乙烯",
@@ -2493,12 +2658,19 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS04",
+      "GHS07",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "74-96-4": {
     "name": "溴乙烷",
     "scope": "ICSC 1378 · 溴乙烷",
-    "form": "ICSC 1378 · 溴乙烷",
+    "form": "Carl Roth 4195 · GB · Bromoethane ≥99,5 %, for synthesis · 2024-09-18",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1378.htm",
     "fields": [
       [
@@ -2510,15 +2682,19 @@
         "38.4 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-4195-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMzkzMzl8YXBwbGljYXRpb24vcGRmfGFEUTNMMmcxT0M4NU1UZ3lNamcxTURjd016WTJMMU5FUWw4ME1UazFYMGRDWDBWT0xuQmtaZ3wwYjRlN2NjMTNlNGUzZmJmYjIxNTAyZDcwMzgxZjJjMjZjMDgwMDk2ZDcyY2U4MGVmZmU3NmNiMDJiYjI4NmZh",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "108-90-7": {
     "name": "氯苯",
     "scope": "ICSC 0642 · 氯苯",
-    "form": "ICSC 0642 · 氯苯",
+    "form": "Carl Roth 1YEL · GB · Chlorobenzene ROTICHROM® GC · 2025-06-11",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0642.htm",
     "fields": [
       [
@@ -2530,10 +2706,14 @@
         "132 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-1YEL-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyOTY4NDV8YXBwbGljYXRpb24vcGRmfGFHUmlMMmczWXk4NU1qSTFNVEV5T0RRMk16WTJMMU5FUWw4eFdVVk1YMGRDWDBWT0xuQmtaZ3w0MWU3ZDQ3NTMzNjJhMzJmMmYzOGM4YmFkMWI0YWI1YTI1NDc3N2E3YjUxMGQwMGVlYzkwM2JlYTE5MmRhNGZm",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "98-95-3": {
     "name": "硝基苯",
@@ -2553,12 +2733,17 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS06",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "62-53-3": {
     "name": "苯胺",
     "scope": "ICSC 0011 · 苯胺",
-    "form": "ICSC 0011 · 苯胺",
+    "form": "Carl Roth 9931 · GB · Aniline ≥99 %, for synthesis · 2025-08-04",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0011.htm",
     "fields": [
       [
@@ -2570,10 +2755,15 @@
         "184 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS05",
+      "GHS06",
+      "GHS08",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-9931-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzNTYzOTF8YXBwbGljYXRpb24vcGRmfGFEazFMMmhqWVM4NU1qTXpNRGc1TlRJM09ETTRMMU5FUWw4NU9UTXhYMGRDWDBWT0xuQmtaZ3wyYWI3MWVjYTIwM2MwYmMyMDQ5Nzc3ZGVmOWU1YjUwODkxZDYyY2Y1MmRmYTAxZjlmZDY0YWJlYTU4YjkxOTBm",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "74-89-5": {
     "name": "甲胺",
@@ -2642,7 +2832,7 @@
   "110-86-1": {
     "name": "吡啶",
     "scope": "ICSC 0323 · 吡啶",
-    "form": "ICSC 0323 · 吡啶",
+    "form": "Carl Roth CP07 · GB · Pyridine ≥99 %, for synthesis · 2025-02-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0323.htm",
     "fields": [
       [
@@ -2654,10 +2844,13 @@
         "115 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-CP07-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODIyNzF8YXBwbGljYXRpb24vcGRmfGFEUTJMMmcwT0M4NU1qQXhPRFV6TnpVNU5URTRMMU5FUWw5RFVEQTNYMGRDWDBWT0xuQmtaZ3wxODU3MDliYzE5MmZmYzI0MjJlOWExZTk4YmMwNmE4NDcyMGQwZDAxMDRjN2Q5ZjFhYzM5ODIxZjNkYWUyZWEz",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "110-00-9": {
     "name": "呋喃",
@@ -2677,7 +2870,13 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS06",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "110-02-1": {
     "name": "噻吩",
@@ -2702,7 +2901,7 @@
   "57-50-1": {
     "name": "蔗糖",
     "scope": "ICSC 1507 · 蔗糖",
-    "form": "ICSC 1507 · 蔗糖",
+    "form": "Carl Roth 4661 · GB · Saccharose ≥99.5% · 2024-09-18",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1507.htm",
     "fields": [
       [
@@ -2715,14 +2914,14 @@
       ]
     ],
     "ghs": [],
-    "sds": "",
+    "sds": "https://www.carlroth.com/medias/SDB-4661-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzk4Mjd8YXBwbGljYXRpb24vcGRmfGFEVXhMMmhsTWk4NU1UZ3hOemsyT1RreE1EQTJMMU5FUWw4ME5qWXhYMGRDWDBWT0xuQmtaZ3xlOWVlYjZlODg2YjFjOWMwYmIyMzZlZDc5MjAyMGI3ZjIyYWQwNDU5NGZlNjBmM2UwMzNlYjdmYTc4N2U0Nzlm",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_classified"
   },
   "57-48-7": {
     "name": "果糖",
     "scope": "ICSC 1554 · 果糖",
-    "form": "ICSC 1554 · 果糖",
+    "form": "Carl Roth 4981 · IE · D(-)-Fructose >99.5% · 2024-09-19",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1554.htm",
     "fields": [
       [
@@ -2731,14 +2930,14 @@
       ]
     ],
     "ghs": [],
-    "sds": "",
+    "sds": "https://www.carlroth.com/medias/SDB-4981-IE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzc0ODF8YXBwbGljYXRpb24vcGRmfGFHTm1MMmhoTkM4NU1UZ3hPREEyTWpZME16VXdMMU5FUWw4ME9UZ3hYMGxGWDBWT0xuQmtaZ3w2ZTI3MzY0NGZhNGU5MmFmMWRjYWRmMTZhYWY2ZjI3MDJmNDRmNzNjYTdiZDhlNDMyNTgzZTBlYmM5OGFjOTNi",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_classified"
   },
   "50-81-7": {
     "name": "维生素C",
     "scope": "ICSC 0379 · 维生素C",
-    "form": "ICSC 0379 · 维生素C",
+    "form": "Carl Roth 6288 · AU · L-Ascorbic acid · 2024-09-18",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0379.htm",
     "fields": [
       [
@@ -2747,14 +2946,14 @@
       ]
     ],
     "ghs": [],
-    "sds": "",
+    "sds": "https://www.carlroth.com/medias/SDB-6288-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzM1Mjl8YXBwbGljYXRpb24vcGRmfGFEWTJMMmhsT1M4NU1UZ3dOemMxTnpjMk1qZzJMMU5FUWw4Mk1qZzRYMEZWWDBWT0xuQmtaZ3wzZGYyNTUwNjMwY2VlODMyNGVkMWVmODUyZWE1MzRiMGNlN2JkODljZDZiYjBkMDY2ZjM0ZGNmNjI0M2YxMDBi",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_classified"
   },
   "103-90-2": {
     "name": "对乙酰氨基酚",
     "scope": "ICSC 1330 · 对乙酰氨基酚",
-    "form": "ICSC 1330 · 对乙酰氨基酚",
+    "form": "Carl Roth 2CE9 · IE · 4-Acetamidophenol ≥95 % · 2025-02-26",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1330.htm",
     "fields": [
       [
@@ -2766,10 +2965,12 @@
         "1.3 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-2CE9-IE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDIzMjJ8YXBwbGljYXRpb24vcGRmfGFEQTVMMmhrTUM4NU1qQXpPREV6TkRRNU56VTRMMU5FUWw4eVEwVTVYMGxGWDBWT0xuQmtaZ3w1OTFmMzQ2ZjA4MTY4NWY5NGQwNWZhZGY1MDhiZTQ4MmQ4M2ZmYTc4MmQyZWY5ZDlmOTE3NDNhY2ZmZTc1ZDA3",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "75-04-7": {
     "name": "乙胺",
@@ -2794,7 +2995,7 @@
   "107-15-3": {
     "name": "乙二胺",
     "scope": "ICSC 0269 · 乙二胺",
-    "form": "ICSC 0269 · 乙二胺",
+    "form": "Carl Roth 4218 · GB · Ethylenediamine ≥99,5 %, for synthesis · 2024-10-09",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0269.htm",
     "fields": [
       [
@@ -2802,10 +3003,15 @@
         "117 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS02",
+      "GHS05",
+      "GHS06",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-4218-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzNDgxNjh8YXBwbGljYXRpb24vcGRmfGFETTBMMmd4Wmk4NU1UZ3lNamcyTkRjNU16a3dMMU5FUWw4ME1qRTRYMGRDWDBWT0xuQmtaZ3wxNmI5YjJlZDMxYzFlMjYxZTg3OTlhNjgxY2I1MWIxMmJiYzM4YTU5YjZjYTViNjIzOGQ5ZmE2ZTE3NDBiZmNi",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "124-40-3": {
     "name": "二甲胺",
@@ -2825,7 +3031,14 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS04",
+      "GHS05",
+      "GHS07"
+    ],
+    "referenceSignal": "危险"
   },
   "75-50-3": {
     "name": "三甲胺",
@@ -2865,12 +3078,18 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS05",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "98-88-4": {
     "name": "苯甲酰氯",
     "scope": "ICSC 1015 · 苯甲酰氯",
-    "form": "ICSC 1015 · 苯甲酰氯",
+    "form": "Carl Roth 7456 · GB · Benzoyl chloride ≥99 %, for synthesis · 2024-09-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1015.htm",
     "fields": [
       [
@@ -2882,15 +3101,18 @@
         "197.2 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS05",
+      "GHS06"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-7456-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMTY5ODh8YXBwbGljYXRpb24vcGRmfGFEaGxMMmhsWVM4NU1UYzVNekF4TkRRMU5qWXlMMU5FUWw4M05EVTJYMGRDWDBWT0xuQmtaZ3xkODE2OTgzZDFmYmFlYmQ2NTE5NDE0NTgyOGFiNmExZDk0YmNiNDIyZjg0Zjg2NDFhOWE3YjRkZWFjMjFhZDI0",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "119-61-9": {
     "name": "二苯甲酮",
     "scope": "ICSC 0389 · 二苯甲酮",
-    "form": "ICSC 0389 · 二苯甲酮",
+    "form": "Carl Roth 0963 · GB · Benzophenone ≥99 %, for synthesis · 2025-02-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0389.htm",
     "fields": [
       [
@@ -2898,10 +3120,12 @@
         "48.5 ℃"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-0963-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNjA2MzB8YXBwbGljYXRpb24vcGRmfGFHUTFMMmc1WlM4NU1qQXhPREkxTXpRNU5qWXlMMU5FUWw4d09UWXpYMGRDWDBWT0xuQmtaZ3wwMTJjNDU2MzU2MzM2YTk5NDM1NTZlMGYzYTNhMDExNGVjYzRlMjM2OTk0MDljNGFlYjBjODY4NzNhODU3OTQw",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "141-53-7": {
     "name": "甲酸钠",
@@ -2941,7 +3165,12 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS04"
+    ],
+    "referenceSignal": "危险"
   },
   "7782-44-7": {
     "name": "氧气",
@@ -2981,7 +3210,16 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS03",
+      "GHS04",
+      "GHS05",
+      "GHS06",
+      "GHS08",
+      "GHS09"
+    ],
+    "referenceSignal": "危险"
   },
   "7782-41-4": {
     "name": "氟气",
@@ -3006,7 +3244,7 @@
   "7726-95-6": {
     "name": "溴",
     "scope": "ICSC 0107 · 溴",
-    "form": "ICSC 0107 · 溴",
+    "form": "Carl Roth 2P0N · GB · Bromine ≥99,5 %, p.a. · 2024-10-09",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0107.htm",
     "fields": [
       [
@@ -3018,10 +3256,14 @@
         "58.8 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS05",
+      "GHS06",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-2P0N-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMTAyODh8YXBwbGljYXRpb24vcGRmfGFHWXlMMmd3TWk4NU1UZzJOakU1TnpnMU1qUTJMMU5FUWw4eVVEQk9YMGRDWDBWT0xuQmtaZ3wyNmU3MjI5OWU3ZjlkNTQwMDQ2MjNjNjUwMzYxZTY3NjI2YTk2YTVlNGY3NTE4NzNiNzFhMTM2OWY0OWE3NWE1",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "7553-56-2": {
     "name": "碘",
@@ -3061,7 +3303,14 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS04",
+      "GHS06",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "10102-43-9": {
     "name": "一氧化氮",
@@ -3081,7 +3330,14 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS03",
+      "GHS04",
+      "GHS06",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "10024-97-2": {
     "name": "一氧化二氮",
@@ -3101,7 +3357,14 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS03",
+      "GHS04",
+      "GHS07",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "7664-39-3": {
     "name": "氟化氢",
@@ -3121,7 +3384,13 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS05",
+      "GHS06",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "10035-10-6": {
     "name": "溴化氢",
@@ -3161,7 +3430,12 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS04",
+      "GHS05"
+    ],
+    "referenceSignal": "危险"
   },
   "7783-06-4": {
     "name": "硫化氢",
@@ -3181,7 +3455,14 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS02",
+      "GHS04",
+      "GHS06",
+      "GHS09"
+    ],
+    "referenceSignal": "危险"
   },
   "75-15-0": {
     "name": "二硫化碳",
@@ -3221,7 +3502,14 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS04",
+      "GHS05",
+      "GHS06",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "7719-12-2": {
     "name": "三氯化磷",
@@ -3242,7 +3530,7 @@
   "10043-35-3": {
     "name": "硼酸",
     "scope": "ICSC 0991 · 硼酸",
-    "form": "ICSC 0991 · 硼酸",
+    "form": "Carl Roth 6943 · GB · Boric acid ≥99,8 %, p.a., ACS, ISO for molecular biology · 2024-10-09",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0991.htm",
     "fields": [
       [
@@ -3250,15 +3538,17 @@
         "171 ℃"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-6943-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNTY4MjF8YXBwbGljYXRpb24vcGRmfGFEUXdMMmcxT1M4NU1UYzVPVFl3TmpNNU5URTRMMU5FUWw4Mk9UUXpYMGRDWDBWT0xuQmtaZ3xjNzE0ODM5ZWY4MmE3NDZkNGJjYmUwZmZkMGY0OWU1MzgzMDZjZmNlMjRjNGJlMDBhYjg0YTBkMmQ4ODYzMDQ3",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "1305-78-8": {
     "name": "氧化钙",
     "scope": "ICSC 0409 · 氧化钙",
-    "form": "ICSC 0409 · 氧化钙",
+    "form": "Carl Roth CN88 · IE · Calcium oxide ≥96 %, extra pure · 2025-07-31",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0409.htm",
     "fields": [
       [
@@ -3270,10 +3560,13 @@
         "2850 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS05",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-CN88-IE-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODc4MDV8YXBwbGljYXRpb24vcGRmfGFHWTFMMmcyWWk4NU1qTXlNemM0TnpVM01UVXdMMU5FUWw5RFRqZzRYMGxGWDBWT0xuQmtaZ3w5YmRmNDFmZWNkZjU4M2I3OGEyZTAwMTI5NThhODI1YjU1ZmZkNWQxYzM5MjVmODFhNzAzOTNkNjNkMTdhZTA2",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "1309-48-4": {
     "name": "氧化镁",
@@ -3298,7 +3591,7 @@
   "7681-49-4": {
     "name": "氟化钠",
     "scope": "ICSC 0951 · 氟化钠",
-    "form": "ICSC 0951 · 氟化钠",
+    "form": "Carl Roth 2618 · GB · Sodium fluoride ≥99 %, extra pure · 2025-08-04",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0951.htm",
     "fields": [
       [
@@ -3314,15 +3607,17 @@
         "2.8 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS06"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-2618-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMDI4Njh8YXBwbGljYXRpb24vcGRmfGFHRTVMMmhoWkM4NU1qTXpOREUzTkRNM01qRTBMMU5FUWw4eU5qRTRYMGRDWDBWT0xuQmtaZ3xhMTZjZDYwNTNkM2RjZTI4M2NmYjQzNWQyNGE1ZmVhZGNjMmFjMGI1Y2NiM2YxNWYyMDAzMDdhNTgxZjM2MTRk",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "7789-75-5": {
     "name": "氟化钙",
     "scope": "ICSC 1323 · 氟化钙",
-    "form": "ICSC 1323 · 氟化钙",
+    "form": "Carl Roth 2275 · CH · Calcium fluoride ≥99% · 04.08.2025",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1323.htm",
     "fields": [
       [
@@ -3339,14 +3634,14 @@
       ]
     ],
     "ghs": [],
-    "sds": "",
+    "sds": "https://www.carlroth.com/medias/SDB-2275-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDYzNjh8YXBwbGljYXRpb24vcGRmfGFHWXdMMmczTkM4NU1qTXpOREUxTVRjMk1qSXlMMU5FUWw4eU1qYzFYME5JWDBWT0xuQmtaZ3w1YjM5NmNhMDUwMmQ1Zjc5MzQ2ZTExZTNlNDBmYmUxNzYyNzU1ZDhjN2M4YjU4NTZjMTk4ZjFkNzRjMzAwMDI1",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_classified"
   },
   "7447-41-8": {
     "name": "氯化锂",
     "scope": "ICSC 0711 · 氯化锂",
-    "form": "ICSC 0711 · 氯化锂",
+    "form": "Carl Roth 3739 · GB · Lithium chloride ≥99 %, p.a., Ultra Quality · 2025-08-04",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0711.htm",
     "fields": [
       [
@@ -3358,10 +3653,12 @@
         "1360 ℃（未列压力）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-3739-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyMzM2MzR8YXBwbGljYXRpb24vcGRmfGFETXlMMmd4T0M4NU1qTXpOREkzTVRZNU16RXdMMU5FUWw4ek56TTVYMGRDWDBWT0xuQmtaZ3xhYjI0OTU0MjhmZDY2YzEyYmM4ZTU1MTZjYmRkZGZlNDI3NTViYTFiNTE2NzJiZDkzYmM5MDZmNDRlYjg5NjE3",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "10361-37-2": {
     "name": "氯化钡",
@@ -3406,7 +3703,7 @@
   "513-77-9": {
     "name": "碳酸钡",
     "scope": "ICSC 0777 · 碳酸钡",
-    "form": "ICSC 0777 · 碳酸钡",
+    "form": "Carl Roth P008 · GB · Barium carbonate ≥99 %, p.a., ACS · 2025-06-11",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0777.htm",
     "fields": [
       [
@@ -3414,10 +3711,12 @@
         "4.43 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-P008-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDg0Njh8YXBwbGljYXRpb24vcGRmfGFEUTBMMmc0Tmk4NU1qSXpNVGN5TXprd09UUXlMMU5FUWw5UU1EQTRYMGRDWDBWT0xuQmtaZ3w3YjRhMDkyYWJjNDllMTM5NjI5N2M5MWU0NDE2ZWE4YjZjZWM4YTg0NTM3ZTMyNTg1NWJiM2UwM2IxNWRiNzkz",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "7778-80-5": {
     "name": "硫酸钾",
@@ -3446,7 +3745,7 @@
   "7727-43-7": {
     "name": "硫酸钡",
     "scope": "ICSC 0827 · 硫酸钡",
-    "form": "ICSC 0827 · 硫酸钡",
+    "form": "Carl Roth 1PE7 · GB · Barium sulfate ≥97.5% · 2025-06-11",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0827.htm",
     "fields": [
       [
@@ -3459,9 +3758,9 @@
       ]
     ],
     "ghs": [],
-    "sds": "",
+    "sds": "https://www.carlroth.com/medias/SDB-1PE7-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDIwMjN8YXBwbGljYXRpb24vcGRmfGFHSmlMMmd5Tnk4NU1qSTFPRE0yTmpJMU9UVXdMMU5FUWw4eFVFVTNYMGRDWDBWT0xuQmtaZ3xkNzNlYjQ3MGM4ZjQzNzdhMWE2ZjY3MzYzMWVhYzk0MGFjNjM1OWI2MGEyZDkwYzgxMTBhNWVjY2NlZjAwZjVl",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_classified"
   },
   "7757-83-7": {
     "name": "亚硫酸钠",
@@ -3481,7 +3780,12 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS07",
+      "GHS08"
+    ],
+    "referenceSignal": "危险"
   },
   "7631-99-4": {
     "name": "硝酸钠",
@@ -3554,7 +3858,7 @@
   "7632-00-0": {
     "name": "亚硝酸钠",
     "scope": "ICSC 1120 · 亚硝酸钠",
-    "form": "ICSC 1120 · 亚硝酸钠",
+    "form": "Carl Roth 1L4P · GB · Sodium nitrite ROTI®METIC 99,99 % (4N) · 2024-09-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1120.htm",
     "fields": [
       [
@@ -3562,10 +3866,14 @@
         "2.2 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS03",
+      "GHS06",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-1L4P-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzNTM4NDB8YXBwbGljYXRpb24vcGRmfGFHSmpMMmd6WVM4NU1UY3dNemswTURJeE9URTRMMU5FUWw4eFREUlFYMGRDWDBWT0xuQmtaZ3wxZDdiOWIwZjYzNTBmOWE1MGVhMzA4YmFjZmMzMmU5YzAyNGFjODNkMzRhZWFhZjgxZTk4Y2U3N2IyYzgyMmU3",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "1344-28-1": {
     "name": "氧化铝",
@@ -3594,7 +3902,7 @@
   "1314-13-2": {
     "name": "氧化锌",
     "scope": "ICSC 0208 · 氧化锌",
-    "form": "ICSC 0208 · 氧化锌",
+    "form": "Carl Roth 5421 · GB · Zinc oxide ROTI®METIC 99,999 % (5N) · 2024-10-09",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0208.htm",
     "fields": [
       [
@@ -3606,15 +3914,17 @@
         "5.6 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-5421-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNjY4NTJ8YXBwbGljYXRpb24vcGRmfGFESXhMMmd6TkM4NU1UZ3hNams0TURNeU5qY3dMMU5FUWw4MU5ESXhYMGRDWDBWT0xuQmtaZ3xkNWU4NDIxZjEzOTk5MTQ1YjMzYjU0ODJkNzc3ZWU2MjdjZjkxMmU1MWU2YjMyZjJhY2JiODg5Y2M4MWRjOWQ3",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "1313-13-9": {
     "name": "二氧化锰",
     "scope": "ICSC 0175 · 二氧化锰",
-    "form": "ICSC 0175 · 二氧化锰",
+    "form": "Carl Roth 4486 · GB · Manganese(IV) oxide ≥90 %, precipitated, active · 2025-08-04",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0175.htm",
     "fields": [
       [
@@ -3626,15 +3936,18 @@
         "5.0 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS07",
+      "GHS08"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-4486-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNTcwNTJ8YXBwbGljYXRpb24vcGRmfGFHWm1MMmd4TXk4NU1qTXpORE0xTVRNeE9UTTBMMU5FUWw4ME5EZzJYMGRDWDBWT0xuQmtaZ3wzZjUwYzY1NGQ1ODYxOWU0NTEwMDgzZTkxNmU5MmFjZTBlNzg5ZGZjM2UyZmJkZDIwNDEzNGU2ZWVmOTM4MTI5",
+    "signal": "警告",
+    "classificationStatus": "classified"
   },
   "1313-60-6": {
     "name": "过氧化钠",
     "scope": "ICSC 1606 · 过氧化钠",
-    "form": "ICSC 1606 · 过氧化钠",
+    "form": "Carl Roth 4412 · CH · Sodium peroxide ≥93 %, p.a., ACS, granulated · 31.03.2025",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1606.htm",
     "fields": [
       [
@@ -3646,15 +3959,18 @@
         "2.8 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS03",
+      "GHS05"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-4412-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyODY1NDJ8YXBwbGljYXRpb24vcGRmfGFHWm1MMmhpWmk4NU1qQTVPVFU0TlRrMk5qTTRMMU5FUWw4ME5ERXlYME5JWDBWT0xuQmtaZ3w4YWQyM2RjNDkxZjAzZWEzNGU5Zjc4MDQ5MWJjZTBlZDM1NjYyYzFkMzVjMWFlZWRkNWRiODAxM2YzNjAxZjE1",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "10101-41-4": {
     "name": "二水硫酸钙",
     "scope": "ICSC 1734 · 二水硫酸钙",
-    "form": "ICSC 1734 · 二水硫酸钙",
+    "form": "Carl Roth P741 · CH · Calcium sulphate dihydrate ≥98% · 31.03.2025",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1734.htm",
     "fields": [
       [
@@ -3667,14 +3983,14 @@
       ]
     ],
     "ghs": [],
-    "sds": "",
+    "sds": "https://www.carlroth.com/medias/SDB-P741-CH-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNDMxNjh8YXBwbGljYXRpb24vcGRmfGFEbGhMMmhoTWk4NU1qRXdNVEEyT1RBME5qQTJMMU5FUWw5UU56UXhYME5JWDBWT0xuQmtaZ3wzM2U5NDc4Y2IzOTRkMjBmYWMzMmNmMDYzMjBhMmQ4NjdmYWU4NjcyYTJmZGJlMWQ0NGEwNjk5MzAxYzdlODkw",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_classified"
   },
   "7446-20-0": {
     "name": "七水硫酸锌",
     "scope": "ICSC 0349 · 七水硫酸锌",
-    "form": "ICSC 0349 · 七水硫酸锌",
+    "form": "Carl Roth T884 · AU · Zinc sulphate heptahydrate ≥99 %, Ph.Eur., USP, BP · 2024-09-17",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics0349.htm",
     "fields": [
       [
@@ -3686,10 +4002,13 @@
         "1.97 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS05",
+      "GHS07"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-T884-AU-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wyNzIwNTV8YXBwbGljYXRpb24vcGRmfGFHSTFMMmc1T0M4NU1UYzFNamt4TWprM09ESXlMMU5FUWw5VU9EZzBYMEZWWDBWT0xuQmtaZ3xmNWFiOTFmOGNjNTYxOGIwOTNjMzM1MGE5OGQzOTRiODJkNGMxZDNjNWNiZWE1ZTc3MWIxMDY4ODY1M2YzZWE0",
+    "signal": "危险",
+    "classificationStatus": "classified"
   },
   "3811-04-9": {
     "name": "氯酸钾",
@@ -3713,7 +4032,13 @@
     "ghs": [],
     "sds": "",
     "signal": "",
-    "classificationStatus": "not_reviewed"
+    "classificationStatus": "not_reviewed",
+    "referenceGhs": [
+      "GHS03",
+      "GHS07",
+      "GHS09"
+    ],
+    "referenceSignal": "危险"
   },
   "1314-98-3": {
     "name": "硫化锌",
@@ -3734,7 +4059,7 @@
   "7646-85-7": {
     "name": "氯化锌",
     "scope": "ICSC 1064 · 氯化锌",
-    "form": "ICSC 1064 · 氯化锌",
+    "form": "Carl Roth T887 · GB · Zinc chloride ≥97 %, p.a. · 2024-10-09",
     "source": "https://www.inchem.org/documents/icsc/icsc/eics1064.htm",
     "fields": [
       [
@@ -3750,9 +4075,13 @@
         "2.9 g/cm³（未列温度）"
       ]
     ],
-    "ghs": [],
-    "sds": "",
-    "signal": "",
-    "classificationStatus": "not_reviewed"
+    "ghs": [
+      "GHS05",
+      "GHS07",
+      "GHS09"
+    ],
+    "sds": "https://www.carlroth.com/medias/SDB-T887-GB-EN.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMjE3MTl8YXBwbGljYXRpb24vcGRmfGFEQmpMMmczTXk4NU1UYzFOek0wTVRVM016UXlMMU5FUWw5VU9EZzNYMGRDWDBWT0xuQmtaZ3xkMTk4NmU3Njk0MjgzOTJkMTdmZmRhZDVjNmViZTEwYmM2ZjQ5MDhmOThmZjM1Yzc5MTY4OWE0NmQyMTcxZWY1",
+    "signal": "危险",
+    "classificationStatus": "classified"
   }
 }

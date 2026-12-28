@@ -33,6 +33,7 @@ globalThis.Spectra=(()=>{
     <svg tabindex="0" role="slider" aria-label="${types[kind]} ${unit}" id="spGraph"></svg>
     <p id="spMeta">${esc(note)}</p>
     <div class="spRead"><a class="link" target="_blank" rel="noopener" href="${url}">${ms?'MassBank':ir?'Zenodo':'BMRB'} · ${esc(rec.ref)} ↗</a><button id="spCSV" class="soft">CSV ↓</button></div>
+    <div class="act"><button class="soft" id="spCardBtn">${t('知识卡 3:4','Card 3:4')}</button><button class="link" id="spLink">${t('分享当前谱图','Share spectrum')}</button></div>
     <small>${esc(credit.replace(/ · CC BY( 4.0)?$/,''))} ${ir||rec.rights==='CC BY'?'<a class="link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0 ↗</a>':''}</small></section>
     <div class="act v2act"><a class="soft" href="#spectra/ethanol">${t('乙醇','Ethanol')} · IR / NMR</a><a class="soft" href="#spectra/caffeine">${t('咖啡因','Caffeine')} · NMR / MS</a><a class="link" href="#teaching">${t('教学示意与理论同位素簇','Teaching diagrams & isotope models')} →</a></div>`);
    $('#spFilter').onchange=e=>{filter=e.target.value;change(filter)};
@@ -40,6 +41,8 @@ globalThis.Spectra=(()=>{
    if($('#spRecord'))$('#spRecord').onchange=e=>{record=+e.target.value;zoom=1;render()};
    document.querySelectorAll('[data-sp]').forEach(b=>b.onclick=()=>change(b.dataset.sp));
    function change(k){kind=k;record=0;zoom=1;render()}
+   $('#spCardBtn').onclick=()=>AtlasShare.portrait([r],{rec,ir,ms,credit,unit,type:types[kind],read:$('#spOut').textContent});
+   $('#spLink').onclick=()=>AtlasShare.copy('https://chematlas-cn.deed.page/'+location.hash);
    $('#spCSV').onclick=()=>file(id+'-'+kind+'-'+rec.ref.replace(/\.csv$/i,'')+'.csv',csv([
     ['InChIKey',d.identity],['Technique',types[kind]],['Source',url],['Record',rec.ref],['Attribution',credit],['Notes',note],['ChemAtlas',AtlasData.version],value?[unit,value]:[unit],...rec.xy.map(pair=>value?pair:[pair[0]])]),'text/csv');
    const svg=$('#spGraph'),data=rec.xy;

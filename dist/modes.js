@@ -63,7 +63,7 @@ function quick(){
       items.push(...matches.filter(r=>!exact.includes(r)).slice(0,6).map(r=>[r.zh+' · '+r.formula,'m/'+r.id,'物质']));
       items.push(...ELEMENTS.filter(e=>e!==element&&[e.zh,e.en,e.symbol].some(has)).slice(0,3).map(e=>[e.zh+' '+e.symbol,'periodic/'+e.symbol,'元素']));
       if(!items.length)items.push(['查询「'+raw+'」','find/'+encodeURIComponent(raw),'查询']);
-    }else items=[...rows(recent.slice(0,3)).map(r=>[r.zh,'m/'+r.id,'最近']),...shortcuts.map(x=>[...x,'快捷入口'])];
+    }else items=[...(AtlasShare.get("flow.v1")?[["流程草稿","lab/flowsheet","最近"]]:[]),...rows(recent.slice(0,3)).map(r=>[r.zh,'m/'+r.id,'最近']),...shortcuts.map(x=>[...x,'快捷入口'])];
     hits.innerHTML=items.slice(0,32).map(([n,k,h])=>`<a href="#${esc(k)}">${esc(n)}<small>${h}</small></a>`).join('');
     idx=0;paint();
   }
@@ -133,7 +133,7 @@ function batchFile(list,kind){
     if(list.some(r=>!chem(r).mol))return notify('部分结构无法无损写出，请缩小范围');
     file(name+'.sdf',list.map(r=>chem(r).mol+'>  <CAS>\n'+r.cas+'\n\n>  <InChIKey>\n'+chem(r).key+'\n\n$$$$\n').join(''),'chemical/x-mdl-sdfile');
   }else if(kind==='csv'){
-    file(name+'.csv',csv([['中文名','English','分子式','CAS','摩尔质量 g/mol','SMILES','InChI','InChIKey','数据版本','核验方式','物性原表','原表适用范围','原表物性','分类核对状态','GHS','产品','SDS','多表熔点 K','多表正常沸点 K','多表偶极矩 D','比对数据与来源'],...list.map(r=>[r.zh,r.en,r.formula,r.cas,r.mass,r.smiles,chem(r).inchi,chem(r).key,D.version,...exportChecks(r)])]),'text/csv');
+    file(name+'.csv',csv([['中文名','English','分子式','CAS','摩尔质量 g/mol','SMILES','InChI','InChIKey','数据版本','核验方式','物性原表','原表适用范围','原表物性','分类核对状态','产品 GHS','ICSC 参考 GHS','产品','SDS','多表熔点 K','多表正常沸点 K','多表偶极矩 D','比对数据与来源'],...list.map(r=>[r.zh,r.en,r.formula,r.cas,r.mass,r.smiles,chem(r).inchi,chem(r).key,D.version,...exportChecks(r)])]),'text/csv');
   }else file(name+'.json',JSON.stringify({version:D.version,compounds:list.map(({id,zh,en,formula,smiles,cas,mass})=>({id,zh,en,formula,smiles,cas,mass,inchi:D.molecules[id].inchi,key:D.molecules[id].key,card:D.cards[cas],checks:D.checks[cas],sources:rawSources(collection.get(id))}))},null,2),'application/json');
 }
 async function png(svg,name){
@@ -161,10 +161,10 @@ async function exportCard(r){
   if(typeof atlasEnsure==='function')try{await atlasEnsure(r.id);}catch{notify('模型未加载，仍可导出二维结构');}
   if(!$('.details')||$('#exportM')?.closest('.details')?.querySelector('[data-star]')?.dataset.star!==r.id)return;
   const model=STRUCTURES[r.id]?.[2],formats=['SVG','PNG','MOL','SDF','CSV','JSON',...(model?['XYZ']:[])];
-  modal('导出 · '+esc(r.zh),`<p>二维结构图为透明背景。PNG 长边 2400 像素。MOL 与 SDF 含二维坐标。${model?'XYZ 为示意构象，单位 Å。':'当前无可用三维坐标。'}</p><div class="jumpGrid">${formats.map(k=>`<button class="soft" data-format="${k}">${k}</button>`).join('')}</div><button class="link" id="embed">复制嵌入代码</button>`);
+  modal('导出 · '+esc(r.zh),`<p>二维结构图为透明背景。PNG 长边 2400 像素。MOL 与 SDF 含二维坐标。${model?'XYZ 为示意构象，单位 Å。':'当前无可用三维坐标。'}</p>${AtlasShare.water()}<div class="jumpGrid">${formats.map(k=>`<button class="soft" data-format="${k}">${k}</button>`).join('')}</div><button class="link" id="embed">复制嵌入代码</button>`);
   $('#embed').onclick=()=>copyText(`<iframe src="${site}#m/${r.id}/embed" title="${r.zh}结构" width="100%" height="520" loading="lazy"></iframe>`);
   $$('[data-format]').forEach(b=>b.onclick=()=>{
-    const k=b.dataset.format.toLowerCase(),svg=drawingSVG(STRUCTURES[r.id][0],r.zh,true);
+    const k=b.dataset.format.toLowerCase(),svg=AtlasShare.stamp(drawingSVG(STRUCTURES[r.id][0],r.zh,true));
     if(k==='svg')file(r.id+'.svg',svg,'image/svg+xml');
     else if(k==='png')png(svg,r.id);
     else if(k==='xyz')file(r.id+'.xyz',[model[0].length,r.id+' | ChemAtlas illustrative model (angstrom)',...model[0].map(a=>a.join(' ')),''].join('\n'));
@@ -385,7 +385,7 @@ function flowLink(id){
   baseline=null;
   if(!id?.startsWith('v1.'))return;
   const data=unpack(id.slice(3));
-  if(![D.version,'2026.12.26.1','2026.12.22.2','2026.12.22.1'].includes(data.version))throw Error('工况版本不匹配');
+  if(![D.version,'2026.12.27.1','2026.12.26.1','2026.12.22.2','2026.12.22.1'].includes(data.version))throw Error('工况版本不匹配');
   const g=FlowModel.validate(data.live);
   if(data.base)baseline=FlowModel.validate(data.base);
   return g;
@@ -454,7 +454,7 @@ function flow(g,r,open,refresh,change){
 function workbench(k){
   $('.vl-title h1').textContent='机理与化工仿真';
   const guide={reaction:'拖动进度条，观察成键与断键。',flowsheet:'选择设备，连接出口与入口，再比较两组工况。',distillation:'调节回流比，比较塔顶和塔底组成。',absorption:'改变液气比，观察净气组成。',extraction:'调节溶剂比，观察溶质分配。',reactor:'调节反应条件，观察转化率。',heat:'改变流量，比较两侧出口温度。',flash:'改变温度或压力，观察气液分配。',plant:'沿物流方向查看各设备的输入和输出。'};
-  $('.vl-title').insertAdjacentHTML('afterend',`<div class="act guide"><span class="teach">${guide[k]||guide.reaction}</span><span class="research">${k==='reaction'?'机理示意 · 能量图无定量标尺':'稳态模型 · 使用前核对物性与假设'}　${D.version}</span>${link('lab/flowsheet/nrtl','乙醇–水精馏案例')}${link('lab/flowsheet/multi','多组分案例')}${presentBar()}${$('#vl-spot')&&globalThis.MediaRecorder?.isTypeSupported('video/webm')?'<button id="movie" class="soft">导出机理 WebM</button>':''}</div>`);
+  $('.vl-title').insertAdjacentHTML('afterend',`<div class="act guide"><span class="teach">${guide[k]||guide.reaction}</span><span class="research">${k==='reaction'?'机理示意 · 能量图无定量标尺':'稳态模型 · 使用前核对物性与假设'}　${D.version}</span>${link('lab/flowsheet/nrtl','乙醇–水精馏案例')}${link('lab/flowsheet/multi','多组分案例')}${presentBar()}${$('#vl-spot')&&globalThis.MediaRecorder?.isTypeSupported('video/webm')?'<button id="movie" class="soft">导出机理 WebM</button>'+AtlasShare.water():''}</div>`);
   if($('#movie'))$('#movie').onclick=record;
 }
 async function record(){
@@ -483,7 +483,7 @@ async function record(){
       await draw($('#vl-scene svg'),40,70,1200,425);
       if(!b.isConnected)break;
       await draw($('#vl-spot').closest('svg'),180,500,920,232);
-      ctx.fillText('ChemAtlas    /    相对能量示意 · 非实测',50,765);
+      ctx.fillText((AtlasShare.marked()?'ChemAtlas    /    ':'')+'相对能量示意 · 非实测',50,765);
       await new Promise(ok=>setTimeout(ok,58));
     }
   }catch{if(recorder)recorder.onstop=null;notify('当前浏览器无法导出视频');}
@@ -520,7 +520,7 @@ const primary=(r,k)=>Object.values(checks(r)[k]||{})[0];
 const flags=r=>{
  const card=D.cards[r.cas];
  const direct=!!card?.fields.length;
- return {props:direct||!!D.checks[r.cas],direct,reviewed:!!card?.sds&&['classified','not_classified'].includes(card.classificationStatus),ghs:!!card?.ghs.length,sds:!!card?.sds};
+ return {props:direct||!!D.checks[r.cas],direct,reviewed:!!card?.sds&&['classified','not_classified'].includes(card.classificationStatus),ghs:!!(card?.ghs.length||card?.referenceGhs?.length),sds:!!card?.sds};
 };
 const filters={props:'已核验物性',direct:'仅原表核对',reviewed:'已核对分类',ghs:'有 GHS 图标',sds:'有 SDS'};
 const totals=Object.fromEntries(Object.keys(filters).map(k=>[k,COMPOUNDS.filter(r=>flags(r)[k]).length]));
@@ -549,7 +549,7 @@ function filterBar(fav,raw=''){
  <summary>科研数据筛选 <span id="activeCount"></span><span id="proofScope"></span></summary>
  <div class="proofOptions">${entries.map(([k,n])=>`<label><input type="checkbox" data-proof="${k}" ${active.has(k)?'checked':''}>${n} <b data-proof-count="${k}"></b></label>`).join('')}
  <button class="link" id="proofClear">清空数据筛选</button>${fav?'':'<button class="link" id="proofShare">分享分类与筛选</button>'}</div>
- <p>勾选多项取交集。<span id="proofDetail"></span>多表可能引用相同资料。GHS 与 SDS 仅适用于标注产品。</p></details>`);
+ <p>勾选多项取交集。<span id="proofDetail"></span>多表可能引用相同资料。GHS 包含产品 SDS 和单独标明的 ICSC 参考图标。已核对分类仅计产品 SDS。</p></details>`);
  const info=$('.proof');
  info.open=root.dataset.mode==='research'||active.size>0;
  function update(){
@@ -592,7 +592,7 @@ function bpLink(r){
 }
 function exportChecks(r){
  const f=flags(r),c=D.cards[r.cas];
- return [f.direct?'原表核对':f.props?'多表比对':'待核验',c?.source||'',c?.scope||'',c?.fields.map(([k,v])=>k+' '+v).join(' | ')||'',c?.classificationStatus||'not_reviewed',c?.ghs.join(' ')||'',c?.form||'',c?.sds||'',...Object.keys(labels).map(k=>primary(r,k)??''),rawSources(r).join(' | ')];
+ return [f.direct?'原表核对':f.props?'多表比对':'待核验',c?.source||'',c?.scope||'',c?.fields.map(([k,v])=>k+' '+v).join(' | ')||'',c?.classificationStatus||'not_reviewed',c?.ghs.join(' ')||'',c?.referenceGhs?.join(' ')||'',c?.form||'',c?.sds||'',...Object.keys(labels).map(k=>primary(r,k)??''),rawSources(r).join(' | ')];
 }
 
 // Stable IDs. The link contains order and side assignment only.

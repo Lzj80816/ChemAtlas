@@ -8,7 +8,9 @@ const number=(n,p=3)=>Number(n.toFixed(p)).toLocaleString('en-US',{maximumFracti
 const stars=new Set(rows(readList('stars')).map(x=>x.id));
 let onlineRequest;
 let recent=rows(readList('recent')).map(x=>x.id), releaseViewer;
+const moreNames={ethanol:['EtOH','乙醇溶剂'],methanol:['MeOH','木醇'],formaldehyde:['福尔马林','formalin'],'acetic-acid':['HOAc','AcOH'],'ethyl-acetate':['EtOAc','醋酸乙酯'],acetone:['丙酮溶剂','二甲基酮'],isopropanol:['IPA','iPrOH'],dichloromethane:['DCM'],chloroform:['三氯甲烷','氯仿'],tetrahydrofuran:['THF'],acetonitrile:['MeCN'], 'sodium-hydroxide':['片碱','苛性钠'],'sodium-carbonate':['纯碱','苏打'],'sodium-bicarbonate':['小苏打'],'hydrogen-peroxide':['过氧化氢溶液']};
 for(const r of COMPOUNDS){
+  r.aliases=[...new Set([...r.aliases,...moreNames[r.id]||[]])];
   Object.assign(r,Chem.analyze(r.formula));
   r.signature=signature(r.counts);
   r.terms=[r.zh,r.en,r.formula,r.cas,AtlasData.molecules[r.id]?.key,AtlasData.molecules[r.id]?.inchi,...r.aliases].filter(Boolean).map(norm);
@@ -22,7 +24,9 @@ function search(text){
   try{analysis=Chem.analyze(q);}catch{}
   const key=analysis&&signature(analysis.counts);
   const hits=[];
-  for(const r of COMPOUNDS){
+  const moreNames={ethanol:['EtOH','乙醇溶剂'],methanol:['MeOH','木醇'],formaldehyde:['福尔马林','formalin'],'acetic-acid':['HOAc','AcOH'],'ethyl-acetate':['EtOAc','醋酸乙酯'],acetone:['丙酮溶剂','二甲基酮'],isopropanol:['IPA','iPrOH'],dichloromethane:['DCM'],chloroform:['三氯甲烷','氯仿'],tetrahydrofuran:['THF'],acetonitrile:['MeCN'], 'sodium-hydroxide':['片碱','苛性钠'],'sodium-carbonate':['纯碱','苏打'],'sodium-bicarbonate':['小苏打'],'hydrogen-peroxide':['过氧化氢溶液']};
+for(const r of COMPOUNDS){
+  r.aliases=[...new Set([...r.aliases,...moreNames[r.id]||[]])];
     const t=r.terms;
     let score;
     if(t.includes(q))score=0;
@@ -30,6 +34,7 @@ function search(text){
     else if(analysis&&r.signature===key)score=2;
     else if(t.some(s=>s.toLowerCase().startsWith(lower)))score=3;
     else if(t.some(s=>s.toLowerCase().includes(lower)))score=4;
+    else if(!analysis&&lower.length>=4&&t.some(x=>x.toLowerCase().replace(/[-‐·,_]/g,'').includes(lower.replace(/[-‐·,_]/g,''))&&lower.replace(/[-‐·,_]/g,'').length>=4))score=4;
     else if(r.category.includes(q)||r.kind===q)score=5;
     else continue;
     hits.push({r,score});
@@ -298,6 +303,7 @@ function route(){
   else home(collection.get('caffeine'),true);
   Modes.after(page,arg,extra);
   Atlas2.mount(page,arg,extra);
+  AtlasShare.mount(page,arg,extra);
   atlasScrollTop();
 }
 main.addEventListener('click',e=>{
@@ -317,6 +323,9 @@ main.addEventListener('click',e=>{
 });
 $('#about').onclick=()=>modal('数据来源与使用说明',`<div class="explain">
   <p>数据版本 ${esc(AtlasData.version)}</p>
+  <h3>关于 ChemAtlas</h3><p>面向课堂与实验查阅的开源化学工具。维护者 <a class="link" href="https://github.com/Lzj80816/ChemAtlas" target="_blank" rel="noopener">Lzj80816 / ChemAtlas ↗</a></p>
+  <p>原创代码和文档采用 MIT 许可。谱图、物性和第三方资源按各自条款使用，引用请保留原作者与记录号。<a class="link" target="_blank" rel="noopener" href="https://github.com/Lzj80816/ChemAtlas/blob/main/THIRD_PARTY.md">许可与出处 ↗</a></p>
+  <h3>更新记录</h3><p>2026.12.28.1　物质独立页、知识卡、具名流程方案与安全资料。<br>2026.12.27.1　实测谱图、水物性模型与中英切换。</p><button class="soft" onclick="AtlasShare.feedback()">反馈与勘误</button>
   <h3>拍照与文件导入</h3><p>结构图默认在浏览器内解析，自动查文献并推导路线。识别适用于单个清晰键线式，无法判断立体构型。请复核文字、官能团和取代位置。复杂结构请使用 MOL 或 SDF。仅选择联网复核并确认后，当前预览图才会转发给 DECIMER，请勿发送保密结构。</p>
   <h3>题目与合成路线</h3><p>搜题匹配教材知识点和内置计算题型。合成路线依照收录的反应和中间体整理，来源见各步骤。元素守恒不保证实验可行性，教学示意不能作为实验操作规程。</p>
   <h3>查询范围</h3><p>内置 ${COMPOUNDS.length} 种物质和 118 个元素。输入名称、别名、CAS 号或化学式。分子式不一定唯一确定结构，候选结果仅覆盖已收录的物质。</p>

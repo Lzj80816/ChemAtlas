@@ -1,0 +1,9 @@
+{
+ "home":["caffeine","探索分子世界","结构查询 · 实测谱图 · 化工仿真"],
+ "spectra":["ethanol","实测谱图","红外 · 核磁共振 · 质谱"],
+ "lab":["ethanol","化工流程仿真","连接设备，比较分离工况"],
+ "library":["aspirin","物质库","查结构、物性与安全资料"],
+ "compare":["dimethyl-ether","分子对比","相同分子式，不同连接方式"],
+ "prep":["acetic-acid","实验备料单","配平 · 当量 · 产率与称量"],
+ "teaching":["ethyl-acetate","谱图教学","识别特征峰，理解官能团"]
+}

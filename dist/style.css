@@ -1227,3 +1227,53 @@ html:lang(en) .header .utilities{gap:6px}
  html:lang(en) .tasks section div{flex-wrap:wrap}
 }
 @media(max-width:370px){.header .brand b{display:none}}
+/* Sharing, field controls and static pages */
+.v2 :is(#spFilter,#spId,#spectralM,#spRecord){
+ display:block;appearance:none;-webkit-appearance:none;height:44px;min-height:44px;max-height:44px;
+ padding:0 35px 0 11px;line-height:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+ background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5 7 5 5 5-5' fill='none' stroke='%23677fa8' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") right 10px center/18px no-repeat}
+.header :is(.brand,.utilities,nav a,.switcher button){white-space:nowrap;flex-wrap:nowrap}
+.header .bar,.header .utilities,.header .switcher *{transition:none}
+.credit,.entry22,.resume22,.caseInput{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:12px 0;font-size:14px}
+.entry22{padding:12px 0;border-top:1px solid var(--line)}.resume22 a{color:var(--blue)}
+.caseInput{flex-wrap:nowrap}.caseInput button{white-space:nowrap}
+#cases section{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}
+#cases small,#feedbackForm label{display:block;color:var(--sub)}
+#feedbackForm textarea{min-height:60px;width:100%}
+.landing22{max-width:990px;overflow-wrap:anywhere;line-height:1.7}
+.landing22 #structure{background:#fff;padding:22px;border-radius:22px;display:grid;place-items:center}
+.landing22 #structure svg{max-width:100%;width:100%;height:285px}
+.landing22 dl{display:grid;grid-template-columns:auto 1fr;gap:10px 26px}
+.landing22 dt{color:var(--sub)}.landing22 dd{margin:0;font-weight:600}
+.landingGrid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.landing22 p{color:var(--sub)}
+@media(max-width:760px){.landingGrid{grid-template-columns:1fr;gap:12px}.landing22 #structure svg{height:210px}.entry22{gap:8px}.header .bar{flex-wrap:nowrap}}
+@media print{
+ @page{margin:13mm;size:auto}
+ body,html,#atlasPage,main,.subpage,.evidence,.v2scroll{height:auto!important;overflow:visible!important;background:white!important;color:black!important}
+ .header,.dock,footer,#toast,.intro,.hero,.entry22,.v2act,.view-actions,.resume22,.star,[data-deed-badge],.v2measure,body[data-section=m] :is(.act,.tags,.homePick,.group,.credit),body[data-section=prep] :is(button,.v2act),.hero-art{display:none!important}
+ .wrap,.v2,.v2scroll{width:100%!important;max-width:100%!important}
+ .panel{box-shadow:none!important;border:0;padding:5px}
+ .evidence,.v2,.result-grid,.facts2,.vPrint,.vPrint table{break-inside:auto}
+ .evidence details::details-content{content-visibility:visible!important;display:block!important}
+ #viewer,.pairFig,svg,canvas,.vPrint section,fieldset,tr,.risk,figure,.fact{break-inside:avoid!important}
+ .vPrint .break{break-before:page!important}
+ .vPrint svg,#viewer svg{max-height:64mm}
+ .vPrint table,#recipe table{font-size:9pt;width:100%;min-width:0}
+ #recipe :is(th,td){white-space:normal;padding:4px}
+ .vPrint h3,#recipe legend{break-after:avoid}
+ body[data-section=m] .result-grid{display:block}
+ .evidence p,.evidence dd{overflow-wrap:anywhere}
+}
+
+@media print{
+ body[data-section=m] :is(.more,.viewer button,.viewer label,.viewer .v2measure,.viewer select,.details button){display:none!important}
+ body[data-section=m] .results{padding:0;margin:0}
+ body[data-section=m] #viewer{max-height:68mm;min-height:0;height:66mm}
+ body[data-section=m] #viewer .structure{max-height:61mm}
+ body[data-section=m] .evidence{break-before:page}
+ body[data-section=paper] #modal:has(.vPrint){position:static!important;max-height:none!important;overflow:visible!important}
+ body[data-section=paper] .exam{display:block;width:100%;white-space:normal;break-inside:avoid}
+ .vPrint :is(h1,h2,h3,p){break-inside:avoid}
+ .vPrint svg{display:block;max-width:98%;height:46mm}
+}

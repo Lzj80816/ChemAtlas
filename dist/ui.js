@@ -72,7 +72,7 @@ function themeIcon(){
   $('#theme').innerHTML=icon(dark?'sun':'moon',21);
   $('#theme').title=dark?'切换浅色模式':'切换深色模式';
   $('#theme').setAttribute('aria-label',$('#theme').title);
-  $('meta[name=theme-color]').content=dark?'#121e30':'#ffffff';
+  $('meta[name=theme-color]').content='#2264ef';
 }
 $('#theme').onclick=()=>{
   const mode=document.documentElement.dataset.theme==='dark'?'light':'dark';

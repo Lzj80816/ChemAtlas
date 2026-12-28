@@ -47,3 +47,8 @@
 
 - [来源、处理方法及署名](docs/experimental.md)与[物性核对表](source/icsc-audit.csv)。红外数据由 [Daly 等](https://doi.org/10.5281/zenodo.21245871)提供，按区段保留极值。质谱取自 [MassBank](https://github.com/MassBank/MassBank-data)，抽取并排序相对强度峰表。两者均按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名，具体质谱作者、机构及记录号保存在各条记录中。
 - 核磁使用 [BMRB Metabolomics](https://bmrb.io/metabolomics/) 一维峰表，保留条目及谱表编号，未生成仿真曲线。纯水计算依据 [IAPWS-IF97](https://iapws.org/public/documents/UWTF-/IF97-Rev.pdf) 与 [NISTIR 5078](https://www.nist.gov/system/files/documents/srd/NISTIR5078-Tab1.pdf)。
+
+## 分享与安全资料 2026.12.28.1
+
+- [qrcode-generator 1.4.4](https://github.com/kazuhikoarase/qrcode-generator) · Kazuhiko Arase，MIT。站内二维码由本机生成。压缩发布使用 [fflate 0.8.2](https://github.com/101arrowz/fflate)，许可证在 [source/fflate.LICENSE](source/fflate.LICENSE) 及构建输出中。
+- 新增 57 份 Carl Roth 安全数据表的具体产品与第 2 节分类，卡片按商品、地区和文件日期逐条链接供应商。另有 27 条 [国际化学品安全卡](https://www.inchem.org/pages/icsc.html) 的 UN GHS 信号词及图标，见 [ICSC 0126](https://www.inchem.org/documents/icsc/icsc/eics0126.htm) 等。后者仅供查阅。记录号和文件散列见 [safety-audit.csv](source/safety-audit.csv)。使用前核对产品当前版本、纯度、浓度和地区。

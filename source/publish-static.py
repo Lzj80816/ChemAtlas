@@ -14,6 +14,15 @@ for f in files:
  assert '..' not in f and not Path(f).is_absolute()
  (out/f).parent.mkdir(exist_ok=True,parents=True)
  shutil.copyfile(d/f,out/f)
+# Store the large, highly repetitive RDKit geometry once in compressed form.
+# Synchronous inflation preserves script order and the original JSON values.
+import base64,gzip
+path=out/'data.js'
+head,raw=path.read_text('utf8').split('globalThis.STRUCTURES=',1)
+encoded=base64.b64encode(gzip.compress(raw.strip().rstrip(';').encode(),mtime=0)).decode()
+lic=(source/'fflate.LICENSE').read_text('utf8')
+loader=(source/'fflate.umd.js').read_text('utf8')
+path.write_text(head+'/*'+lic+'*/\n'+loader+';\nglobalThis.STRUCTURES=JSON.parse(fflate.strFromU8(fflate.gunzipSync(Uint8Array.from(atob("'+encoded+'"),c=>c.charCodeAt(0)))));\n','utf8')
 idx=out/'index.html'
 idx.write_text(idx.read_text('utf8').replace('<button id="about">','<a href="chematlas-offline.zip" download>离线包</a><button id="about">'),'utf8')
 with tempfile.TemporaryDirectory() as tmp:
@@ -28,13 +37,10 @@ schema={'$schema':'https://json-schema.org/draft/2020-12/schema','type':'array',
 (out/'molecules.json').write_text(json.dumps(dataset,ensure_ascii=False,separators=(',',':')),'utf8')
 (out/'schema.json').write_text(json.dumps(schema),'utf8')
 urls=[base+'/']
-for r in rows:
- k=r['id'];assert re.fullmatch('[a-z0-9-]+',k)
- url=base+'/m/'+k+'.html';urls.append(url)
- title=html.escape(r['zh']+' '+r['formula']+' · '+r['en']+' | ChemAtlas')
- desc=html.escape(r['description'])
- page=f'''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title}</title><link rel="icon" href="../assets/logo.svg"><link rel="canonical" href="{url}"><meta name="description" content="{desc}"><link rel="stylesheet" href="../style.css"><main class="wrap subpage"><div class="panel evidence"><a href="../" class="link">分子图鉴　/　ChemAtlas 2.0</a><h1>{title}</h1><p>{desc}</p><p>CAS {html.escape(r['cas'])} · {html.escape(r.get('key') or '')}</p><p>SMILES　{html.escape(r['smiles'] or '—')}</p><div class="act"><a class="primary" href="../#m/{k}">查看结构与模型</a><a class="soft" href="../?view=research#m/{k}">科研物性与来源</a></div><p>数据版本 {r['version']}</p><div id="structure"></div></div></main><script defer src="../data.js"></script><script defer src="../static-card.js"></script></html>'''
- (out/'m'/(k+'.html')).write_text(page,'utf8')
+from landing import build
+build(out,base,rows,d,urls)
+size=(out/'chematlas-offline.zip').stat().st_size/1000000
+idx.write_text(idx.read_text('utf8').replace('download>离线包','download id="zip22">离线包 '+rows[0]['version']+' · '+format(size,'.2f')+' MB'),'utf8')
 (out/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>','utf8')
 (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n','utf8')
 types={'.html':'text/html','.js':'application/javascript','.css':'text/css','.webmanifest':'application/manifest+json','.webp':'image/webp','.svg':'image/svg+xml','.png':'image/png','.zip':'application/zip','.gz':'application/gzip','.xml':'application/xml','.txt':'text/plain','.json':'application/json'}

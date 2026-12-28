@@ -29,12 +29,12 @@ const server=http.createServer((req,res)=>{
  const download=async(s,n)=>{const [f]=await Promise.all([p.waitForEvent('download'),click(s)]);check(n,f.suggestedFilename()===n&&fs.statSync(await f.path()).size>40)};
  await p.goto(base,{waitUntil:'domcontentloaded',timeout:65000});
  await sel('.vQuick').waitFor();await shot('home');
- check('version',await p.evaluate(()=>AtlasData.version==='2026.12.27.1'));
+ check('version',await p.evaluate(()=>AtlasData.version==='2026.12.28.1'));
  await p.keyboard.press('Control+k');await sel('#fast').waitFor();check('search',Math.abs((await sel('#modal').boundingBox()).width-Math.min(560,.92*width))<2);await p.keyboard.press('Escape');
  await go('favorites','#proofScope');check('favorites',(await txt('#proofScope')).includes('1 / 1'));
  await go('library','[aria-label="物质分类"]');await p.waitForFunction(()=>document.querySelector('#proofScope')?.textContent.includes('203 / 328'));
- await click('.proof summary');check('product SDS',await txt('[data-proof-count=sds]')==='46');await click('[data-proof=reviewed]');
- check('classification', (await txt('.count')).includes('46'));
+ await click('.proof summary');check('product SDS',await txt('[data-proof-count=sds]')==='103');await click('[data-proof=reviewed]');
+ check('classification', (await txt('.count')).includes('103'));
  await go('prep','#recipeCSV');await shot('prep');
  await p.fill('#eq','H2 + O2 = H2O');await click('#balanceV');await p.fill('#target','0.8');check('prep',/1 mol/.test(await txt('#prepared'))===false&&(await txt('#prepared')).includes('0.8 mol'));
  await p.selectOption('#calcMode','stock');check('stock',(await txt('#prepared')).includes('限量'));

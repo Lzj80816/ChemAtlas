@@ -2,6 +2,17 @@
 
 [进入中文网站](https://chematlas-cn.deed.page/) · [学习路径](https://chematlas-cn.deed.page/#hub) · [English](https://chematlas-cn.deed.page/?lang=en) · [离线包](https://chematlas-cn.deed.page/chematlas-offline.zip)
 
+## 2026.12.28.1 · 分享、查表和流程存档
+
+[乙醇静态页](https://chematlas-cn.deed.page/m/ethanol.html)和 327 个其他物质页内联结构图，按字段标注原表。首页、物质页和六个专题页包含 Open Graph、Twitter Card 和 JSON-LD。社交平台是否采用预览、是否收录由平台决定。原站托管 59 张预览，其他 276 张从该仓库的 social 目录读取，未开放 GitHub 的网络可能看不到这些预览。
+
+- 物质页可分享本页、打开实测谱图或测距、带入备料单。分子、实测谱和对比支持生成 1200 × 1600 的知识卡。SVG、PNG 与机理 WebM 的水印默认开启，支持关闭。
+- 流程画布中打开「本机方案」可另存、重命名、复制、覆盖和切换。仅在当前浏览器保留，清除浏览器数据前请导出 JSON。
+- 页脚反馈可生成复现报告，复制后自行交给维护者。不会自动发送。打印组卷时，无选题默认使用当前专题。
+- 原表或交叉核对仍覆盖 203 / 328。103 种有供应商产品 SDS，87 种有该产品 GHS 图标。另有 27 种引用 ICSC 的物质级 GHS，合计 114 种。仅以列出的具体商品、文件版本和地区为准。ICSC 参考没有产品 SDS 和打印标签权限。详见[来源核对表](source/safety-audit.csv)。
+
+构建使用已提交的 PNG。更新图片时在项目根目录执行 `node source/previews.cjs`（playwright-core、Chrome，CHROME_PATH 可指定浏览器）和 `python source/pack-previews.py`（Pillow）。生成站点后执行 `node checks/landing.cjs OUT` 及 `node checks/share.cjs OUT OUTPUT` 检查元数据、结构、分享、打印和语言切换。
+
 ## 实测谱图与物性更新
 
 [实测谱图](https://chematlas-cn.deed.page/#spectra)可离线查看 91 种物质的 221 条记录。可以用左右键读峰、放大、复制当前地址分享具体记录，或下载带来源的 CSV。核磁提供一维峰表。实测数据和教学示意分别展示。详见[来源、重建及误差对照](docs/experimental.md)。
@@ -130,7 +141,7 @@ node checks/online.cjs
 - [课堂连答](https://chematlas-cn.deed.page/?view=teach#quiz) 包含结构识别、同分异构、沸点比较和分子极性四个专题，共 20 题。支持五题混合、专题练习、随机一题、跳过、解析和错题重练。刷新当前标签页可续答，分享链接只包含题组与顺序。
 - [科研筛选](https://chematlas-cn.deed.page/?view=research#library/全部/props) 支持按来源、GHS 代码和产品 SDS 取交集，可叠加关键词、分类、收藏分组。批量导出使用完整筛选结果。分类筛选分享不含本机关键词、收藏与备注。
 - [课堂挑战](https://chematlas-cn.deed.page/?view=teach#compare/ethanol/dimethyl-ether/quiz) 支持先看结构再揭晓。可比较不同物质、调整周期表属性着色、导出透明结构图和整理备课夹。
-- [科研速查](https://chematlas-cn.deed.page/?view=research#m/ethanol) 按 CAS 连接物性表与具体产品 SDS。数据版 2026.12.27.1 覆盖 203 种物质，包括 167 种核对原表、36 种仅多表比对。46 种有产品 SDS，其中 38 种有 GHS 图标，其中包括[咖啡因](https://chematlas-cn.deed.page/?view=research#m/caffeine)。其余物质仅列基础数据与检索入口。328 个结构提供 MOL、SDF 与计算标识，有构象时可导出 XYZ。
+- [科研速查](https://chematlas-cn.deed.page/?view=research#m/ethanol) 按 CAS 连接物性表与具体产品 SDS。数据版 2026.12.27.1 覆盖 203 种物质，包括 167 种核对原表、36 种仅多表比对。该版 46 种有产品 SDS，其中 38 种有 GHS 图标，其中包括[咖啡因](https://chematlas-cn.deed.page/?view=research#m/caffeine)。其余物质仅列基础数据与检索入口。328 个结构提供 MOL、SDF 与计算标识，有构象时可导出 XYZ。
 - 在[二元精馏案例](https://chematlas-cn.deed.page/?view=research#lab/flowsheet/nrtl)保存基准 A，再改变回流比。相同模型、组分和拓扑下可对比输入、塔顶组成、负荷与残差，导出 CSV，或复制带版本的工况链接。工况链接包含流程参数，避免用于保密项目。分享链接中的流程在独立副本里打开。
 - Ctrl / Cmd + K 为全局搜索。模式、收藏、备注和流程草稿保存在浏览器，切换模式不重建画布。分享备课夹只包含物质 ID。请在清理浏览数据前分别导出收藏备份和流程 JSON。
 - 本地开发保留已有的 dist/study-data.js 即可。更新结构库后在安装 RDKit 的 Python 环境执行 `python source/study-data.py`，生成 InChI、氢键计数和经 RDKit 回读比较的二维 MOL。如需重建比对数据，按 source/verify-properties.py 文件头下载对应版本的数据包，运行该脚本后再次运行 source/study-data.py。比对方法详见 [THIRD_PARTY.md](THIRD_PARTY.md)。

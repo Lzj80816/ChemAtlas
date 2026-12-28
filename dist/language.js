@@ -6,6 +6,8 @@
  "固体": "Solid",
  "液体": "Liquid",
  "密度": "Density",
+ "ICSC 物质级参考，尚未核对具体产品 SDS。请勿用作试剂标签。":"ICSC substance reference only. No product SDS verified. Do not use as a product label.",
+ "分享专题页":"Share topic","分享本页":"Share page", "知识卡 3:4":"Card 3:4","3D 测距":"Measure in 3D","查看实测谱图":"View spectra","带入备料单":"Plan reagents","反馈与勘误":"Feedback","本机方案":"Local cases","流程草稿":"Flow draft","最近使用":"Recent","最近":"Recent","流程草稿 →":"Continue flow →","附带 ChemAtlas 来源水印":"Include ChemAtlas watermark","相对密度（水=1）":"Relative density (water = 1)",
  "分子图鉴": "ChemAtlas",
  "首页": "Home",
  "分子与周期": "Molecules",
@@ -489,7 +491,12 @@
  const orig=new WeakMap(),attrs=['placeholder','aria-label','title'];
  function translate(s){
   if(words.has(s))return words.get(s);
-  return s.replace(/^数据版 /,'Data ').replace(/^全库 · 已核验物性 /,'Library · checked ').replace(/^当前收藏 · 已核验物性 /,'Saved · checked ')
+  if(/^危险 · GHS/.test(s))return s.replace('危险','Danger');
+  if(s.startsWith('所列产品与下方物性原表'))return 'The SDS and property table may describe different forms or concentrations. Check the actual label and SDS sections 7 and 10.'+(s.includes('多种金属')?' Section 10.5 lists various metals as incompatible.':'');
+  if(s.includes('仅对应所列产品与地区'))return s.split('。')[0].replace('硫酸','Sulfuric acid').replace('色谱用水','Water for chromatography')+'. Only for the listed product and region. Check the label and latest supplier SDS.';
+  return s.replace(/（水 = 1，温度未列）/g,' (water = 1, temperature unspecified)').replace(/（正辛醇\/水，温度未列）/g,' (n-octanol/water, temperature unspecified)')
+   .replace('按所列 SMILES 计算。核对盐型、质子化状态和立体化学后再使用。','Calculated from the listed SMILES. Check salt form, protonation and stereochemistry before use.')
+   .replace(/^离线包 /,'Offline ZIP ').replace(/^数据版 /,'Data ').replace(/^全库 · 已核验物性 /,'Library · checked ').replace(/^当前收藏 · 已核验物性 /,'Saved · checked ')
    .replace(/^核验物性库 · (\d+) 种物质 →$/,'Checked properties · $1 compounds →')
    .replace(/^共 (\d+) 种物质$/,'$1 compounds').replace(/^(\d+) 条路线$/,'$1 route(s)')
    .replace(/^最近查看　/,'Recent　').replace(/^物性原表 · /,'Property source · ')
@@ -524,9 +531,31 @@
  function apply(){
   root.lang=en?'en':'zh-CN';button.textContent=en?'中文':'EN';button.lang=en?'zh-CN':'en';
   button.title=en?'切换到中文':'Switch to English';
-  walk(document.body);
+  walk(document.body);syncTitle();presetName();
+ }
+ function presetName(){
+  const input=document.querySelector('#query'),slug=location.hash.split('/')[1];
+  const compound=location.hash.startsWith('#m/')&&COMPOUNDS.find(x=>x.id===slug);
+  if(input&&compound&&!input.dataset.edited&&(input.value===compound.zh||input.value===compound.en)){
+   input.value=en?compound.en:compound.zh;
+  }
+ }
+ document.addEventListener('input',event=>{if(event.target.id==='query')event.target.dataset.edited='yes'});
+ window.addEventListener('hashchange',()=>queueMicrotask(presetName));
+ window.addEventListener('DOMContentLoaded',presetName);
+ let zhTitle=document.title,englishTitle='';
+ function syncTitle(){
+  if(!en){if(document.title===englishTitle)document.title=zhTitle;return}
+  if(document.title===englishTitle)return;
+  zhTitle=document.title;
+  const parts=location.hash.slice(1).split('/');
+  const c=COMPOUNDS.find(r=>r.id===parts[1]);
+  const name=({home:'Chemistry explorer',m:c?.en,lab:'Simulation',library:'Molecules',study:'Study',synth:'Synthesis',spectra:'Experimental spectra',teaching:'Spectra lab',prep:'Reagent planner',favorites:'Saved',compare:'Compare',tools:'Calculators',paper:'Worksheet',reaction:'Reactions',periodic:'Periodic table'})[parts[0]];
+  englishTitle=(typeof name==='string'?name:'Chemistry explorer')+' · ChemAtlas';
+  if(document.title!==englishTitle)document.title=englishTitle;
  }
  apply();
+ new MutationObserver(syncTitle).observe(document.querySelector('title'),{childList:true,subtree:true,characterData:true});
  new MutationObserver(events=>{
   if(!en)return;
   for(const e of events)if(e.type==='childList')e.addedNodes.forEach(walk);else update(e.target);
