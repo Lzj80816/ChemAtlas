@@ -1277,3 +1277,31 @@ html:lang(en) .header .utilities{gap:6px}
  .vPrint :is(h1,h2,h3,p){break-inside:avoid}
  .vPrint svg{display:block;max-width:98%;height:46mm}
 }
+/* Anonymous feedback */
+#modal:has(:is(#feedbackForm,#feedbackDone)){width:min(550px,94vw);max-width:94vw;max-height:90dvh;padding-bottom:24px;overscroll-behavior:contain}
+#modal:has(#feedbackForm) .section-title{margin-bottom:8px}
+#feedbackForm fieldset{margin:0;padding:0;border:0;min-width:0}
+#feedbackForm legend,#feedbackForm .fbInput>span{font-size:14px;font-weight:600;color:var(--ink)}
+.fbContext,.fbActions,.fbInput>span{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.fbContext{font-size:13px;color:var(--sub);margin:0 0 18px;overflow-wrap:anywhere}
+.fbContext span:last-child{color:var(--aqua);margin-left:auto}
+.fbCats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 0 16px}
+.fbCats label{cursor:pointer;position:relative}
+.fbCats input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.fbCats span{padding:10px 1px;display:block;text-align:center;border-radius:10px;border:1px solid var(--border);font-size:14px}
+.fbCats input:checked+span{color:var(--blue);background:var(--tint);border-color:var(--blue);font-weight:600}
+.fbCats input:focus-visible+span{outline:2px solid var(--blue);outline-offset:1px}
+.fbInput small{margin-left:auto;font-weight:400;color:var(--sub);font-variant-numeric:tabular-nums}
+#feedbackForm textarea{resize:vertical;line-height:1.6;font-size:16px;display:block;width:100%;margin:8px 0 12px}
+#feedbackForm details{font-size:14px;color:var(--blue)}
+#feedbackForm summary{cursor:pointer;padding:6px 0}
+#feedbackForm details[open] summary{margin-bottom:10px}
+#feedbackForm .fbNote{font-size:13px;color:var(--sub);line-height:1.65;background:var(--light);padding:10px 12px;border-radius:10px;margin:14px 0}
+#fbStatus:not(:empty){margin-block:12px;font-size:14px;color:var(--ink);border-left:3px solid var(--star);padding-left:10px}
+.fbActions{justify-content:space-between}
+#feedbackDone{text-align:center;padding:16px 0}
+#feedbackDone>span{font-size:32px;display:inline-grid;place-items:center;color:var(--aqua);background:var(--softgreen);width:62px;height:62px;border-radius:50%}
+#feedbackDone h3{margin:18px 0 8px}
+#feedbackDone code{display:block;color:var(--blue);overflow-wrap:anywhere;background:var(--light);padding:14px 10px;border-radius:10px}
+#feedbackDone .act{justify-content:center;margin:22px 0 0}
+@media(max-width:430px){.fbCats span{font-size:13px}.fbCats{gap:4px}.fbContext{gap:6px}.fbActions button{font-size:14px}}

@@ -8,7 +8,7 @@
 
 - 物质页可分享本页、打开实测谱图或测距、带入备料单。分子、实测谱和对比支持生成 1200 × 1600 的知识卡。SVG、PNG 与机理 WebM 的水印默认开启，支持关闭。
 - 流程画布中打开「本机方案」可另存、重命名、复制、覆盖和切换。仅在当前浏览器保留，清除浏览器数据前请导出 JSON。
-- 页脚反馈可生成复现报告，复制后自行交给维护者。不会自动发送。打印组卷时，无选题默认使用当前专题。
+- 正式站页脚的「反馈与勘误」可免登录在线提交，保存后返回反馈编号。也可只复制，离线包不自动发送。详见[反馈收件箱和隐私说明](feedback/README.md)。打印组卷时，无选题默认使用当前专题。
 - 原表或交叉核对仍覆盖 203 / 328。103 种有供应商产品 SDS，87 种有该产品 GHS 图标。另有 27 种引用 ICSC 的物质级 GHS，合计 114 种。仅以列出的具体商品、文件版本和地区为准。ICSC 参考没有产品 SDS 和打印标签权限。详见[来源核对表](source/safety-audit.csv)。
 
 构建使用已提交的 PNG。更新图片时在项目根目录执行 `node source/previews.cjs`（playwright-core、Chrome，CHROME_PATH 可指定浏览器）和 `python source/pack-previews.py`（Pillow）。生成站点后执行 `node checks/landing.cjs OUT` 及 `node checks/share.cjs OUT OUTPUT` 检查元数据、结构、分享、打印和语言切换。
@@ -83,7 +83,7 @@ python -m http.server 8000 --bind 127.0.0.1 --directory dist
 
 ## 开发与许可
 
-- `dist/` 是可直接编辑的前端。使用 Node.js 运行 `node checks/run.cjs` 可执行 11 组离线核心测试。浏览器测试另需 Chrome 和 Playwright Core。
+- `dist/` 是可直接编辑的前端。使用 Node.js 运行 `node checks/run.cjs` 可执行 13 组离线核心测试。浏览器测试另需 Chrome 和 Playwright Core。
 - `source/` 包含数据生成、单文件打包和可选服务端代码。物性数据的依赖版本和下载命令见 [prepare-properties.py](source/prepare-properties.py)。仓库已提供处理后的数据，常规使用无需重新下载原始数据集。
 - 本地静态服务不提供在线识图代理。启用联网识别时请留意上传提示，勿上传保密文件。自建代理需要核对 [前端地址](dist/retro-ui.js)和 [Worker 允许的来源与外部服务](source/worker.mjs)。PubChem 补充检索也需要联网。
 - 原创代码和文档使用 [MIT 许可证](LICENSE)。第三方库、物性数据与反应记录的许可及引用见 [第三方说明](THIRD_PARTY.md)。

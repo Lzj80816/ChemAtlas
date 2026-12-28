@@ -1,5 +1,5 @@
 'use strict';
-const version='2026.12.28.1',core='atlas-core-'+version+'-3',extra='atlas-extra-'+version;
+const version='2026.12.28.1',core='atlas-core-'+version+'-4',extra='atlas-extra-'+version;
 const url=p=>new URL(p,self.registration.scope).href;
 const files=['./','index.html','manifest.webmanifest','assets/logo.svg','assets/icon192.png','assets/icon512.png','assets/hero.webp','style.css',...'data chem ball ui viewer lessons reactions mechanism reaction-page reader-map read desk lab towers plant thermodata process mixture flowsheet study-data modes atlas2-data experimental spectra language qr engage atlas2 app study synthesis vision-index vision retro retro-ui optical'.split(' ').map(p=>p+'.js')].map(url);
 self.addEventListener('install',e=>e.waitUntil((async()=>{

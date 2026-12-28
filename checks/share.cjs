@@ -62,7 +62,7 @@ const server=http.createServer((req,res)=>{
  await go('compare/ethanol/dimethyl-ether','#shareQuiz');await poster('#portrait','compare');
  await go('m/sulfuric-acid','#labelPrint');check('sulfuric',!(await txt('.risk')).includes(String.fromCharCode(96)));
  await click('#feed22');await p.fill('#feedbackForm textarea:first-of-type >> nth=0','Test');await sel('#feedbackForm').waitFor();
- await ctx.grantPermissions(['clipboard-read','clipboard-write'],{origin:new URL(base).origin});await click('#feedbackForm button');
+ await ctx.grantPermissions(['clipboard-read','clipboard-write'],{origin:new URL(base).origin});await click('#copyReport');
  check('feedback includes page',await p.evaluate(async()=>{const s=await navigator.clipboard.readText();return s.includes('Test')&&s.includes('#m/sulfuric-acid')&&s.includes(AtlasData.version)}));await p.keyboard.press('Escape');
  await go('m/ethylene','.risk');await p.waitForFunction(()=>document.querySelector('.risk')?.innerText.includes('ICSC'));
  check('ICSC separate',await sel('#labelPrint').count()===0);

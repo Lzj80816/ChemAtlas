@@ -28,19 +28,91 @@ globalThis.AtlasShare=(()=>{
   try{await navigator.clipboard.writeText(text);notify(t('已复制','Copied'))}
   catch{modal(t('复制内容','Copy text'),'<textarea class="v2text" readonly>'+esc(text)+'</textarea>');$('#modal textarea').select()}
  }
+ const endpoint='https://chematlas-feedback.purplefalcon128.chatgpt.site/feedback';
+ const reports=new Map();
  function feedback(){
-  const page=location.hash.split('/').slice(0,2);
-  // Never prefill search strings, structures, shared conditions, or classroom packs.
-  const anchor=/^#(lab|tools|m|spectra|teaching)$/.test(page[0])&&/^[\w-]{1,55}$/.test(page[1]||'')?page.join('/'):page[0].replace(/[^\w#-]/g,'').slice(0,32);
-  modal(t('反馈与勘误','Feedback'),`<form id="feedbackForm"><p>${t('复制后交给维护者或粘贴到对话中。不会自动提交。请勿填写个人或实验机密。','Copy this report to the maintainer or your chat. Nothing is submitted automatically. Omit confidential details.')}</p>
-  ${[['问题或建议','Issue or suggestion'],['复现步骤','Steps to reproduce'],['预期结果','Expected result'],['来源链接（选填）','Source (optional)']].map(([zh,eg],i)=>`<label>${t(zh,eg)}<textarea rows="2" maxlength="1500" ${i?'':'required'} class="v2text"></textarea></label>`).join('')}
-  <small>${esc(base+(anchor||'#home'))} · ${AtlasData.version}</small><div class="act"><button class="primary">${t('复制反馈','Copy feedback')}</button></div></form>`);
-  $('#feedbackForm').onsubmit=e=>{
-   e.preventDefault();const s=['ChemAtlas '+AtlasData.version,base+(anchor||'#home'),innerWidth+' × '+innerHeight+' · '+document.documentElement.lang];
-   for(const a of e.target.querySelectorAll('textarea'))if(a.value.trim())s.push(a.parentNode.firstChild.data+'　'+a.value.trim());
-   copy(s.join('\n'));
-  };
+  const [route,sub]=location.hash.slice(1).split('/');
+  const path=/^(?:home|find|m|spectra|teaching|library|favorites|periodic|lab|tools|prep|study|synth|compare|quiz|draw|reaction|offline|hub|paper|stereo|en)$/.test(route)?route:'home';
+  const safeSub=(['m','spectra','teaching'].includes(path)&&collection.has(sub))||
+   (path==='lab'&&/^(?:flowsheet|distillation|absorption|extraction|reaction|plant|reactor|heat|flash)$/.test(sub))||
+   (path==='tools'&&/^(?:mass|balance|limit|dilution|yield|units|gas|ph|buffer)$/.test(sub));
+  const page='#'+path+(safeSub?'/'+sub:''),online=location.origin===new URL(base).origin;
+  const cats=[['bug','使用问题','Bug'],['data','数据勘误','Data issue'],['idea','功能建议','Idea'],['other','其他','Other']];
+  if(!reports.has(page))reports.set(page,{category:'bug',details:'',steps:'',expected:'',source:'',state:'edit'});
+  const report=reports.get(page);
+  const label=()=>cats.find(x=>x[0]===report.category)[en()?2:1];
+  const fields=[['details','问题或建议','Issue or suggestion',1500],['steps','复现步骤','Steps to reproduce',900],['expected','预期结果','Expected result',600],['source','资料来源或链接','Source or link',500]];
+  function render(){
+   if(report.state==='saved'){
+    modal(t('提交成功','Feedback received'),`<section id="feedbackDone"><span aria-hidden="true">✓</span>
+     <h3>${t('感谢你帮助改进分子图鉴','Thanks for improving ChemAtlas')}</h3>
+     <p>${t('反馈已保存。保留编号，方便后续补充。','Your report was saved. Keep this reference for follow-up.')}</p>
+     <code>${esc(report.ticket)}</code><div class="act"><button class="soft" id="copyTicket">${t('复制编号','Copy reference')}</button><button class="primary" id="finishFeedback">${t('完成','Done')}</button></div></section>`);
+    $('#copyTicket').onclick=()=>copy(report.ticket);
+    $('#finishFeedback').onclick=()=>$('#modal').close();
+    reports.delete(page);return;
+   }
+   const busy=report.state==='sending';
+   modal(t('反馈与勘误','Feedback'),`<form id="feedbackForm" translate="no">
+    <div class="fbContext"><span>${esc(page)}</span><span>${esc(AtlasData.version)}</span><span>${t('无需登录','No login')}</span></div>
+    <fieldset ${busy?'disabled':''}><legend>${t('反馈类型','Category')}</legend>
+    <div class="fbCats">${cats.map(([key,z,e])=>`<label><input type="radio" name="category" value="${key}" ${report.category===key?'checked':''}><span>${en()?e:z}</span></label>`).join('')}</div>
+    ${fields.map(([key,z,e,n],i)=>`${i===1?`<details ${report.steps||report.expected||report.source||report.more?'open':''}><summary>${t('补充步骤、预期或来源（选填）','Steps, expected result or source (optional)')}</summary>`:''}
+     <label class="fbInput"><span>${en()?e:z} ${i===0?'<small id="fbCount"></small>':''}</span><textarea class="v2text" name="${key}" maxlength="${n}" rows="${i?2:4}" ${i?'':'required'} placeholder="${i?'':t('例如：乙醇页面的密度缺少测量温度…','Describe what happened or what would help…')}">${esc(report[key])}</textarea></label>`).join('')}</details>
+    <input name="website" type="text" autocomplete="off" tabindex="-1" aria-hidden="true" hidden></fieldset>
+    <p class="fbNote">${online?t('提交后，内容、上方页面标识、版本、语言和屏幕尺寸类别将发送至项目反馈库，供维护者及其 AI 助手排查。使用短期网络标记限流。请勿填写个人信息或保密实验数据。','Your message, page ID, version, language and screen size category go to the project inbox for the maintainer and their AI assistant. A temporary network marker limits spam. Omit personal or confidential data.'):t('离线包可复制反馈。打开正式网站后可匿名提交。','Copy your feedback here. Open the live site to submit anonymously.')}</p>
+    <div id="fbStatus" role="status" aria-live="polite"></div>
+    <div class="fbActions"><button type="button" class="link" id="copyReport">${t('复制反馈','Copy feedback')}</button>
+     ${online?`<button class="primary" id="sendReport" ${busy?'disabled':''} type="submit">${busy?t('提交中…','Sending…'):t('提交反馈','Submit feedback')}</button>`:`<a href="${base}" class="primary" rel="noopener" target="_blank">${t('打开正式网站','Open live site')}</a>`}</div>
+   </form>`);
+   const form=$('#feedbackForm'),controls=form.elements,details=form.querySelector('details'),status=$('#fbStatus');
+   form.dataset.page=page;
+   const refresh=()=>{
+    for(const [k]of fields)report[k]=controls.namedItem(k).value;
+    report.category=controls.namedItem('category').value;
+    $('#fbCount').textContent=report.details.length+' / 1500';
+   };
+   form.oninput=refresh;details.ontoggle=()=>report.more=details.open;refresh();
+   $('#copyReport').onclick=()=>{
+    refresh();
+    copy(['ChemAtlas '+AtlasData.version,base+page,label(),...fields.filter(([k])=>report[k].trim()).map(([k,z,e])=>(en()?e:z)+'　'+report[k])].join('\n'));
+   };
+   if(report.message)status.textContent=report.message;
+   form.onsubmit=async e=>{
+    e.preventDefault();
+    if(!online||report.state==='sending')return;
+    refresh();
+    if(!report.details.trim()){status.textContent=t('请描述问题或建议。','Please describe your feedback.');controls.namedItem('details').focus();return}
+    if(!navigator.onLine){status.textContent=t('已离线。内容仍在本页，联网后请重试。','Offline. Your text is still here. Retry when connected.');return}
+    const payload={category:report.category,page,details:report.details.trim(),steps:report.steps.trim(),expected:report.expected.trim(),source:report.source.trim(),website:controls.namedItem('website').value};
+    const key=JSON.stringify(payload);
+    if(report.key!==key){report.ticket=crypto.randomUUID();report.key=key}
+    Object.assign(payload,{ticket:report.ticket,locale:en()?'en':'zh',layout:innerWidth<=600?'mobile':innerWidth<=1024?'tablet':'desktop',version:AtlasData.version});
+    report.message='';report.state='sending';status.textContent='';
+    form.querySelector('fieldset').disabled=true;
+    $('#sendReport').disabled=true;$('#sendReport').textContent=t('提交中…','Sending…');
+    const request=new AbortController(),timeout=setTimeout(()=>request.abort(),16000);
+    try{
+     const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',redirect:'error',signal:request.signal});
+     if(response.status===429)throw Error('limit');
+     const result=await response.json();
+     if(!response.ok||result.code!=='saved'||result.ticket!==report.ticket)throw Error('unconfirmed');
+     report.state='saved';
+     for(const [k]of fields)report[k]='';
+     report.key='';
+    }catch(err){
+     report.message=err.message==='limit'?t('提交较频繁，请稍后重试。','Too many reports. Please retry later.'):t('未能确认收件。请重试或复制反馈，重复发送同一条不会新增记录。','No receipt yet. Retry or copy your message. Retrying this report will not create a duplicate.');
+     report.state='edit';
+    }finally{
+     clearTimeout(timeout);
+     if($('#modal').open&&$('#feedbackForm')?.dataset.page===page)render();
+     else notify(report.message||t('反馈已收到，重新打开反馈可查看编号。','Saved. Reopen feedback for your reference.'));
+    }
+   };
+  }
+  render();
  }
+
  function slots(current,open,validate){
   const key='atlas.cases.1';
   function read(){
